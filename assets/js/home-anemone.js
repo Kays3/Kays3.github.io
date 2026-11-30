@@ -27,13 +27,13 @@ import { startPlayback } from './scene-playback.js';
     damsel: [87, 665, 552, 351], shrimp: [774, 665, 750, 353]
   };
   // Residents. The first four are anemonefish and take part in the transfer; the damsel only visits.
-  // The ocellaris (first) keeps to the carpet anemone; the others keep to the bubble-tip anemone.
+  // Each fish keeps its side profile and crosses the scene in its own lane.
   var FISH = [
-    { art: 'ocellaris', cx: 0.74, ax: 0.1, y: 0.68, ay: 0.012, speed: 0.3, phase: 0.75, size: 0.25 },
-    { art: 'tomato', cx: 0.24, ax: 0.13, y: 0.3, ay: 0.02, speed: 0.26, phase: 1.3, size: 0.24 },
-    { art: 'clarkii', cx: 0.55, ax: 0.14, y: 0.42, ay: 0.02, speed: 0.22, phase: 3.4, size: 0.23 },
-    { art: 'skunk', cx: 0.36, ax: 0.1, y: 0.17, ay: 0.02, speed: 0.34, phase: 5, size: 0.19 },
-    { art: 'damsel', cx: 0.8, ax: 0.06, y: 0.5, ay: 0.02, speed: 0.45, phase: 2, size: 0.13 }
+    { art: 'ocellaris', y: 0.68, size: 0.25, dir: -1, lapSeconds: 19, start: 0.24 },
+    { art: 'tomato', y: 0.30, size: 0.24, dir: 1, lapSeconds: 16, start: 0.25 },
+    { art: 'clarkii', y: 0.42, size: 0.23, dir: -1, lapSeconds: 21, start: 0.48 },
+    { art: 'skunk', y: 0.17, size: 0.19, dir: 1, lapSeconds: 18, start: 0.42 },
+    { art: 'damsel', y: 0.53, size: 0.13, dir: -1, lapSeconds: 14, start: 0.18 }
   ];
   var algae = [{ x: 0.12, y: 0.2 }, { x: 0.6, y: 0.26 }, { x: 0.52, y: 0.58 }];
   var motes = [];
@@ -50,19 +50,23 @@ import { startPlayback } from './scene-playback.js';
     draw();
   }
 
-  function fishAt(i, t) {
-    var f = FISH[i], a = t * f.speed + f.phase;
-    // Follow an ellipse in depth. Foreshorten the side view as the fish turns.
-    var depth = Math.sin(a);
-    return { x: w * (f.cx + Math.cos(a) * f.ax), y: h * (f.y + depth * 0.025 + Math.sin(a * 2) * f.ay),
-      depth: depth, scale: 1 + 0.16 * depth, facing: -Math.tanh(3 * depth) };
+  function fishAt(i, t, anchorTime = t) {
+    var fish = FISH[i];
+    // Leave enough space for the tail to clear before the nose re-enters.
+    var margin = fish.size / 2 + 0.012;
+    var lap = (fish.start + anchorTime / fish.lapSeconds) % 1;
+    // A transfer follows the same pass even if its fish has since left the frame.
+    lap += (t - anchorTime) / fish.lapSeconds;
+    var travel = lap * (1 + 2 * margin) - margin;
+    return { x: w * (fish.dir === 1 ? travel : 1 - travel),
+      y: h * (fish.y + 0.012 * Math.sin(t * 0.85 + i)) };
   }
   function algaAt(i, t) {
     return { x: algae[i].x * w + Math.sin(t * 0.5 + i * 2) * 5 * w / 360, y: algae[i].y * h + Math.cos(t * 0.6 + i) * 6 * w / 360 };
   }
   function place(name, t, ref) {
     ref = ref || transfer;
-    if (name === 'fish') { return fishAt(ref.fish, t); }
+    if (name === 'fish') { return fishAt(ref.fish, t, ref.fishAnchor ?? ref.t); }
     if (name === 'alga') { return algaAt(ref.alga, t); }
     return { x: w * HOSTS[ref.host].x, y: h * HOSTS[ref.host].y };
   }
@@ -84,7 +88,6 @@ import { startPlayback } from './scene-playback.js';
     var rect = SPRITES[name], scale = width / rect[2], height = rect[3] * scale;
     var strips = wave ? 24 : 1, sw = rect[2] / strips;
     ctx.save(); ctx.translate(x, y);
-    if (wave) { ctx.rotate(0.045 * Math.sin(t * 1.2) * dir); }
     ctx.scale(dir, 1);
     for (var k = 0; k < strips; k += 1) {
       var tail = 1 - (k + 0.5) / strips;
@@ -145,13 +148,9 @@ import { startPlayback } from './scene-playback.js';
     });
     drawAlgae(t, s);
     drawSprite('shrimp', w * 0.37, h * (0.65 + Math.sin(t * 0.9) * 0.004), w * 0.17, -1, t, false);
-    var swimmers = FISH.map(function (kind, i) {
-      var fish = fishAt(i, t);
-      return { kind: kind, fish: fish, index: i };
-    }).sort(function (a, b) { return a.fish.depth - b.fish.depth; });
-    swimmers.forEach(function (swimmer) {
-      var fish = swimmer.fish;
-      drawSprite(swimmer.kind.art, fish.x, fish.y, w * swimmer.kind.size * fish.scale, fish.facing, t + swimmer.index, true);
+    FISH.forEach(function (fish, i) {
+      var pos = fishAt(i, t);
+      drawSprite(fish.art, pos.x, pos.y, w * fish.size, fish.dir, t + i, true);
     });
     drawTransfer(t, s);
   }
@@ -159,7 +158,7 @@ import { startPlayback } from './scene-playback.js';
   function advance(dt) {
     clock += dt;
     if (clock - transfer.t < LEG_TIME) { return; }
-    flash = { at: LEGS[transfer.leg][1], t: clock, fish: transfer.fish, alga: transfer.alga, host: transfer.host };
+    flash = { at: LEGS[transfer.leg][1], t: clock, fishAnchor: transfer.t, fish: transfer.fish, alga: transfer.alga, host: transfer.host };
     transfer.leg = (transfer.leg + 1) % LEGS.length;
     transfer.t = clock + REST;
     if (transfer.leg === 0) { transfer.color = (transfer.color + 1) % TE_COLORS.length; }
