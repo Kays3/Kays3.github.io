@@ -2,7 +2,13 @@
 
 The current banner, `images/clinical/clinical-practice-gpt.webp`, is a 2172 × 724 WebP. OpenAI image generation produced the illustration on 30 November 2026. On mobile the full panorama appears above the translated heading.
 
-## Generation prompt
+The published edit shows a wooden pencil on the notebook. Both [the current original](../_artwork/used/clinical-practice-pencil.png) and [the preceding stethoscope version](../_artwork/unused/clinical-practice-stethoscope.png) are archived in Git.
+
+## Pencil edit prompt
+
+Edit the supplied 3:1 panoramic gouache banner. On the open notebook at left, replace the entire green stethoscope, including all tubing, both eartips, chestpiece and their shadows, with a single simple sharpened natural-wood graphite pencil resting diagonally on the left page. Show the cream paper underneath and a subtle pencil shadow. Preserve the small reef sketch on the right page. Match the original perspective, lighting and brushwork. Keep the full original panoramic framing, mountains, vase, blossoms, desk, microscope, slide, dish and open central space. No lettering or logos.
+
+## Original generation prompt
 
 High-definition panoramic artwork, 3:1 aspect ratio, for the Clinical Practice page of a physician’s portfolio. An editorial natural-history still life on a working primary-care desk in southern Kazakhstan. At left foreground a beautifully observed, recognizably functional dark-green stethoscope with one round metal chestpiece and two eartips, loosely coiled across an open unlettered cream notebook. At right a binocular clinical microscope, slide with a small rose-colored stained tissue section, and a small closed culture dish. A distant blue Alatau mountain ridge is visible beyond the desk; a little painted reef specimen sketch peeks out of the notebook. No figures, hands or people. Professional contemporary medical-journal illustration, crisp engraved graphite lines on translucent gouache, tactile paper, elegant steel and glass highlights, turquoise and petrol blue against warm ochre and rose. Compose as one clear still life, not a collage. Keep objects along the outer thirds and the central 35 percent quieter and deep blue-green for existing white HTML title. Full bleed, wide, beautifully detailed at native resolution. No words, symbols, fake writing, logos or typographic elements.
 
