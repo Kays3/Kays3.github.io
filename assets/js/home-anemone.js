@@ -20,13 +20,17 @@ import { startPlayback } from './scene-playback.js';
   var LEG_TIME = 1.9, REST = 1.1;
   var transfer = { leg: 0, t: 0.8, alga: 0, color: 0, fish: 1, host: 'bubble' }, flash = null;
   var HOSTS = { bubble: { x: 0.27, y: 0.6 }, carpet: { x: 0.75, y: 0.8 } };
-  // Sprite rectangles in reef-animals.webp: x, y, width, height. All face right.
-  var SPRITES = { tomato: [2, 2, 340, 215], skunk: [2, 221, 340, 185], shrimp: [2, 410, 340, 248], ocellaris: [2, 662, 340, 165], clarkii: [2, 831, 340, 168], damsel: [2, 1003, 340, 205] };
+  // Source pixels in the transparent HD plate. All animals face right.
+  var SPRITES = {
+    tomato: [96, 6, 556, 327], skunk: [794, 12, 624, 308],
+    ocellaris: [88, 338, 578, 320], clarkii: [795, 336, 632, 329],
+    damsel: [87, 665, 552, 351], shrimp: [774, 665, 750, 353]
+  };
   // Residents. The first four are anemonefish and take part in the transfer; the damsel only visits.
   // The ocellaris (first) keeps to the carpet anemone; the others keep to the bubble-tip anemone.
   var FISH = [
-    { art: 'ocellaris', cx: 0.74, ax: 0.1, y: 0.68, ay: 0.012, speed: 0.3, phase: 0, size: 0.23 },
-    { art: 'tomato', cx: 0.24, ax: 0.13, y: 0.3, ay: 0.02, speed: 0.26, phase: 1.3, size: 0.22 },
+    { art: 'ocellaris', cx: 0.74, ax: 0.1, y: 0.68, ay: 0.012, speed: 0.3, phase: 0.75, size: 0.25 },
+    { art: 'tomato', cx: 0.24, ax: 0.13, y: 0.3, ay: 0.02, speed: 0.26, phase: 1.3, size: 0.24 },
     { art: 'clarkii', cx: 0.55, ax: 0.14, y: 0.42, ay: 0.02, speed: 0.22, phase: 3.4, size: 0.23 },
     { art: 'skunk', cx: 0.36, ax: 0.1, y: 0.17, ay: 0.02, speed: 0.34, phase: 5, size: 0.19 },
     { art: 'damsel', cx: 0.8, ax: 0.06, y: 0.5, ay: 0.02, speed: 0.45, phase: 2, size: 0.13 }
@@ -42,6 +46,7 @@ import { startPlayback } from './scene-playback.js';
     ratio = Math.min(window.devicePixelRatio || 1, 2);
     w = box.width; h = box.height;
     canvas.width = Math.round(w * ratio); canvas.height = Math.round(h * ratio);
+    ctx.imageSmoothingQuality = 'high';
     draw();
   }
 
@@ -76,8 +81,11 @@ import { startPlayback } from './scene-playback.js';
 
   // Fish sprites are drawn in vertical strips; strips nearer the tail move more, which reads as swimming.
   function drawSprite(name, x, y, width, dir, t, wave) {
-    var rect = SPRITES[name], scale = width / rect[2], height = rect[3] * scale, strips = 18, sw = rect[2] / strips;
-    ctx.save(); ctx.translate(x, y); ctx.scale(dir, 1);
+    var rect = SPRITES[name], scale = width / rect[2], height = rect[3] * scale;
+    var strips = wave ? 24 : 1, sw = rect[2] / strips;
+    ctx.save(); ctx.translate(x, y);
+    if (wave) { ctx.rotate(0.045 * Math.sin(t * 1.2) * dir); }
+    ctx.scale(dir, 1);
     for (var k = 0; k < strips; k += 1) {
       var tail = 1 - (k + 0.5) / strips;
       var dy = wave ? Math.sin(t * 7 - tail * 3.2) * tail * tail * height * 0.11 : 0;

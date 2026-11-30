@@ -1,8 +1,8 @@
 {% assign scene_language = page.lang | default: 'en' %}
 {% assign scene = site.data.home_dashboard[scene_language] %}
 <figure class="reading-portrait reading-anemone">
-  <img class="scene-poster" alt="" width="400" height="500" src="{{ '/images/home-anemone/reef-backdrop.webp' | relative_url }}">
-  <canvas hidden role="img" aria-label="{{ scene.anemone_alt }}" data-backdrop="{{ '/images/home-anemone/reef-backdrop.webp' | relative_url }}" data-animals="{{ '/images/home-anemone/reef-animals.webp' | relative_url }}"></canvas>
+  <img class="scene-poster" alt="{{ scene.anemone_alt }}" width="871" height="1089" src="{{ '/images/home-anemone/reef-poster-gpt.webp' | relative_url }}">
+  <canvas hidden role="img" aria-label="{{ scene.anemone_alt }}" data-backdrop="{{ '/images/home-anemone/reef-habitat-gpt.webp' | relative_url }}" data-animals="{{ '/images/home-anemone/reef-animals-gpt.webp' | relative_url }}"></canvas>
   <figcaption>
     <span>{{ scene.anemone_caption }}</span>
     <button class="cat-animation-toggle anemone-toggle" type="button" aria-pressed="false" data-pause="{{ scene.pause }}" data-play="{{ scene.play }}" hidden>{{ scene.pause }}</button>
