@@ -666,7 +666,7 @@ body { background-image: none; }
 .cat-animation-toggle { padding: 0.25rem 0; background: transparent; color: var(--kd-ocean); border: 0; font: inherit; font-size: 0.75rem; text-decoration: underline; text-underline-offset: 0.2em; cursor: pointer; }
 @media (prefers-reduced-motion: reduce) {
   .reading-cats .cat-blink { animation: none; display: none; }
-  .cat-animation-toggle { display: none; }
+  .reading-cats .cat-animation-toggle { display: none; }
 }
 .reading-portrait figcaption, .reading-current figcaption { color: var(--kd-muted); font-size: 0.78rem; line-height: 1.6; margin-top: 0.7rem; }
 .reading-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 1.5rem; margin: 1.6rem 0; }
@@ -799,9 +799,13 @@ body { background-image: none; }
 
 /* Intro illustration: anemone and transposons, drawn by home-anemone.js. */
 .reading-anemone canvas { display: block; width: 100%; aspect-ratio: 4 / 5; border-radius: 4px; background: #1c5f74; }
+.reading-anemone .scene-poster { display: block; height: auto; max-height: none; aspect-ratio: 4 / 5; }
+.reading-anemone [hidden] { display: none; }
 .reading-anemone figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.35rem 0.75rem; }
 @media screen and (max-width: 46em) { .reading-anemone { max-width: 22rem; } }
-@media (prefers-reduced-motion: reduce) { .anemone-toggle { display: none; } }
+.network-angle { display: inline-flex; align-items: center; gap: 0.5rem; font: inherit; }
+.network-angle input { width: 6rem; max-width: 32vw; accent-color: var(--kd-ocean); }
+.network-angle[hidden] { display: none; }
 /* Two home illustrations side by side under the intro: reef hypothesis and Geneformer perturbation. */
 .reading-duo { display: grid; grid-template-columns: 1fr 1fr; align-items: start; gap: 1.6rem; max-width: 50rem; margin: 0 auto 3rem; }
 .reading-duo:empty { display: none; }

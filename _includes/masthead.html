@@ -6,7 +6,7 @@
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
       <nav id="site-nav" class="greedy-nav">
-        <button type="button" aria-label="{{ navigation_text.menu }}" aria-controls="site-nav-links" aria-expanded="false"><span class="navicon" aria-hidden="true"></span></button>
+        <button type="button" aria-label="{{ navigation_text.menu }}" data-open="{{ navigation_text.menu }}" data-close="{{ navigation_text.close_menu }}" aria-controls="site-nav-links" aria-expanded="false"><span class="navicon" aria-hidden="true"></span></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
             <a href="{{ base_path }}{{ language_prefix }}/">{{ site.title }}</a>

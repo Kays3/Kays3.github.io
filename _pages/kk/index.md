@@ -6,6 +6,8 @@ permalink: "/kk/"
 lang: "kk"
 english_url: "/"
 author_profile: false
+redirect_from:
+  - /kk/internal-work/
 hero: "research/about-h-pylori-okinawa-banner.webp"
 hero_position: "center"
 banner_size: "research-art"
