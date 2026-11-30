@@ -12,6 +12,7 @@ banner_title: "From the patient to the tissue, and back."
 redirect_from:
   - /about/
   - /about.html
+  - /internal-work/
 ---
 
 <div class="reading-home">

@@ -170,7 +170,7 @@ $(document).ready(function () {
     toggleTheme();
   });
 
-  $('.cat-animation-toggle').prop('hidden', false).on('click', function () {
+  $('.reading-cats .cat-animation-toggle').prop('hidden', false).on('click', function () {
     var paused = $(this).attr('aria-pressed') !== 'true';
     $(this).closest('.reading-cats').toggleClass('is-paused', paused);
     $(this).attr('aria-pressed', String(paused)).text(paused ? 'Play animation' : 'Pause animation');

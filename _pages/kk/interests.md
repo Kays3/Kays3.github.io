@@ -9,7 +9,7 @@ author_profile: false
 hero: "research/aka-island-coral-turtle.webp"
 hero_position: "center 60%"
 banner_quote: "…the more we know the more fantastic the world becomes and the profounder the surrounding darkness."
-banner_quote_source: "https://www.brainyquote.com/quotes/aldous_huxley_400214"
+banner_quote_source: "https://huxleyarchive.org/Non-fiction/BOOKS/Complete%20essays%201.pdf"
 ---
 
 <p class="page-intro">Окинава рифтеріндегі жұмыс пен ежелгі ДНҚ зерттеуі бір нәрсені ұқтырды: тұжырым жасамас бұрын, деректің қайдан алынғанын және оның артында не тұрғанын білу керек.</p><figure class="field-figure"><img src="{{ site.baseurl }}/images/research/aka-island-coral-turtle.webp" alt="Окинавадағы Ака аралы маңындағы маржандар арасында жүзіп жүрген теңіз тасбақасы" loading="lazy"><figcaption>Ака аралы · Окинава</figcaption></figure><section class="reading-section" id="interest-0"><h2>Үлгіден тұжырымға</h2><p>2021 және 2022 жылдары OIST-те теңіз жағалауынан қоршаған орта ДНҚ-сын зерттеуге арналған үлгілер жинауды, далада қауіпсіз жұмыс істеуді үйрендім. Үлгі алу кезінде жасалған әр таңдау кейінгі талдауға әсер ететінін сонда түсіндім.</p></section>

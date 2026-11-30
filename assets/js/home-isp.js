@@ -1,3 +1,5 @@
+import { startPlayback } from './scene-playback.js';
+
 // Home illustration: Geneformer in silico perturbation, drawn as a scene.
 // A cell is written as a ranked list of gene tokens. One token is deleted, the list closes up,
 // and the change spreads through a gene network. Decorative only; it does not show data.
@@ -11,17 +13,30 @@
   if (!ctx) { return; }
   var toggle = figure.querySelector('.anemone-toggle');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var w = 0, h = 0, ratio = 1, frame = 0, visible = true, paused = false, clock = 0, last = 0, loaded = false;
+  var w = 0, h = 0, ratio = 1, clock = 0, loaded = false;
   var backdrop = new Image();
   var TOKENS = 8, CYCLE = 7.5;
   var COLORS = ['#f0c98a', '#8fe0d0', '#f7b199', '#c9d27a', '#b9a2e0', '#f0c98a', '#8fe0d0', '#f7b199'];
   var nodes = [], cycle = -1, target = 0, source = 0;
 
   function seeded(n) { var x = Math.sin(n * 127.1) * 43758.5453; return x - Math.floor(x); }
-  // A fixed gene network in the lower two thirds of the panel.
-  for (var i = 0; i < 26; i += 1) {
-    nodes.push({ x: 0.08 + seeded(i + 3) * 0.84, y: 0.36 + seeded(i + 51) * 0.56, r: 2.2 + seeded(i + 90) * 2, phase: seeded(i + 130) * 6.28 });
+  var angle = figure.querySelector('.network-angle input');
+  var edges = [];
+  // An illustrative volume. Rotation changes the projection, never the connections.
+  for (var i = 0; i < 36; i += 1) {
+    var latitude = 2 * seeded(i + 3) - 1;
+    var longitude = i * 2.39996;
+    var radius = 0.55 + 0.45 * seeded(i + 51);
+    var ring = radius * Math.sqrt(1 - latitude * latitude);
+    nodes.push({ x: ring * Math.cos(longitude), y: radius * latitude,
+      z: ring * Math.sin(longitude), r: 2.4 + seeded(i + 90) * 1.7 });
   }
+  function distance(a, b) { return Math.hypot(a.x - b.x, a.y - b.y, a.z - b.z); }
+  nodes.forEach(function (a, i) {
+    nodes.slice(i + 1).forEach(function (b, offset) {
+      if (distance(a, b) < 0.83) edges.push([i, i + 1 + offset]);
+    });
+  });
 
   function resize() {
     var box = canvas.getBoundingClientRect();
@@ -29,11 +44,6 @@
     w = box.width; h = box.height;
     canvas.width = Math.round(w * ratio); canvas.height = Math.round(h * ratio);
     draw();
-  }
-
-  function nodeAt(i, t) {
-    var n = nodes[i], s = w / 360;
-    return { x: n.x * w + Math.sin(t * 0.5 + n.phase) * 4 * s, y: n.y * h + Math.cos(t * 0.4 + n.phase) * 4 * s };
   }
 
   function token(x, y, tw, th, color, alpha, struck) {
@@ -54,7 +64,7 @@
 
   function draw() {
     if (!loaded || !w) { return; }
-    var t = clock, s = w / 360, u = (t % CYCLE) / CYCLE, k, i, j;
+    var t = clock, s = w / 360, u = (t % CYCLE) / CYCLE, k;
     ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
     // Backdrop drifts slowly so the painted cells feel alive.
     var pad = w * 0.03;
@@ -68,29 +78,36 @@
     var fade = u > 0.92 ? (1 - u) / 0.08 : Math.min(1, u / 0.06);
     var ease = close * close * (3 - 2 * close);
 
-    // Gene network.
-    var origin = nodeAt(source, t), level = [];
-    for (i = 0; i < nodes.length; i += 1) {
-      var p = nodeAt(i, t), dx = p.x - origin.x, dy = p.y - origin.y;
-      var gap = Math.sqrt(dx * dx + dy * dy) - wave * w * 1.25;
-      level.push(wave > 0 && wave < 1 ? Math.exp(-(gap * gap) / (2400 * s * s)) * (1 - wave * 0.6) : 0);
-    }
-    ctx.lineWidth = 1 * s;
-    for (i = 0; i < nodes.length; i += 1) {
-      for (j = i + 1; j < nodes.length; j += 1) {
-        var a = nodeAt(i, t), b = nodeAt(j, t), d = Math.sqrt((a.x - b.x) * (a.x - b.x) + (a.y - b.y) * (a.y - b.y)), reach = 105 * s;
-        if (d < reach) {
-          var glow = Math.min(level[i], level[j]);
-          ctx.strokeStyle = glow > 0.05 ? 'rgba(255,214,150,' + (0.2 + glow * 0.7) * (1 - d / reach) + ')' : 'rgba(235,228,255,' + 0.3 * (1 - d / reach) + ')';
-          ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
-        }
-      }
-    }
-    for (i = 0; i < nodes.length; i += 1) {
-      var q = nodeAt(i, t), lit = level[i];
-      ctx.fillStyle = lit > 0.05 ? 'rgba(255,214,150,' + (0.5 + lit * 0.5) + ')' : 'rgba(235,228,255,0.7)';
-      ctx.beginPath(); ctx.arc(q.x, q.y, (nodes[i].r + lit * 3) * s, 0, 6.2832); ctx.fill();
-    }
+    // Perspective and a fixed light make front and back readable at phone sizes.
+    var yaw = Number(angle.value) * Math.PI / 180 + 0.23 * Math.sin(t * 0.22);
+    var cos = Math.cos(yaw), sin = Math.sin(yaw);
+    var points = nodes.map(function (node) {
+      var depth = node.z * cos - node.x * sin;
+      var scale = 3.4 / (3.4 - depth);
+      var gap = distance(nodes[source], node) - wave * 2.4;
+      var lit = wave > 0 && wave < 1 ? Math.exp(-35 * gap * gap) * (1 - wave * 0.6) : 0;
+      return { x: w * (0.5 + (node.x * cos + node.z * sin) * scale * 0.38),
+        y: h * (0.62 + node.y * scale * 0.30), depth: depth, radius: (node.r + lit * 2) * scale * s, lit: lit };
+    });
+    var origin = points[source];
+    edges.forEach(function (edge) {
+      var a = points[edge[0]], b = points[edge[1]];
+      var glow = Math.min(a.lit, b.lit);
+      ctx.strokeStyle = glow > 0.1 ? 'rgba(255,214,150,' + (0.4 + glow * 0.6) + ')' :
+        'rgba(205,231,247,' + (0.32 + (a.depth + b.depth) * 0.11) + ')';
+      ctx.lineWidth = s * (1.1 + 0.23 * (a.depth + b.depth));
+      ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+    });
+    points.slice().sort(function (a, b) { return a.depth - b.depth; }).forEach(function (p) {
+      var r = p.radius;
+      var light = ctx.createRadialGradient(p.x - r * 0.32, p.y - r * 0.35, 0, p.x, p.y, r);
+      light.addColorStop(0, p.lit > 0.15 ? '#fff3c6' : '#e3f7ff');
+      light.addColorStop(0.55, p.lit > 0.15 ? '#f1b572' : '#9ab6d2');
+      light.addColorStop(1, p.lit > 0.15 ? '#ae694a' : '#586581');
+      ctx.globalAlpha = 0.79 + p.depth * 0.18;
+      ctx.fillStyle = light; ctx.beginPath(); ctx.arc(p.x, p.y, r, 0, 2 * Math.PI); ctx.fill();
+    });
+    ctx.globalAlpha = 1;
     if (strike > 0) {
       ctx.strokeStyle = 'rgba(255,122,92,' + (0.9 * fade) + ')'; ctx.lineWidth = 2 * s;
       ctx.beginPath(); ctx.arc(origin.x, origin.y, (7 + Math.sin(t * 5) * 1.2) * s, 0, 6.2832); ctx.stroke();
@@ -120,37 +137,19 @@
     if (now !== cycle) { cycle = now; target = 1 + Math.floor(Math.random() * (TOKENS - 2)); source = Math.floor(Math.random() * nodes.length); }
   }
 
-  function tick(now) {
-    frame = 0;
-    if (!visible || paused || document.hidden) { last = 0; return; }
-    advance(last ? Math.min(0.05, (now - last) / 1000) : 0.016);
-    last = now;
-    draw();
-    frame = requestAnimationFrame(tick);
-  }
-  function run() { if (!frame && !reduce && loaded) { frame = requestAnimationFrame(tick); } }
-
   backdrop.onload = function () {
     loaded = true;
-    figure.hidden = false;
+    canvas.hidden = false;
+    figure.querySelector('.scene-poster').hidden = true;
     cycle = 0; target = 3; source = 5; clock = reduce ? CYCLE * 0.5 : 0;
+    angle.parentElement.hidden = false;
+    angle.addEventListener('input', draw);
     resize();
     if (window.ResizeObserver) { new ResizeObserver(resize).observe(canvas); } else { window.addEventListener('resize', resize); }
-    if (reduce) { return; }
-    if (toggle) {
-      toggle.hidden = false;
-      toggle.addEventListener('click', function () {
-        paused = !paused;
-        toggle.setAttribute('aria-pressed', String(paused));
-        toggle.textContent = paused ? toggle.getAttribute('data-play') : toggle.getAttribute('data-pause');
-        if (!paused) { run(); }
-      });
-    }
-    document.addEventListener('visibilitychange', run);
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; if (visible) { run(); } }).observe(canvas);
-    }
-    run();
+    startPlayback(canvas, toggle, function (elapsed) {
+      advance(elapsed);
+      draw();
+    });
   };
   backdrop.src = canvas.getAttribute('data-backdrop');
 }());

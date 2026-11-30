@@ -9,7 +9,7 @@ author_profile: false
 hero: "research/aka-island-coral-turtle.webp"
 hero_position: "center 60%"
 banner_quote: "…the more we know the more fantastic the world becomes and the profounder the surrounding darkness."
-banner_quote_source: "https://www.brainyquote.com/quotes/aldous_huxley_400214"
+banner_quote_source: "https://huxleyarchive.org/Non-fiction/BOOKS/Complete%20essays%201.pdf"
 ---
 
 <p class="page-intro">Работа на рифах Окинавы и изучение древней ДНК научили меня одному: прежде чем делать вывод, нужно знать, откуда взялись данные и что за ними стоит.</p><figure class="field-figure"><img src="{{ site.baseurl }}/images/research/aka-island-coral-turtle.webp" alt="Морская черепаха среди кораллов у острова Ака на Окинаве" loading="lazy"><figcaption>Остров Ака · Окинава</figcaption></figure><section class="reading-section" id="interest-0"><h2>От образца к выводу</h2><p>В OIST в 2021 и 2022 годах я учился собирать образцы прибрежной среды для анализа ДНК и безопасно работать в море. Уже тогда стало ясно: решение, принятое при сборе образца, позже скажется на всём анализе.</p></section>

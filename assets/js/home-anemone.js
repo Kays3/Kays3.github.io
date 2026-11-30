@@ -1,17 +1,18 @@
+import { startPlayback } from './scene-playback.js';
+
 // Home intro illustration: a hypothesis drawn as a scene. Transposons pass from an anemonefish
 // to a symbiotic alga to a host anemone, and back. Painted artwork, moved by this script.
 // Decorative only; it does not show data. Art credits: images/home-anemone/CREDITS.md
 (function () {
   'use strict';
-  var figure = document.querySelector('.reading-anemone');
+  var figure = document.querySelector('.reading-anemone:not(.reading-isp)');
   if (!figure) { return; }
   var canvas = figure.querySelector('canvas');
   var ctx = canvas.getContext ? canvas.getContext('2d') : null;
   if (!ctx) { return; }
   var toggle = figure.querySelector('.anemone-toggle');
-  var intro = figure.closest('.reading-intro');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var w = 0, h = 0, ratio = 1, frame = 0, visible = true, paused = false, clock = 0, last = 0, ready = 0;
+  var w = 0, h = 0, ratio = 1, clock = 0, ready = 0;
   var backdrop = new Image(), atlas = new Image();
   var TE_COLORS = ['#f0c98a', '#8fe0d0', '#f7b199'];
   // One transfer cycle: fish -> alga -> anemone, then anemone -> alga -> fish.
@@ -46,7 +47,10 @@
 
   function fishAt(i, t) {
     var f = FISH[i], a = t * f.speed + f.phase;
-    return { x: w * (f.cx + Math.cos(a) * f.ax), y: h * (f.y + Math.sin(a * 2) * f.ay), dir: Math.sin(a) > 0 ? -1 : 1 };
+    // Follow an ellipse in depth. Foreshorten the side view as the fish turns.
+    var depth = Math.sin(a);
+    return { x: w * (f.cx + Math.cos(a) * f.ax), y: h * (f.y + depth * 0.025 + Math.sin(a * 2) * f.ay),
+      depth: depth, scale: 1 + 0.16 * depth, facing: -Math.tanh(3 * depth) };
   }
   function algaAt(i, t) {
     return { x: algae[i].x * w + Math.sin(t * 0.5 + i * 2) * 5 * w / 360, y: algae[i].y * h + Math.cos(t * 0.6 + i) * 6 * w / 360 };
@@ -133,7 +137,14 @@
     });
     drawAlgae(t, s);
     drawSprite('shrimp', w * 0.37, h * (0.65 + Math.sin(t * 0.9) * 0.004), w * 0.17, -1, t, false);
-    FISH.forEach(function (kind, i) { var f = fishAt(i, t); drawSprite(kind.art, f.x, f.y, w * kind.size, f.dir, t + i, true); });
+    var swimmers = FISH.map(function (kind, i) {
+      var fish = fishAt(i, t);
+      return { kind: kind, fish: fish, index: i };
+    }).sort(function (a, b) { return a.fish.depth - b.fish.depth; });
+    swimmers.forEach(function (swimmer) {
+      var fish = swimmer.fish;
+      drawSprite(swimmer.kind.art, fish.x, fish.y, w * swimmer.kind.size * fish.scale, fish.facing, t + swimmer.index, true);
+    });
     drawTransfer(t, s);
   }
 
@@ -148,41 +159,21 @@
     if (transfer.leg === 0) { transfer.host = transfer.fish === 0 ? 'carpet' : 'bubble'; }
   }
 
-  function tick(now) {
-    frame = 0;
-    if (!visible || paused || document.hidden) { last = 0; return; }
-    advance(last ? Math.min(0.05, (now - last) / 1000) : 0.016);
-    last = now;
-    draw();
-    frame = requestAnimationFrame(tick);
-  }
-  function run() { if (!frame && !reduce && ready === 2) { frame = requestAnimationFrame(tick); } }
-
   function start() {
     ready += 1;
     if (ready < 2) { return; }
-    figure.hidden = false;
-    if (intro) { intro.classList.remove('reading-intro--solo'); }
+    canvas.hidden = false;
+    figure.querySelector('.scene-poster').hidden = true;
+    if (reduce) { clock = transfer.t + LEG_TIME / 2; }
     resize();
     if (window.ResizeObserver) { new ResizeObserver(resize).observe(canvas); } else { window.addEventListener('resize', resize); }
-    if (reduce) { return; }
-    if (toggle) {
-      toggle.hidden = false;
-      toggle.addEventListener('click', function () {
-        paused = !paused;
-        toggle.setAttribute('aria-pressed', String(paused));
-        toggle.textContent = paused ? toggle.getAttribute('data-play') : toggle.getAttribute('data-pause');
-        if (!paused) { run(); }
-      });
-    }
-    document.addEventListener('visibilitychange', run);
-    if ('IntersectionObserver' in window) {
-      new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; if (visible) { run(); } }).observe(canvas);
-    }
-    run();
+    startPlayback(canvas, toggle, function (elapsed) {
+      advance(elapsed);
+      draw();
+    });
   }
 
-  // The figure stays hidden, and the intro stays single-column, unless both images load.
+  // Keep the painted still visible until both layers are ready.
   backdrop.onload = start; atlas.onload = start;
   backdrop.src = canvas.getAttribute('data-backdrop');
   atlas.src = canvas.getAttribute('data-animals');

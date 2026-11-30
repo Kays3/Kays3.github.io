@@ -48,6 +48,9 @@ jobs:
         run: |
           node --check assets/js/_main.js
           node --check assets/js/theme.js
+          node --check assets/js/scene-playback.js
+          node --check assets/js/home-isp.js
+          node --check assets/js/home-anemone.js
           node --check assets/js/plugins/jquery.greedy-navigation.js
 
       - name: Check generated links
@@ -57,5 +60,3 @@ jobs:
           --skip 'oita-glocal\.jp'
           --skip 'github.com/Kays3/H\.pylori'
           --skip 'github.com/Kays3/TE_Anemonefish_Symbiosis'
-          --skip 'doi.org/10\.3390/genes16020171'
-          --skip 'brainyquote\.com'

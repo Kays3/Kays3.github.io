@@ -50,10 +50,7 @@ function updateNav() {
     // Hide the dropdown btn if hidden list is empty
     if (breaks.length < 1) {
       $btn.addClass('hidden');
-      $btn.removeClass('close');
-      $btn.attr('aria-expanded', 'false');
-      $btn.attr('aria-label', 'Open navigation menu');
-      $hlinks.addClass('hidden');
+      setMenu(false);
     }
   }
 
@@ -82,12 +79,23 @@ if (screen.orientation && screen.orientation.addEventListener) {
   });
 }
 
-$btn.on('click', function () {
-  $hlinks.toggleClass('hidden');
-  $(this).toggleClass('close');
-  const isOpen = !$hlinks.hasClass('hidden');
-  $(this).attr('aria-expanded', isOpen ? 'true' : 'false');
-  $(this).attr('aria-label', isOpen ? 'Close navigation menu' : 'Open navigation menu');
+function setMenu(open) {
+  $hlinks.toggleClass('hidden', !open);
+  $btn.toggleClass('close', open).attr('aria-expanded', String(open))
+    .attr('aria-label', $btn.attr(open ? 'data-close' : 'data-open'));
+}
+
+$btn.on('click', function () { setMenu($hlinks.hasClass('hidden')); });
+$nav.on('keydown', function (event) {
+  if (event.key === 'Escape' && !$hlinks.hasClass('hidden')) {
+    setMenu(false);
+    $btn.trigger('focus');
+  }
+});
+$(document).on('click focusin', function (event) {
+  if (!$hlinks.hasClass('hidden') && !$(event.target).closest('#site-nav').length) {
+    setMenu(false);
+  }
 });
 
 updateNav();

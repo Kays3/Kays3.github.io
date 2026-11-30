@@ -9,7 +9,7 @@ author_profile: false
 hero: "research/aka-island-coral-turtle.webp"
 hero_position: "center 60%"
 banner_quote: "…the more we know the more fantastic the world becomes and the profounder the surrounding darkness."
-banner_quote_source: "https://www.brainyquote.com/quotes/aldous_huxley_400214"
+banner_quote_source: "https://huxleyarchive.org/Non-fiction/BOOKS/Complete%20essays%201.pdf"
 ---
 
 <p class="page-intro">沖縄の海洋生物学と古代ゲノムの研究は、今も私の考え方を形作っています。データがどこまでの主張を支えられるかを問い続けています。</p><figure class="field-figure"><img src="{{ site.baseurl }}/images/research/aka-island-coral-turtle.webp" alt="沖縄・阿嘉島のサンゴ礁を泳ぐウミガメ" loading="lazy"><figcaption>阿嘉島 · 沖縄</figcaption></figure><section class="reading-section" id="interest-0"><h2>フィールドから解析へ</h2><p>2021年から2022年にかけてのOISTでの研究滞在では、沿岸の環境DNA採取や安全なフィールド手法を学びました。採水から配列解析、推論までのつながりを重視しています。</p></section>

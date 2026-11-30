@@ -4,7 +4,7 @@ description: "Research interests in Okinawan marine biology, environmental genom
 permalink: /interests/
 author_profile: false
 banner_quote: "…the more we know the more fantastic the world becomes and the profounder the surrounding darkness."
-banner_quote_source: "https://www.brainyquote.com/quotes/aldous_huxley_400214"
+banner_quote_source: "https://huxleyarchive.org/Non-fiction/BOOKS/Complete%20essays%201.pdf"
 hero: research/aka-island-coral-turtle.webp
 hero_position: "center 60%"
 ---
