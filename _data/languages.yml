@@ -1,4 +1,5 @@
 en:
+  internal-work: Internal work
   name: English
   clinical-practice: Clinical Practice
   home: Home
@@ -17,6 +18,7 @@ en:
   powered_by: Powered by
   follow: Follow
 ja:
+  internal-work: 内部資料
   name: 日本語
   clinical-practice: 臨床診療
   home: ホーム
@@ -35,6 +37,7 @@ ja:
   powered_by: サイト構築
   follow: リンク
 ru:
+  internal-work: Внутренние материалы
   name: Русский
   clinical-practice: Клиническая практика
   home: Главная
@@ -53,6 +56,7 @@ ru:
   powered_by: Создано на
   follow: Ссылки
 kk:
+  internal-work: Ішкі материалдар
   name: Қазақша
   clinical-practice: Клиникалық тәжірибе
   home: Басты бет
