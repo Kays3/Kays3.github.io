@@ -1,6 +1,16 @@
-"""Generate the downloadable CV from _pages/cv.md (requires reportlab)."""
+"""Generate the downloadable CVs from _pages/cv.md and its translations (requires reportlab, PyYAML).
+
+    python3 scripts/build_cv_pdf.py            # all languages
+    python3 scripts/build_cv_pdf.py ja ru      # selected languages
+
+English uses the built-in Helvetica. Russian, Kazakh and Japanese need TrueType
+fonts with Cyrillic or Japanese glyphs; common macOS and Linux locations are
+searched, or point CV_FONT_REGULAR / CV_FONT_BOLD / CV_FONT_ITALIC at your own.
+"""
 from pathlib import Path
+import os
 import re
+import sys
 from html import unescape
 from xml.sax.saxutils import escape
 
@@ -10,10 +20,80 @@ from reportlab.lib.pagesizes import A4
 from reportlab.lib.styles import ParagraphStyle, getSampleStyleSheet
 from reportlab.lib.units import mm
 from reportlab.lib.utils import ImageReader
+from reportlab.pdfbase import pdfmetrics
+from reportlab.pdfbase.ttfonts import TTFont
+import yaml
 from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, KeepTogether, Flowable, Table, TableStyle
 
 ROOT = Path(__file__).resolve().parents[1]
-OUTPUT = ROOT / "files/kaisar-dauyey-cv.pdf"
+
+LANGUAGES = {
+    "en": {"source": "_pages/cv.md", "output": "files/kaisar-dauyey-cv.pdf",
+           "subtitle": "Curriculum vitae", "fonts": None},
+    "ja": {"source": "_pages/ja/cv.md", "output": "files/kaisar-dauyey-cv-ja.pdf",
+           "subtitle": "経歴書", "fonts": "japanese"},
+    "ru": {"source": "_pages/ru/cv.md", "output": "files/kaisar-dauyey-cv-ru.pdf",
+           "subtitle": "Резюме", "fonts": "cyrillic"},
+    "kk": {"source": "_pages/kk/cv.md", "output": "files/kaisar-dauyey-cv-kk.pdf",
+           "subtitle": "Түйіндеме", "fonts": "cyrillic"},
+}
+
+# First existing file wins. Japanese fonts here have a single weight, so bold and
+# italic fall back to the regular face.
+FONT_CANDIDATES = {
+    "cyrillic": {
+        "regular": ["/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+                    "/System/Library/Fonts/Supplemental/Arial.ttf", "/Library/Fonts/Arial.ttf",
+                    "C:/Windows/Fonts/arial.ttf"],
+        "bold": ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+                 "/System/Library/Fonts/Supplemental/Arial Bold.ttf", "/Library/Fonts/Arial Bold.ttf",
+                 "C:/Windows/Fonts/arialbd.ttf"],
+        "italic": ["/usr/share/fonts/truetype/dejavu/DejaVuSans-Oblique.ttf",
+                   "/System/Library/Fonts/Supplemental/Arial Italic.ttf", "/Library/Fonts/Arial Italic.ttf",
+                   "C:/Windows/Fonts/ariali.ttf"],
+    },
+    "japanese": {
+        "regular": ["/usr/share/fonts/opentype/ipaexfont-gothic/ipaexg.ttf",
+                    "/usr/share/fonts/opentype/ipafont-gothic/ipagp.ttf",
+                    "/usr/share/fonts/opentype/ipafont-gothic/ipag.ttf",
+                    "/usr/share/fonts/truetype/fonts-japanese-gothic.ttf",
+                    "/System/Library/Fonts/Supplemental/Arial Unicode.ttf",
+                    "/Library/Fonts/Arial Unicode.ttf", "C:/Windows/Fonts/msgothic.ttc"],
+    },
+}
+
+
+def register_fonts(kind):
+    """Return (regular, bold) font names for a language, registering TrueType files if needed."""
+    if kind is None:
+        return "Helvetica", "Helvetica-Bold"
+    found = {}
+    for style in ("regular", "bold", "italic"):
+        override = os.environ.get(f"CV_FONT_{style.upper()}")
+        paths = [override] if override else FONT_CANDIDATES[kind].get(style, [])
+        path = next((p for p in paths if p and Path(p).is_file()), None)
+        if path:
+            found[style] = path
+    if "regular" not in found:
+        sys.exit(f"No {kind} font found. Install DejaVu Sans / IPAex Gothic, or set CV_FONT_REGULAR.")
+    names = {}
+    for style in ("regular", "bold", "italic"):
+        name = f"CV-{kind}-{style}"
+        if name not in pdfmetrics.getRegisteredFontNames():
+            pdfmetrics.registerFont(TTFont(name, found.get(style, found["regular"])))
+        names[style] = name
+    pdfmetrics.registerFontFamily(names["regular"], normal=names["regular"], bold=names["bold"],
+                                  italic=names["italic"], boldItalic=names["bold"])
+    return names["regular"], names["bold"]
+
+
+def resolve_liquid(text, lang):
+    # The CV pages embed a few Liquid tags; render the ones they use.
+    research = yaml.safe_load((ROOT / "_data/current_research.yml").read_text())
+    text = re.sub(r"\{%.*?%\}", "", text)
+    text = re.sub(r"\{\{\s*site\.data\.current_research\[cv_language\]\.body\s*\}\}",
+                  lambda _: research.get(lang, research["en"])["body"], text)
+    return re.sub(r"\{\{\s*site\.baseurl\s*\}\}", "", text)
 
 
 class CircularPortrait(Flowable):
@@ -56,16 +136,19 @@ def rich(text):
     return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", link, text.strip())
 
 
-def build():
-    source = (ROOT / "_pages/cv.md").read_text().split("---", 2)[2]
+def build(lang):
+    config = LANGUAGES[lang]
+    regular, bold = register_fonts(config["fonts"])
+    wrap = {"wordWrap": "CJK"} if lang == "ja" else {}
+    source = resolve_liquid((ROOT / config["source"]).read_text().split("---", 2)[2], lang)
     sections = re.split(r"^## (.+)$", source, flags=re.M)
     styles = getSampleStyleSheet()
-    styles.add(ParagraphStyle("CVTitle", fontName="Helvetica-Bold", fontSize=23, leading=28, textColor=colors.HexColor("#a3122f"), spaceAfter=5))
-    styles.add(ParagraphStyle("CVSection", fontName="Helvetica-Bold", fontSize=12, leading=16, textColor=colors.HexColor("#a3122f"), spaceBefore=10, spaceAfter=6, keepWithNext=True))
-    styles.add(ParagraphStyle("CVBody", fontName="Helvetica", fontSize=9.5, leading=12.5, spaceAfter=4, alignment=TA_LEFT))
-    styles.add(ParagraphStyle("CVRole", parent=styles["CVBody"], fontName="Helvetica-Bold", keepWithNext=True))
+    styles.add(ParagraphStyle("CVTitle", fontName=bold, fontSize=23, leading=28, textColor=colors.HexColor("#a3122f"), spaceAfter=5))
+    styles.add(ParagraphStyle("CVSection", fontName=bold, **wrap, fontSize=12, leading=16, textColor=colors.HexColor("#a3122f"), spaceBefore=10, spaceAfter=6, keepWithNext=True))
+    styles.add(ParagraphStyle("CVBody", fontName=regular, **wrap, fontSize=9.5, leading=12.5, spaceAfter=4, alignment=TA_LEFT))
+    styles.add(ParagraphStyle("CVRole", parent=styles["CVBody"], fontName=bold, keepWithNext=True))
     header = Table([[[Paragraph("Kaisar Dauyey", styles["CVTitle"]),
-                      Paragraph("Curriculum vitae · kays3.github.io", styles["CVBody"])],
+                      Paragraph(f"{config['subtitle']} · kays3.github.io", styles["CVBody"])],
                      CircularPortrait(ROOT / "images/kaisar-dauyey-portrait.jpg")]],
                    colWidths=[A4[0] - 38 * mm - 28 * mm, 28 * mm])
     header.setStyle(TableStyle([
@@ -77,7 +160,8 @@ def build():
     ]))
     story = [header]
     intro = re.search(r'<p class="page-intro">(.*?)</p>', sections[0], re.S)
-    story.append(Paragraph(rich(intro.group(1)), styles["CVBody"]))
+    if intro:
+        story.append(Paragraph(rich(intro.group(1)), styles["CVBody"]))
     for heading, body in zip(sections[1::2], sections[2::2]):
         story.append(Paragraph(escape(heading), styles["CVSection"]))
         if 'class="timeline"' in body:
@@ -99,15 +183,19 @@ def build():
                     story.append(Paragraph(("• " + rich(line[2:])) if line.startswith("- ") else rich(line), styles["CVBody"]))
     def footer(canvas, doc):
         canvas.saveState()
-        canvas.setFont("Helvetica", 8)
+        canvas.setFont(regular, 8)
         canvas.setFillColor(colors.HexColor("#666666"))
-        canvas.drawString(19 * mm, 12 * mm, "Kaisar Dauyey | Curriculum vitae")
+        canvas.drawString(19 * mm, 12 * mm, f"Kaisar Dauyey | {config['subtitle']}")
         canvas.drawRightString(A4[0] - 19 * mm, 12 * mm, str(doc.page))
         canvas.restoreState()
-    OUTPUT.parent.mkdir(exist_ok=True)
-    SimpleDocTemplate(str(OUTPUT), pagesize=A4, rightMargin=19*mm, leftMargin=19*mm, topMargin=18*mm, bottomMargin=20*mm, title="Kaisar Dauyey - Curriculum vitae", author="Kaisar Dauyey").build(story, onFirstPage=footer, onLaterPages=footer)
-    print(OUTPUT)
+    output = ROOT / config["output"]
+    output.parent.mkdir(exist_ok=True)
+    SimpleDocTemplate(str(output), pagesize=A4, rightMargin=19*mm, leftMargin=19*mm, topMargin=18*mm, bottomMargin=20*mm, title=f"Kaisar Dauyey - {config['subtitle']}", author="Kaisar Dauyey", lang=lang).build(story, onFirstPage=footer, onLaterPages=footer)
+    print(output)
 
 
 if __name__ == "__main__":
-    build()
+    for code in sys.argv[1:] or LANGUAGES:
+        if code not in LANGUAGES:
+            sys.exit(f"Unknown language {code!r}; choose from {', '.join(LANGUAGES)}")
+        build(code)

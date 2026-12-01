@@ -1,7 +1,7 @@
 ---
 layout: "translated"
 title: "Резюме"
-description: "Мой путь в медицине и науке: образование, работа, преподавание и профессиональная подготовка."
+description: "Резюме Кайсара Дауеева: клиническая практика, трансляционные исследования, образование, квалификация, преподавание и методы."
 permalink: "/ru/cv/"
 lang: "ru"
 english_url: "/cv/"
@@ -12,19 +12,78 @@ banner_quote: "Experience is not what happens to a man; it is what a man does wi
 banner_quote_source: "https://www.quotationspage.com/quote/24956.html"
 ---
 
-<p class="page-intro">Мой путь в медицине и науке: образование, работа, преподавание и профессиональная подготовка.</p><p><a href="{{ site.baseurl }}/files/kaisar-dauyey-cv.pdf">Скачать CV на английском (PDF)</a></p>
-<section class="reading-section"><h2>Текущая должность</h2><h3>Постдокторант, Университет Хоккайдо</h3><p>С 2026 года</p><p>{% assign cv_language = page.lang | default: 'en' %}{{ site.data.current_research[cv_language].body }}</p></section>
-<section class="reading-section"><h2>Клинический и исследовательский опыт</h2><div class="timeline"><div class="timeline-item"><div class="timeline-date">С 2026 года</div><div><h3>Клинический специалист, IQVIA, удалённо</h3><p>Оцениваю состояние участников международных клинических исследований с помощью стандартных неврологических и психиатрических шкал.</p></div></div>
-<div class="timeline-item"><div class="timeline-date">С сентября 2025 года по март 2026 года</div><div><h3>Врач общей практики, Dau-Med Clinics</h3><p>Приём взрослых пациентов в Шымкенте. Обследование при острых и хронических заболеваниях, планирование лечения, последующее наблюдение и связь с другими специалистами.</p></div></div>
-<div class="timeline-item"><div class="timeline-date">С апреля по август 2025 года</div><div><h3>Постдокторант, Academia Sinica</h3><p>Занимался геномикой и вычислительной биологией в Тайбэе. Завершил исследование H. pylori, начатое в Казахстане.</p></div></div>
-<div class="timeline-item"><div class="timeline-date">С сентября 2024 года по март 2025 года</div><div><h3>Резидент по внутренним болезням, Nazarbayev University</h3><p>Работал со взрослыми пациентами в стационаре и поликлинике под руководством старших врачей. В марте 2025 года добровольно вышел из программы, чтобы занять исследовательскую должность и завершить работу по H. pylori.</p></div></div>
-<div class="timeline-item"><div class="timeline-date">С декабря 2023 года по сентябрь 2025 года</div><div><h3>Младший научный сотрудник, Институт генетики и физиологии</h3><p>В Алматы занимался привлечением пациентов, получением согласия, сбором клинических данных, посевами и анализом устойчивости к антибиотикам. Участвовал в анализе результатов и подготовке статей.</p></div></div>
-<div class="timeline-item"><div class="timeline-date">С 2021 по 2023 год</div><div><h3>Исследовательская программа Special Research Student, OIST</h3><p>Эволюционная геномика, молекулярная биология и вычислительный анализ.</p></div></div>
-<div class="timeline-item"><div class="timeline-date">Публикация 2020 года</div><div><h3>Совместная работа с CHUV и Университетом Лозанны</h3><p>Участвовал в исследовании нарушений речи после инсульта. Анализировали КТ 80 пациентов и 30 участников контрольной группы.</p></div></div>
-<div class="timeline-item"><div class="timeline-date">2019 год</div><div><h3>Электив по консультативной психиатрии, UPMC</h3><p>Участвовал в психиатрических консультациях, структурированных интервью и совместном разборе сложных клинических случаев.</p></div></div>
-<div class="timeline-item"><div class="timeline-date">2018 год</div><div><h3>Приглашённый исследователь, Университет Квинсленда</h3><p>Обучался методам биомедицинских исследований и работал с международной научной группой.</p></div></div></div></section>
-<section class="reading-section"><h2>Образование</h2><ul><li>С 2019 по 2024 год: PhD по генетике, SOKENDAI, Япония. Стипендия MEXT.</li><li>С 2015 по 2019 год: Doctor of Medicine (MD), Nazarbayev University.</li><li>С 2010 по 2015 год: бакалавриат по биологическим наукам, Nazarbayev University.</li></ul><p><a href="https://ir.soken.ac.jp/records/2000266">Диссертация в репозитории SOKENDAI ↗</a></p></section>
-<section class="reading-section" id="teaching"><h2>Преподавание</h2><p>С октября 2024 года по январь 2025 года готовил четырёх студентов к USMLE Step 1. Основными предметами были патология, микробиология и фармакология. Старался прежде всего объяснить механизм, чтобы заученное стало понятным.</p></section>
-<section class="reading-section"><h2>Медицинская квалификация</h2><ul><li>Сертификация ECFMG действительна до 2029 года.</li><li>Сертификат врача общей практики Республики Казахстан действителен до сентября 2030 года.</li><li>USMLE Step 1: сдан в 2021 году. Step 2 CK: сдан в 2022 году.</li></ul></section>
-<section class="reading-section" id="honours"><h2>Стипендии</h2><p>Стипендия правительства Японии MEXT на обучение в докторантуре с 2019 по 2024 год. Стипендии Nazarbayev University на бакалавриат и MD с 2010 по 2019 год.</p></section><section class="reading-section" id="languages"><h2>Языки</h2><p>Английский: IELTS 8.5, основной язык научной работы. Японский: JLPT N2, использую в профессиональном общении. Русский и казахский: родные языки.</p></section>
-<section class="reading-section"><h2>Научные руководители</h2><p>Shinji Nakaoka · Hokkaido University · <a href="mailto:snakaoka@sci.hokudai.ac.jp">snakaoka@sci.hokudai.ac.jp</a></p><p>Yasukazu Nakamura · National Institute of Genetics / SOKENDAI · <a href="mailto:yn@nig.ac.jp">yn@nig.ac.jp</a></p></section>
+<div class="cv-intro">
+  <img class="cv-photo" src="{{ site.baseurl }}/images/kaisar-golden-kamui-inspired.webp" alt="Портрет Кайсара Дауеева в стиле аниме под цветущей сакурой" width="192" height="192" decoding="async">
+  <p><a class="about-button" href="{{ site.baseurl }}/files/kaisar-dauyey-cv-ru.pdf" download>Скачать резюме (PDF)</a></p>
+</div>
+
+## Текущая должность
+
+<div class="timeline">
+  <div class="timeline-item"><div class="timeline-date">С 2026 года</div><div><h3>Постдокторант</h3><p>Университет Хоккайдо · Япония</p><p>{% assign cv_language = page.lang | default: 'en' %}{{ site.data.current_research[cv_language].body }}</p></div></div>
+</div>
+
+## Клиническая практика и исследования
+
+<div class="timeline">
+  <div class="timeline-item"><div class="timeline-date">С 2026 года</div><div><h3>Клинический специалист, удалённо</h3><p>IQVIA · Алматы, Казахстан</p><p>Дистанционная оценка участников международных клинических исследований по стандартизированным неврологическим и психиатрическим шкалам с соблюдением протокола и требований к качеству данных.</p></div></div>
+  <div class="timeline-item"><div class="timeline-date">Сентябрь 2025 – март 2026</div><div><h3>Врач общей практики</h3><p>Dau-Med Clinics · Шымкент, Казахстан</p><p>Самостоятельный амбулаторный приём взрослых: оценка острых и хронических состояний, планирование лечения, наблюдение, ведение документации и взаимодействие с другими специалистами.</p></div></div>
+  <div class="timeline-item"><div class="timeline-date">Апрель – август 2025</div><div><h3>Постдокторант</h3><p>Academia Sinica · Тайбэй, Тайвань</p><p>Геномика и вычислительная биология. Завершил исследование <em>Helicobacter pylori</em>, начатое в Казахстане, и углубил вычислительную подготовку перед возвращением к клинической практике.</p></div></div>
+  <div class="timeline-item"><div class="timeline-date">Сентябрь 2024 – март 2025</div><div><h3>Резидент по внутренним болезням</h3><p>Nazarbayev University School of Medicine · Астана, Казахстан</p><p>Ведение взрослых терапевтических пациентов в стационаре и амбулаторно под руководством старших врачей: поступления, ежедневные обходы, планирование лечения. В марте 2025 года добровольно вышел из резидентуры, чтобы занять должность постдокторанта и завершить исследование <em>H. pylori</em>, которым руководил. Уход не был связан с вопросами профессионального поведения или дисциплины.</p></div></div>
+  <div class="timeline-item"><div class="timeline-date">Декабрь 2023 – сентябрь 2025</div><div><h3>Младший научный сотрудник</h3><p>Институт генетики и физиологии · Алматы, Казахстан</p><p>Руководил клиническим исследованием <em>Helicobacter pylori</em> с участием пациентов: набор участников, информированное согласие, клинические данные, культивирование, эпидемиология, устойчивость к антибиотикам, анализ и подготовка статей.</p></div></div>
+  <div class="timeline-item"><div class="timeline-date">2021 – 2023</div><div><h3>Special Research Student</h3><p>Okinawa Institute of Science and Technology Graduate University (OIST) · Япония</p><p>Эволюционная геномика, молекулярная биология и вычислительный анализ в международной и междисциплинарной исследовательской среде OIST.</p></div></div>
+  <div class="timeline-item"><div class="timeline-date">Публикация 2020 года</div><div><h3>Вычислительная нейровизуализация нарушений речи после острого инсульта</h3><p>Laboratory for Research in Neuroimaging, CHUV / Лозаннский университет · Швейцария</p><p>Соавтор исследования по вычислительной нейронауке о нейроклинических признаках афазии на основе количественной нативной КТ 80 пациентов с острым ишемическим инсультом и 30 человек контрольной группы.</p><p>Участвовал в работе, сочетавшей воксельную количественную оценку, автоматическое картирование очагов, пространственную нормализацию и анализ главных компонент неврологических профилей по шкале NIHSS.</p><p>Работал с многомерным анализом связи мозга и поведения, который связал нарушения речи с распределёнными изменениями серого и белого вещества.</p></div></div>
+  <div class="timeline-item"><div class="timeline-date">2019</div><div><h3>Электив по консультативной психиатрии</h3><p>University of Pittsburgh Medical Center (UPMC) · США</p><p>Психиатрические консультации, структурированные клинические интервью и междисциплинарный разбор пациентов со сложной соматической патологией.</p></div></div>
+  <div class="timeline-item"><div class="timeline-date">2018</div><div><h3>Приглашённый исследователь</h3><p>Университет Квинсленда · Австралия</p><p>Подготовка в области биомедицинских исследований и международное научное сотрудничество.</p></div></div>
+</div>
+
+## Образование
+
+<div class="timeline">
+  <div class="timeline-item"><div class="timeline-date">2019 – 2024</div><div><h3>PhD по генетике</h3><p>SOKENDAI, The Graduate University for Advanced Studies · Япония</p><p>Стипендиат MEXT · <a href="https://ir.soken.ac.jp/records/2000266">Диссертация: <em>Deciphering Intelligence in Ancient Humans and Adaptation in Coral Reef Fish</em></a></p></div></div>
+  <div class="timeline-item"><div class="timeline-date">2015 – 2019</div><div><h3>Doctor of Medicine (MD)</h3><p>Nazarbayev University School of Medicine · Казахстан</p></div></div>
+  <div class="timeline-item"><div class="timeline-date">2010 – 2015</div><div><h3>Бакалавр биологических наук</h3><p>Nazarbayev University · Казахстан</p></div></div>
+</div>
+
+## Преподавание
+
+<div class="timeline">
+  <div class="timeline-item"><div class="timeline-date">Октябрь 2024 – январь 2025</div><div><h3>Репетитор по USMLE Step 1</h3><p>Частная практика · Астана, Казахстан</p><p>За три месяца подготовил четырёх студентов-медиков, в основном по патологии, микробиологии и фармакологии. Делал упор на понимание механизмов, а не на заучивание, и подстраивал темп под каждого студента.</p></div></div>
+</div>
+
+## Интересы
+
+- **Помощь, ориентированная на человека в целом.** Первичная помощь, преемственность, недифференцированные жалобы, паллиативная помощь и доказательства, применимые в реальной клинике. [Подробнее]({{ site.baseurl }}/ru/clinical-practice/).
+- **Диагностическая медицина.** Тканевая и цифровая патология, молекулярная диагностика наследственного рака, клиническая микробиология. [Подробнее]({{ site.baseurl }}/ru/diagnostic-medicine/).
+- **Инфекционные болезни и геномика.** Устойчивость к противомикробным препаратам, геномика хозяина и патогена, популяционная генетика.
+- **Нейронауки.** Визуализация инсульта, транскриптомика мозга, генетика когнитивных способностей, неврологическая и психиатрическая оценка в клинических исследованиях. [Подробнее]({{ site.baseurl }}/ru/research/#neuroscience).
+
+## Медицинская квалификация
+
+- Сертификация ECFMG. Действительна до 2029 года.
+- Сертификат врача общей практики Республики Казахстан. Действителен до сентября 2030 года.
+- USMLE Step 1. Сдан в 2021 году.
+- USMLE Step 2 CK. Сдан в 2022 году.
+
+## Методы и области
+
+<div class="tag-cloud" aria-label="Клинические и исследовательские методы"><span>общая врачебная практика</span><span>внутренние болезни</span><span>обследование пациентов</span><span>амбулаторная помощь</span><span>медицинская документация</span><span>набор участников</span><span>информированное согласие</span><span>качество клинических данных</span><span>оценки в клинических исследованиях</span><span>цифровая патология</span><span>whole slide imaging</span><span>пространственная биология</span><span>клиническая микробиология</span><span>Python</span><span>R</span><span>секвенирование РНК</span><span>геномика</span><span>биоинформатика</span><span>машинное обучение</span><span>полигенные шкалы</span><span>статистический анализ</span><span>дизайн исследований</span><span>подготовка рукописей</span></div>
+
+## Стипендии
+
+- Стипендия правительства Японии (MEXT), полное финансирование докторантуры, 2019 – 2024.
+- Стипендия Nazarbayev University, полное финансирование бакалавриата и MD, 2010 – 2019.
+
+## Языки
+
+- **Английский:** IELTS 8.5; свободно; рабочий язык в науке.
+- **Японский:** JLPT N2; профессиональный рабочий уровень.
+- **Русский:** родной.
+- **Казахский:** родной.
+
+## Рекомендатели
+
+<div class="timeline timeline--references">
+  <div class="timeline-item"><div class="timeline-date">Текущий руководитель постдокторантуры</div><div><h3>Профессор Синдзи Накаока</h3><p>Faculty of Advanced Life Science</p><p>Университет Хоккайдо · Япония</p><p><a href="mailto:snakaoka@sci.hokudai.ac.jp">snakaoka@sci.hokudai.ac.jp</a></p></div></div>
+  <div class="timeline-item"><div class="timeline-date">Научный руководитель PhD</div><div><h3>Профессор Ясукадзу Накамура</h3><p>National Institute of Genetics / SOKENDAI</p><p>Мисима · Япония</p><p><a href="mailto:yn@nig.ac.jp">yn@nig.ac.jp</a></p></div></div>
+</div>
