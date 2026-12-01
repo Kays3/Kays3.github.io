@@ -1,0 +1,12 @@
+{% assign visitor_language = page.lang | default: 'en' %}
+{% assign visitor_text = site.data.languages[visitor_language].visitors | default: site.data.languages.en.visitors %}
+  <section class="visitor-tracker" aria-labelledby="visitor-tracker-title">
+    <p class="eyebrow">{{ visitor_text.eyebrow }}</p>
+    <h2 id="visitor-tracker-title">{{ visitor_text.title }}</h2>
+    <p class="visitor-tracker__intro">{{ visitor_text.intro }}</p>
+    <a class="visitor-tracker__map" href="https://mapmyvisitors.com/web/1c7ga" aria-label="{{ visitor_text.aria }}" rel="noopener noreferrer">
+      <img src="https://mapmyvisitors.com/map.png?cl=ffffff&amp;w=600&amp;t=tt&amp;d=EbdIQeVXNWfqNGr9-LK8xxs9Vwb5DnKww9qk4xH2RAQ&amp;co=2d78ad&amp;ct=ffffff" alt="{{ visitor_text.alt }}" width="600" height="306" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+      <span class="visitor-tracker__link">{{ visitor_text.link }} <span aria-hidden="true">↗</span></span>
+    </a>
+    <p class="visitor-tracker__note">{{ visitor_text.note }} · MapMyVisitors</p>
+  </section>

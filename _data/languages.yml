@@ -18,6 +18,14 @@ en:
   sitemap: Sitemap
   powered_by: Powered by
   follow: Follow
+  visitors:
+    eyebrow: "Across borders"
+    title: "Visitors worldwide"
+    intro: "A record of the places from which this work has been read."
+    aria: "View visitor locations and statistics on MapMyVisitors"
+    alt: "Map of recorded visitor locations worldwide"
+    link: "Explore visitor statistics"
+    note: "Recorded visits over time"
 ja:
   name: 日本語
   short: 日本語
@@ -38,6 +46,14 @@ ja:
   sitemap: サイトマップ
   powered_by: サイト構築
   follow: リンク
+  visitors:
+    eyebrow: "国境を越えて"
+    title: "世界からの訪問者"
+    intro: "このサイトが読まれてきた場所の記録です。"
+    aria: "MapMyVisitorsで訪問者の地域と統計を見る"
+    alt: "世界各地の訪問者の位置を示す地図"
+    link: "訪問者の統計を見る"
+    note: "これまでの訪問記録"
 ru:
   name: Русский
   short: Рус
@@ -58,6 +74,14 @@ ru:
   sitemap: Карта сайта
   powered_by: Создано на
   follow: Ссылки
+  visitors:
+    eyebrow: "Без границ"
+    title: "Посетители со всего мира"
+    intro: "Места, откуда читали эту работу."
+    aria: "Посмотреть географию и статистику посетителей на MapMyVisitors"
+    alt: "Карта мест, откуда заходили посетители"
+    link: "Статистика посетителей"
+    note: "Посещения за всё время"
 kk:
   name: Қазақша
   short: Қаз
@@ -78,3 +102,11 @@ kk:
   sitemap: Сайт картасы
   powered_by: Негізі
   follow: Сілтемелер
+  visitors:
+    eyebrow: "Шекарадан тыс"
+    title: "Әлем бойынша келушілер"
+    intro: "Бұл жұмыс оқылған жерлердің тізімі."
+    aria: "MapMyVisitors сайтында келушілердің орны мен статистикасын қарау"
+    alt: "Келушілердің әлемдегі орындары көрсетілген карта"
+    link: "Келушілер статистикасы"
+    note: "Барлық уақыттағы келулер"

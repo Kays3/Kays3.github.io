@@ -30,4 +30,6 @@ banner_quote_source: "https://podcasts.apple.com/ca/podcast/aldous-huxley-there-
 
 {% include reef-feature.html %}
 <section class="reading-next reading-next--cats"><figure class="reading-portrait reading-cats"><img src="{{ site.baseurl }}/images/about-cats-golden-kamui.webp" alt="Окинава теңізі аясындағы мысықтар иллюстрациясы" loading="lazy"><figcaption>Жұмыс үстіндегі үнсіз серіктерім.</figcaption></figure><div><h2>Ынтымақтастық</h2><p>Нені білгіңіз келеді? Қолыңызда қандай дерек не үлгі бар? Жазыңыз, әңгімені содан бастайық.</p></div><a href="{{ site.baseurl }}/kk/contact/">Хабарласу →</a></section>
-<nav class="reading-related"><a href="{{ site.baseurl }}/kk/clinical-practice/">Клиникалық тәжірибе</a> <a href="{{ site.baseurl }}/kk/diagnostic-medicine/">Диагностикалық медицина</a> <a href="{{ site.baseurl }}/kk/interests/">Далалық зерттеулер мен қызығушылықтар</a> <a href="{{ site.baseurl }}/kk/cv/">Білім және тәжірибе</a></nav></div>
+<nav class="reading-related"><a href="{{ site.baseurl }}/kk/clinical-practice/">Клиникалық тәжірибе</a> <a href="{{ site.baseurl }}/kk/diagnostic-medicine/">Диагностикалық медицина</a> <a href="{{ site.baseurl }}/kk/interests/">Далалық зерттеулер мен қызығушылықтар</a> <a href="{{ site.baseurl }}/kk/cv/">Білім және тәжірибе</a></nav>
+{% include visitor-tracker.html %}
+</div>

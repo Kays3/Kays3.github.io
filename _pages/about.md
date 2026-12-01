@@ -71,14 +71,5 @@ redirect_from:
 
   <section class="reading-next reading-next--cats" aria-labelledby="conversation-title"><figure class="reading-portrait reading-cats"><div class="cat-animation"><img src="{{ site.baseurl }}/images/about-cats-golden-kamui.webp" alt="Golden Kamui-inspired collage of black cats, tabbies, a black-and-white cat, and a calico by the Okinawa sea" width="896" height="1120" loading="lazy">{% for cat in (1..5) %}<img class="cat-blink cat-blink--{{ cat }}" src="{{ site.baseurl }}/images/about-cats-blink.webp" alt="" aria-hidden="true" width="896" height="1120" decoding="async">{% endfor %}</div><figcaption><span>Critical inspiration for research work.</span><button class="cat-animation-toggle" type="button" aria-pressed="false" hidden>Pause animation</button></figcaption></figure><div><p class="eyebrow">Collaboration</p><h2 id="conversation-title">What question are you working on?</h2><p>Tell me what you want to understand and what evidence you have.</p></div><a class="about-button about-button--primary" href="/contact/">Get in touch →</a></section>
   <nav class="reading-related" aria-label="More about Kaisar"><a href="/clinical-practice/">Clinical practice</a><a href="/diagnostic-medicine/">Diagnostic medicine</a><a href="/interests/">Fieldwork and interests</a><a href="/cv/">CV and training</a></nav>
-  <section class="visitor-tracker" aria-labelledby="visitor-tracker-title">
-    <p class="eyebrow">Across borders</p>
-    <h2 id="visitor-tracker-title">Visitors worldwide</h2>
-    <p class="visitor-tracker__intro">A record of the places from which this work has been read.</p>
-    <a class="visitor-tracker__map" href="https://mapmyvisitors.com/web/1c7ga" aria-label="View visitor locations and statistics on MapMyVisitors" rel="noopener noreferrer">
-      <img src="https://mapmyvisitors.com/map.png?cl=ffffff&amp;w=600&amp;t=tt&amp;d=EbdIQeVXNWfqNGr9-LK8xxs9Vwb5DnKww9qk4xH2RAQ&amp;co=2d78ad&amp;ct=ffffff" alt="Map of recorded visitor locations worldwide" width="600" height="306" loading="lazy" decoding="async" referrerpolicy="no-referrer">
-      <span class="visitor-tracker__link">Explore visitor statistics <span aria-hidden="true">↗</span></span>
-    </a>
-    <p class="visitor-tracker__note">Recorded visits over time · MapMyVisitors</p>
-  </section>
+{% include visitor-tracker.html %}
 </div>

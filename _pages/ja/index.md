@@ -30,4 +30,6 @@ banner_quote_source: "https://podcasts.apple.com/ca/podcast/aldous-huxley-there-
 
 {% include reef-feature.html %}
 <section class="reading-next reading-next--cats"><figure class="reading-portrait reading-cats"><img src="{{ site.baseurl }}/images/about-cats-golden-kamui.webp" alt="沖縄の海辺を背景にした猫たちのイラスト" loading="lazy"><figcaption>研究を続ける力をくれる猫たち。</figcaption></figure><div><h2>共同研究</h2><p>取り組んでいる問いと、手元にあるデータや試料についてお聞かせください。</p></div><a href="{{ site.baseurl }}/ja/contact/">お問い合わせ →</a></section>
-<nav class="reading-related"><a href="{{ site.baseurl }}/ja/clinical-practice/">臨床診療</a> <a href="{{ site.baseurl }}/ja/diagnostic-medicine/">診断医学</a> <a href="{{ site.baseurl }}/ja/interests/">フィールドワークと関心分野</a> <a href="{{ site.baseurl }}/ja/cv/">経歴と教育</a></nav></div>
+<nav class="reading-related"><a href="{{ site.baseurl }}/ja/clinical-practice/">臨床診療</a> <a href="{{ site.baseurl }}/ja/diagnostic-medicine/">診断医学</a> <a href="{{ site.baseurl }}/ja/interests/">フィールドワークと関心分野</a> <a href="{{ site.baseurl }}/ja/cv/">経歴と教育</a></nav>
+{% include visitor-tracker.html %}
+</div>
