@@ -25,14 +25,23 @@ The site is deployed from the `master` branch at <https://kays3.github.io/>.
 
 ## Downloadable CV
 
-The PDF is generated from `_pages/cv.md`. After editing CV content, regenerate it:
+Each language has its own CV page and PDF, generated from the matching page:
+
+| Language | Page | PDF |
+|---|---|---|
+| English | `_pages/cv.md` | `files/kaisar-dauyey-cv.pdf` |
+| Japanese | `_pages/ja/cv.md` | `files/kaisar-dauyey-cv-ja.pdf` |
+| Russian | `_pages/ru/cv.md` | `files/kaisar-dauyey-cv-ru.pdf` |
+| Kazakh | `_pages/kk/cv.md` | `files/kaisar-dauyey-cv-kk.pdf` |
+
+The translated pages mirror the English page section by section, so edit all four when the CV changes. Then regenerate the PDFs:
 
 ```bash
-python3 -m pip install reportlab
-python3 scripts/build_cv_pdf.py
+python3 -m pip install reportlab pyyaml
+python3 scripts/build_cv_pdf.py          # all languages; or e.g. `ja ru`
 ```
 
-Commit `files/kaisar-dauyey-cv.pdf` together with the content update.
+Russian and Kazakh need a Cyrillic TrueType font (DejaVu Sans or Arial) and Japanese a Japanese TrueType font (IPA Gothic or Arial Unicode); the script finds the usual macOS and Linux copies, or set `CV_FONT_REGULAR`. Commit the PDFs together with the content update.
 
 ## Credits
 
