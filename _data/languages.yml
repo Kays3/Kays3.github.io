@@ -1,5 +1,6 @@
 en:
   name: English
+  short: Eng
   clinical-practice: Clinical Practice
   home: Home
   research: Research
@@ -19,6 +20,7 @@ en:
   follow: Follow
 ja:
   name: 日本語
+  short: 日本語
   clinical-practice: 臨床診療
   home: ホーム
   research: 研究
@@ -38,6 +40,7 @@ ja:
   follow: リンク
 ru:
   name: Русский
+  short: Рус
   clinical-practice: Клиническая практика
   home: Главная
   research: Исследования
@@ -57,6 +60,7 @@ ru:
   follow: Ссылки
 kk:
   name: Қазақша
+  short: Қаз
   clinical-practice: Клиникалық тәжірибе
   home: Басты бет
   research: Зерттеулер
