@@ -30,4 +30,6 @@ banner_quote_source: "https://podcasts.apple.com/ca/podcast/aldous-huxley-there-
 
 {% include reef-feature.html %}
 <section class="reading-next reading-next--cats"><figure class="reading-portrait reading-cats"><img src="{{ site.baseurl }}/images/about-cats-golden-kamui.webp" alt="Иллюстрация кошек на фоне моря Окинавы" loading="lazy"><figcaption>Мои неизменные спутники в работе.</figcaption></figure><div><h2>Сотрудничество</h2><p>Напишите, что вы хотите понять. Какие у вас есть наблюдения, данные или образцы? С этого и начнём.</p></div><a href="{{ site.baseurl }}/ru/contact/">Связаться →</a></section>
-<nav class="reading-related"><a href="{{ site.baseurl }}/ru/clinical-practice/">Клиническая практика</a> <a href="{{ site.baseurl }}/ru/diagnostic-medicine/">Диагностическая медицина</a> <a href="{{ site.baseurl }}/ru/interests/">Полевые исследования и интересы</a> <a href="{{ site.baseurl }}/ru/cv/">Образование и опыт</a></nav></div>
+<nav class="reading-related"><a href="{{ site.baseurl }}/ru/clinical-practice/">Клиническая практика</a> <a href="{{ site.baseurl }}/ru/diagnostic-medicine/">Диагностическая медицина</a> <a href="{{ site.baseurl }}/ru/interests/">Полевые исследования и интересы</a> <a href="{{ site.baseurl }}/ru/cv/">Образование и опыт</a></nav>
+{% include visitor-tracker.html %}
+</div>
