@@ -1,6 +1,6 @@
 # Illustrated portrait
 
-Created with the built-in image generation tool on 2026-10-08 from the portrait provided by the user. Original photographic portrait is retained. The website uses an optimized WebP version.
+Created with the built-in image generation tool on 2026-10-08 from the portrait provided by the user. The CV pages use the WebP illustration. The downloadable CVs and default social preview use its JPEG version.
 
 ## Final prompt
 
