@@ -149,7 +149,7 @@ def build(lang):
     styles.add(ParagraphStyle("CVRole", parent=styles["CVBody"], fontName=bold, keepWithNext=True))
     header = Table([[[Paragraph("Kaisar Dauyey", styles["CVTitle"]),
                       Paragraph(f"{config['subtitle']} · kays3.github.io", styles["CVBody"])],
-                     CircularPortrait(ROOT / "images/kaisar-dauyey-portrait.jpg")]],
+                     CircularPortrait(ROOT / "images/kaisar-golden-kamui-inspired.jpg")]],
                    colWidths=[A4[0] - 38 * mm - 28 * mm, 28 * mm])
     header.setStyle(TableStyle([
         ("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
