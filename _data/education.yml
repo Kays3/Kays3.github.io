@@ -1,0 +1,118 @@
+resources:
+  - key: cells
+    image: research/geneformer-artistic-banner.webp
+    links:
+      - https://github.com/Kays3/geneformer-petadimension-starter/blob/main/tutorial/00-start-here.md
+      - https://github.com/Kays3/geneformer-petadimension-starter/blob/main/quickstart/img/umap_300_cells.png
+      - https://github.com/Kays3/geneformer-research-methods#run-the-first-benchmark
+  - key: ocean
+    image: research/reef-fish-transposable-elements-art.webp
+    links:
+      - https://github.com/Kays3/TE_Ocean_Acidification_Evidence#visual-tour
+      - https://github.com/Kays3/TE_Ocean_Acidification_Evidence/blob/main/evidence/index.md
+  - key: medicine
+    image: education/consultation.webp
+    links:
+      - https://kays3.github.io/step3-trainer-public/
+      - https://github.com/Kays3/step3-trainer-public/blob/main/CONTRIBUTING.md
+  - key: anemone
+    image: research/marine/entacmaea-symbiosis-illustration.webp
+    links:
+      - https://github.com/Kays3/entacmea-research#reference-transcriptome-snapshot
+      - https://github.com/Kays3/entacmea-research/tree/main/results/figures
+en:
+  title: Education
+  intro: Explore a cell map, read evidence from reef fish, or make a clinical decision. Each exercise starts with a public figure or a browser tool you can use without installing software.
+  check: Check your reasoning
+  cells:
+    title: Read a Geneformer cell map
+    body: Geneformer represents each cell as a vector derived from its ranked gene expression. Open the map of 300 blood cells. Find a group with the same cell-type label, then look for a boundary where labels mix. Where did those labels come from?
+    answer: The labels come from clustering the same dataset. Agreement is a useful consistency check. Independent labels would give a stronger test of cell identity. For a coding exercise, the methods repository includes an offline benchmark that runs on synthetic counts.
+    links: [Start the tutorial, Open the cell map, Try the benchmark]
+  ocean:
+    title: What can a reef-fish figure tell us?
+    body: Follow the ocean acidification poster from parental and developmental exposures to the spiny damselfish brain. Pick one transposable element near a candidate gene in the functional map. Write one observation you can defend and one question the map leaves open.
+    answer: Genomic proximity can nominate a gene for follow-up. Establishing that the element regulates that gene would require additional evidence. Compare your interpretation with the authors’ evidence register.
+    links: [Explore the figures, Read the evidence register]
+  medicine:
+    title: Move the diagnostic threshold
+    body: Open ROC & 2×2 in the Step 3 Trainer. Hold prevalence fixed. Before you lower the cutoff, predict what will happen to false negatives and false positives. Move the slider and check the patient counts.
+    answer: A lower cutoff calls more results positive. It can catch cases that were missed and can also flag more people without disease. Sensitivity can rise while specificity falls.
+    links: [Open the trainer, Contribute a lesson]
+  anemone:
+    title: Compare an anemone and its partners
+    body: The bubble-tip anemone notebook shows three distributions of GC content. Compare the assembly before filtering, the host-enriched transcripts and the putative symbiont fraction. Which features overlap?
+    answer: A shift between distributions helps assess the filtering step. Overlap leaves individual transcripts ambiguous. Assigning their origin requires additional evidence such as sequence similarity.
+    links: [Compare the three plots, Browse the figures]
+ja:
+  title: 学習教材
+  intro: 細胞の地図を読み、サンゴ礁の魚の研究図を検討し、臨床判断を試せます。各課題は、ソフトウェアをインストールせずに使える公開図やブラウザー教材から始められます。リンク先の教材は英語です。
+  check: 考え方を確認する
+  cells:
+    title: Geneformerの細胞地図を読む
+    body: Geneformerは遺伝子発現の順位から各細胞をベクトルで表現します。血液細胞300個の地図で、同じ細胞型が集まる領域と、ラベルが混ざる境界を探してください。ラベルはどのように付けられたでしょうか。
+    answer: ラベルは同じデータのクラスタリングに由来します。一致すれば結果の整合性を確認できます。細胞型を検証するには独立したラベルが有用です。コードも試したい方は、合成データを使うオフラインのベンチマークに進めます。
+    links: [入門教材を読む, 細胞地図を開く, ベンチマークを試す]
+  ocean:
+    title: 海洋酸性化の研究図を読む
+    body: ポスターで、親世代と発生期の曝露条件をスズメダイの脳で調べた研究をたどります。機能マップで候補遺伝子の近くにある転移因子を一つ選び、図から読み取れる観察と、まだ答えの出ない問いを一つずつ書いてください。
+    answer: ゲノム上の近さは追試の候補を選ぶ手がかりです。その因子が遺伝子を制御することを示すには追加の証拠が必要です。自分の解釈を研究の証拠一覧と照合してください。
+    links: [研究図を見る, 証拠一覧を読む]
+  medicine:
+    title: 診断の閾値を動かす
+    body: Step 3 Trainerの「ROC & 2×2」を開き、有病率を固定します。閾値を下げる前に、偽陰性と偽陽性の人数がどう変わるか予想し、スライダーを動かして確認してください。
+    answer: 閾値を下げると陽性と判定される人が増え、見逃していた症例を拾える一方で、疾患のない人も陽性になり得ます。感度は上がり、特異度は下がり得ます。
+    links: [トレーナーを開く, 教材の改善に参加する]
+  anemone:
+    title: イソギンチャクと共生生物を比べる
+    body: タマイタダキイソギンチャクの研究ノートで、フィルタリング前、宿主由来の配列を多く含む群、共生生物由来と推定される群のGC含量の分布を比べてください。どの部分が重なりますか。
+    answer: 分布の変化はフィルタリングを評価する手がかりです。重なる部分では個々の転写産物の由来が曖昧なため、配列の類似性など別の証拠も必要です。
+    links: [三つの分布を比較する, 研究図を見る]
+ru:
+  title: Образование
+  intro: Изучите карту клеток, разберите результаты исследования рифовых рыб или примите решение в клинической задаче. Для начала достаточно браузера. Исходные материалы доступны на английском.
+  check: Проверить рассуждение
+  cells:
+    title: Как читать карту клеток Geneformer
+    body: Geneformer представляет клетку вектором на основе рангов экспрессии генов. На карте 300 клеток крови найдите скопление клеток одного типа и границу, где метки смешиваются. Как исследователи получили эти метки?
+    answer: Метки получены кластеризацией тех же данных. Совпадение помогает проверить согласованность результатов. Для проверки клеточной идентичности полезны независимые метки. В репозитории методов можно также запустить автономный тест на синтетических данных.
+    links: [Начать урок, Открыть карту клеток, Запустить тест]
+  ocean:
+    title: Какие выводы позволяет сделать рисунок?
+    body: На плакате об окислении океана проследите, как экспозиция у родителей и в период развития связана с исследованием мозга рифовой рыбы. Выберите на карте мобильный элемент рядом с геном-кандидатом. Запишите одно наблюдение и один вопрос, который остаётся открытым.
+    answer: Близость в геноме помогает выбрать кандидата для дальнейшего исследования. Чтобы установить, регулирует ли элемент этот ген, нужны дополнительные данные. Сверьте свой вывод с реестром доказательств.
+    links: [Изучить рисунки, Открыть реестр доказательств]
+  medicine:
+    title: Измените диагностический порог
+    body: Откройте ROC & 2×2 в тренажёре Step 3 и зафиксируйте распространённость болезни. Предскажите, как при снижении порога изменится число ложноотрицательных и ложноположительных результатов. Затем сдвиньте ползунок и проверьте числа.
+    answer: При более низком пороге положительных результатов становится больше. Тест может выявить пропущенные случаи и одновременно дать больше ложноположительных результатов. Чувствительность может вырасти, а специфичность снизиться.
+    links: [Открыть тренажёр, Предложить урок]
+  anemone:
+    title: Сравните актинию и её симбионтов
+    body: В открытом исследовательском дневнике сравните распределения GC-состава до фильтрации, во фракции, обогащённой транскриптами хозяина, и среди предполагаемых транскриптов симбионтов. Где распределения перекрываются?
+    answer: Сдвиг распределений помогает оценить фильтрацию. В области перекрытия происхождение отдельных транскриптов остаётся неопределённым. Для уточнения нужны дополнительные данные, например сходство последовательностей.
+    links: [Сравнить три графика, Посмотреть рисунки]
+kk:
+  title: Білім беру
+  intro: Жасушалар картасын оқып, риф балықтары туралы зерттеудің деректерін талдаңыз немесе клиникалық шешім қабылдап көріңіз. Әр тапсырманы бастау үшін браузер жеткілікті. Сілтемедегі материалдар ағылшын тілінде.
+  check: Пайымыңызды тексеріңіз
+  cells:
+    title: Geneformer жасушалар картасын оқыңыз
+    body: Geneformer гендер экспрессиясының рангі бойынша әр жасушаны вектор түрінде сипаттайды. 300 қан жасушасының картасынан бір типтегі жасушалар шоғырын және әртүрлі белгілер араласқан аймақты табыңыз. Жасуша типінің белгілері қалай алынған?
+    answer: Белгілер осы деректерді кластерлеу арқылы алынған. Сәйкестік нәтижелердің үйлесімділігін бағалауға көмектеседі. Жасуша типін тексеру үшін тәуелсіз белгілер пайдалы. Әдістер репозиторийінде синтетикалық деректермен офлайн сынақ өткізуге болады.
+    links: [Кіріспе сабақты оқу, Жасушалар картасын ашу, Сынақты орындау]
+  ocean:
+    title: Риф балықтары туралы суреттен қандай қорытынды жасауға болады?
+    body: Мұхиттың қышқылдануы туралы постерден ата-аналық ұрпақ пен даму кезеңіндегі әсердің риф балығының миында қалай зерттелгенін қараңыз. Картадан үміткер генге жақын бір қозғалмалы генетикалық элементті таңдаңыз. Бір бақылау мен бір ашық сұрақты жазып көріңіз.
+    answer: Геномдағы жақындық келесі зерттеуге үміткер таңдауға көмектеседі. Элементтің сол генді реттейтінін көрсету үшін қосымша дәлел керек. Өз тұжырымыңызды дәлелдер тізілімімен салыстырыңыз.
+    links: [Зерттеу суреттерін қарау, Дәлелдер тізілімін оқу]
+  medicine:
+    title: Диагностикалық шекті өзгертіңіз
+    body: Step 3 тренажерында ROC & 2×2 бөлімін ашыңыз. Аурудың таралуын тұрақты қалдырыңыз. Шекті төмендеткенде жалған теріс және жалған оң нәтижелер саны қалай өзгеретінін болжаңыз. Содан кейін жүгірткіні жылжытып, сандарды тексеріңіз.
+    answer: Шек төмендегенде оң нәтиже саны артады. Тест бұрын анықталмаған жағдайларды табуы мүмкін, сонымен қатар ауруы жоқ адамдарда да оң нәтиже жиілеуі ықтимал. Сезімталдық артып, ерекшелік төмендеуі мүмкін.
+    links: [Тренажерды ашу, Сабақ ұсыну]
+  anemone:
+    title: Актиния мен оның серіктестерін салыстырыңыз
+    body: Актиния туралы зерттеу дәптеріндегі GC құрамының үш үлестірімін қараңыз. Сүзуге дейінгі деректерді, иесінің транскрипттері басым топты және симбионтқа тиесілі деп болжанған топты салыстырыңыз. Қай бөліктері қабаттасады?
+    answer: Үлестірімнің ығысуы сүзу нәтижесін бағалауға көмектеседі. Қабаттасқан аймақта жекелеген транскрипттердің шығу тегі белгісіз. Оны анықтау үшін тізбектердің ұқсастығы сияқты қосымша дәлел қажет.
+    links: [Үш графикті салыстыру, Зерттеу суреттерін қарау]

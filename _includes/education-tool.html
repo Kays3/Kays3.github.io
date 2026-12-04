@@ -3,5 +3,6 @@
 <section class="reading-section" id="education" aria-labelledby="education-title">
   <h2 id="education-title">{{ education.title }}</h2>
   <p>{{ education.text }}</p>
-  <p><a href="https://kays3.github.io/step3-trainer-public/">{{ education.open }}</a> · <a href="https://github.com/Kays3/step3-trainer-public/blob/main/CONTRIBUTING.md">{{ education.contribute }}</a></p>
+  {% assign education_prefix = "" %}{% unless education_lang == "en" %}{% assign education_prefix = "/" | append: education_lang %}{% endunless %}
+  <p><a href="{{ education_prefix | append: '/education/' | relative_url }}">{{ education.browse }}</a> · <a href="https://kays3.github.io/step3-trainer-public/">{{ education.open }}</a> · <a href="https://github.com/Kays3/step3-trainer-public/blob/main/CONTRIBUTING.md">{{ education.contribute }}</a></p>
 </section>
