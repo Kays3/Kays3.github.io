@@ -65,6 +65,8 @@ redirect_from:
     <article class="reading-study writing-card writing-card--thesis">{% include writing-visual.html kind="thesis" number="03" %}<div><p class="eyebrow">Doctoral thesis · SOKENDAI · 2024</p><h3>Ancient humans and changing reefs</h3><p>My thesis examines polygenic scores in ancient genomes and TE related expression in 72 reef fish brain transcriptomes. Both ask how genetic signals make sense in their biological context.</p><a class="text-link" href="https://ir.soken.ac.jp/records/2000266">Read the thesis record ↗</a></div></article></div>{% assign collage_language = page.lang | default: 'en' %}<p class="writing-caption">{{ site.data.writing_collage[collage_language].caption }}</p>
   </section>
 
+{% include education-tool.html %}
+
 {% include current-research.html %}
 
 {% include reef-feature.html %}

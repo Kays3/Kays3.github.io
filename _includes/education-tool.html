@@ -1,0 +1,7 @@
+{% assign education_lang = page.lang | default: "en" %}
+{% assign education = site.data.education_tool[education_lang] | default: site.data.education_tool.en %}
+<section class="reading-section" id="education" aria-labelledby="education-title">
+  <h2 id="education-title">{{ education.title }}</h2>
+  <p>{{ education.text }}</p>
+  <p><a href="https://kays3.github.io/step3-trainer-public/">{{ education.open }}</a> · <a href="https://github.com/Kays3/step3-trainer-public/blob/main/CONTRIBUTING.md">{{ education.contribute }}</a></p>
+</section>

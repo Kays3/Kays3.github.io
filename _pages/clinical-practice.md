@@ -68,3 +68,5 @@ banner_size: clinical-art
   <p>Every patient I sent for a biopsy, a culture, or a genetic test was waiting on a laboratory answer. I want to understand both ends of that conversation. My <a href="/diagnostic-medicine/">diagnostic and research work</a> grew directly out of practice, not away from it.</p>
   <a class="about-button" href="/diagnostic-medicine/">Read about my diagnostic work</a>
 </aside>
+
+{% include education-tool.html %}
