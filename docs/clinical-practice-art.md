@@ -2,7 +2,7 @@
 
 The current banner, `images/clinical/clinical-practice-gpt.webp`, is a 2172 × 724 WebP. OpenAI image generation produced the illustration on 30 November 2026. On mobile the full panorama appears above the translated heading.
 
-The [current original](../_artwork/used/clinical-practice-okinawa.png) shows an Okinawan reef through the open window. A framed depiction of the Kazakh Alatau sits by the window, above a worktable with a pencil and notepad, a microscope and a bowl of apples and citrus. The [pencil and mountain panorama](../_artwork/unused/clinical-practice-pencil.png) and [stethoscope version](../_artwork/unused/clinical-practice-stethoscope.png) are archived for review.
+The [current original](../_artwork/used/clinical-practice-okinawa.png) shows an Okinawan reef through the open window. A framed depiction of the Kazakh Alatau sits by the window, above a worktable with a pencil and notepad, a microscope and a bowl of apples and citrus. The [pencil and mountain panorama](../_artwork/used/clinical-practice-pencil.png) now illustrates Education. The [stethoscope version](../_artwork/unused/clinical-practice-stethoscope.png) is archived for review.
 
 ## Reef-window edit prompt
 

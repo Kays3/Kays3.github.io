@@ -1,0 +1,19 @@
+{% assign language = page.lang | default: 'en' %}
+{% assign copy = site.data.education[language] %}
+<p class="page-intro">{{ copy.intro }}</p>
+<div class="education-grid">
+  {% for item in site.data.education.resources %}
+    {% assign lesson = copy[item.key] %}
+    <section class="education-lesson" id="{{ item.key }}">
+      <img src="{{ '/images/' | append: item.image | relative_url }}" alt="" loading="lazy" decoding="async">
+      <h2>{{ lesson.title }}</h2>
+      <p>{{ lesson.body }}</p>
+      <ul>
+        {% for url in item.links %}
+          <li><a href="{{ url }}">{{ lesson.links[forloop.index0] }}</a></li>
+        {% endfor %}
+      </ul>
+      <details><summary>{{ copy.check }}</summary><p>{{ lesson.answer }}</p></details>
+    </section>
+  {% endfor %}
+</div>

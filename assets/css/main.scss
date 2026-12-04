@@ -825,3 +825,18 @@ body { background-image: none; }
 .reading-duo .reading-anemone { max-width: none; }
 .reading-isp canvas { background: #1b1848; }
 @media screen and (max-width: 46em) { .reading-duo { grid-template-columns: minmax(0, 22rem); justify-content: center; } }
+
+.education-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 21rem), 1fr));
+  gap: 2rem 1.5rem;
+}
+.education-lesson {
+  min-width: 0;
+  border-bottom: 1px solid var(--kd-line);
+  padding-bottom: 1rem;
+  img { display: block; width: 100%; aspect-ratio: 3 / 1; object-fit: cover; }
+  h2 { margin-top: .8rem; }
+  summary { cursor: pointer; color: var(--kd-ocean); font-weight: 650; }
+  details p { margin: .6rem 0 0; }
+}
