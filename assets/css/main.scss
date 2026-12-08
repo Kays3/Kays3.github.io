@@ -840,3 +840,41 @@ body { background-image: none; }
   summary { cursor: pointer; color: var(--kd-ocean); font-weight: 650; }
   details p { margin: .6rem 0 0; }
 }
+
+.winter-bird-banner {
+  position: relative;
+  overflow: hidden;
+
+  .snow-layer {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+  }
+
+  .snow-layer span {
+    position: absolute;
+    top: -1.5rem;
+    color: white;
+    text-shadow: 0 1px 3px #344454;
+    animation: education-snowfall 8s linear infinite;
+  }
+
+  .snow-toggle {
+    position: absolute;
+    top: .6rem;
+    right: .6rem;
+    padding: .4rem .7rem;
+    border: 1px solid var(--kd-ink);
+    border-radius: .35rem;
+    background: var(--kd-surface);
+    color: var(--kd-ink);
+    font: inherit;
+    font-weight: 600;
+    cursor: pointer;
+  }
+}
+
+@keyframes education-snowfall {
+  to { top: 100%; transform: translateX(.8rem); }
+}
