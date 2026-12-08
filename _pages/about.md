@@ -28,20 +28,7 @@ redirect_from:
     </div>
   </section>
 {% include home-study.html %}
-<div class="reading-duo">{% include home-anemone.html %}{% include home-isp.html %}</div>
 
-  <section class="reading-section" aria-labelledby="activities-title">
-    <p class="eyebrow">Research and practice</p><h2 id="activities-title">Current and past activities</h2>
-    <div class="reading-paths">
-      <a href="/research/#digital-pathology"><span>Current · Hokkaido University</span><strong>Digital pathology and cell states</strong><small>Whole slide imaging, spatial biology, and computational analysis of small cell lung cancer.</small><b aria-hidden="true">↗</b></a>
-      <a href="/cv/"><span>Current · IQVIA</span><strong>Clinical trial assessments</strong><small>Remote neurological and psychiatric assessments for international clinical trials.</small><b aria-hidden="true">↗</b></a>
-      <a href="/research/#anemone-symbiosis"><span>2025 · Academia Sinica, Taiwan</span><strong>Anemones and their symbionts</strong><small><em>Entacmaea quadricolor</em> transcriptomes, host–symbiont separation, and genome annotation.</small><b aria-hidden="true">↗</b></a>
-      <a href="/research/#infectious-disease"><span>Earlier research · Kazakhstan</span><strong><em>H. pylori</em> and antibiotic resistance</strong><small>Patient-oriented research connecting clinical data, microbiology, and epidemiology.</small><b aria-hidden="true">↗</b></a>
-      <a href="/research/#ocean-acidification"><span>Doctoral research · Japan and Australia</span><strong>Reef fish and a changing ocean</strong><small>Transposable element-related expression under elevated carbon dioxide.</small><b aria-hidden="true">↗</b></a>
-      <a href="/clinical-practice/"><span>Past practice · Kazakhstan</span><strong>General practice and internal medicine</strong><small>Outpatient care, inpatient training, and clinical research.</small><b aria-hidden="true">↗</b></a>
-    </div>
-    <p><a class="text-link" href="/cv/">View the full career timeline →</a></p>
-  </section>
 
   <section class="reading-section reading-current" aria-labelledby="anemone-snapshot-title">
     <div><p class="eyebrow">Research snapshot · Taiwan</p><h2 id="anemone-snapshot-title">Anemones and their symbiotic partners</h2><p>At Academia Sinica, I worked on the bubble-tip anemone <em>Entacmaea quadricolor</em>, its symbionts, and associated anemonefishes. The work includes transcriptome assembly, separating host and symbiont sequences, and genome annotation.</p><p><a class="text-link" href="/research/#anemone-symbiosis">Explore the research →</a><br><a class="text-link" href="https://github.com/Kays3/entacmea-research">Open the research notebook ↗</a></p></div>
@@ -68,9 +55,23 @@ redirect_from:
 
 {% include education-tool.html wildlife=true %}
 
+<div class="reading-duo">{% include home-anemone.html %}{% include home-isp.html %}</div>
 {% include current-research.html %}
 
 {% include reef-feature.html %}
+
+  <details class="reading-section" id="activities-title">
+    <summary>Current and past activities</summary>
+    <div class="reading-paths">
+      <a href="/research/#digital-pathology"><span>Current · Hokkaido University</span><strong>Digital pathology and cell states</strong><small>Whole slide imaging, spatial biology, and computational analysis of small cell lung cancer.</small><b aria-hidden="true">↗</b></a>
+      <a href="/cv/"><span>Current · IQVIA</span><strong>Clinical trial assessments</strong><small>Remote neurological and psychiatric assessments for international clinical trials.</small><b aria-hidden="true">↗</b></a>
+      <a href="/research/#anemone-symbiosis"><span>2025 · Academia Sinica, Taiwan</span><strong>Anemones and their symbionts</strong><small><em>Entacmaea quadricolor</em> transcriptomes, host–symbiont separation, and genome annotation.</small><b aria-hidden="true">↗</b></a>
+      <a href="/research/#infectious-disease"><span>Earlier research · Kazakhstan</span><strong><em>H. pylori</em> and antibiotic resistance</strong><small>Patient-oriented research connecting clinical data, microbiology, and epidemiology.</small><b aria-hidden="true">↗</b></a>
+      <a href="/research/#ocean-acidification"><span>Doctoral research · Japan and Australia</span><strong>Reef fish and a changing ocean</strong><small>Transposable element-related expression under elevated carbon dioxide.</small><b aria-hidden="true">↗</b></a>
+      <a href="/clinical-practice/"><span>Past practice · Kazakhstan</span><strong>General practice and internal medicine</strong><small>Outpatient care, inpatient training, and clinical research.</small><b aria-hidden="true">↗</b></a>
+    </div>
+    <p><a class="text-link" href="/cv/">View the full career timeline →</a></p>
+  </details>
 
   <section class="reading-next reading-next--cats" aria-labelledby="conversation-title"><figure class="reading-portrait reading-cats"><div class="cat-animation"><img src="{{ site.baseurl }}/images/about-cats-golden-kamui.webp" alt="Golden Kamui-inspired collage of black cats, tabbies, a black-and-white cat, and a calico by the Okinawa sea" width="896" height="1120" loading="lazy">{% for cat in (1..5) %}<img class="cat-blink cat-blink--{{ cat }}" src="{{ site.baseurl }}/images/about-cats-blink.webp" alt="" aria-hidden="true" width="896" height="1120" decoding="async">{% endfor %}</div><figcaption><span>Critical inspiration for research work.</span><button class="cat-animation-toggle" type="button" aria-pressed="false" hidden>Pause animation</button></figcaption></figure><div><p class="eyebrow">Collaboration</p><h2 id="conversation-title">What question are you working on?</h2><p>Tell me what you want to understand and what evidence you have.</p></div><a class="about-button about-button--primary" href="/contact/">Get in touch →</a></section>
   <nav class="reading-related" aria-label="More about Kaisar"><a href="/clinical-practice/">Clinical practice</a><a href="/diagnostic-medicine/">Diagnostic medicine</a><a href="/interests/">Fieldwork and interests</a><a href="/cv/">CV and training</a></nav>

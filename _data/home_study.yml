@@ -1,20 +1,16 @@
 en:
   place: Kazakhstan and Central Asia
-  summary: In Almaty, 86 of 150 patients in the study had a positive culture. Of those 86 isolates, 29 were resistant to clarithromycin. The two forest plots place these findings alongside regional studies. Each row shows one study’s estimate and its confidence interval.
-  plots: [H. pylori prevalence by study, Clarithromycin resistance by study]
+  summary: In Almaty, 86 of 150 patients in the study had a positive culture. Of those 86 isolates, 29 were resistant to clarithromycin.
   education: Compare the birds of Sapporo, Astana and Okinawa, explore the fox and cat guides, or examine reef fish and sea anemones. The Education collection also includes cell maps and clinical reasoning exercises.
 ja:
   place: カザフスタンと中央アジア
-  summary: アルマトイの研究では患者150人中86人が培養陽性で、分離した86株のうち29株がクラリスロマイシン耐性を示しました。二つのフォレストプロットで周辺地域の研究と比較できます。各行は一つの研究の推定値と信頼区間を示します。
-  plots: [研究別のピロリ菌陽性率, 研究別のクラリスロマイシン耐性率]
+  summary: アルマトイの研究では患者150人中86人が培養陽性で、分離した86株のうち29株がクラリスロマイシン耐性を示しました。
   education: 札幌・アスタナ・沖縄の鳥を見比べ、キツネや猫、サンゴ礁の魚やイソギンチャクについて学べます。細胞マップや臨床判断の演習もあります。
 ru:
   place: Казахстан и Центральная Азия
-  summary: В алматинском исследовании культура была положительной у 86 из 150 пациентов. Из 86 изолятов 29 оказались устойчивыми к кларитромицину. На диаграммах эти результаты сопоставлены с данными региональных исследований. Каждая строка показывает оценку одного исследования и её доверительный интервал.
-  plots: [Распространённость H. pylori по исследованиям, Устойчивость к кларитромицину по исследованиям]
+  summary: В алматинском исследовании культура была положительной у 86 из 150 пациентов. Из 86 изолятов 29 оказались устойчивыми к кларитромицину.
   education: Сравните птиц Саппоро, Астаны и Окинавы, познакомьтесь с лисами и кошками или изучите рифовых рыб и актиний. В коллекции также есть клеточные карты и задания по клиническому мышлению.
 kk:
   place: Қазақстан және Орталық Азия
-  summary: Алматыдағы зерттеуде 150 науқастың 86-сынан бактерия өсірілді. Бөлінген 86 штамның 29-ы кларитромицинге төзімді болды. Екі диаграмма бұл нәтижелерді өңірдегі басқа зерттеулермен салыстырады. Әр жолда бір зерттеудің бағасы мен сенімділік аралығы көрсетілген.
-  plots: [Зерттеулердегі H. pylori таралуы, Зерттеулердегі кларитромицинге төзімділік]
+  summary: Алматыдағы зерттеуде 150 науқастың 86-сынан бактерия өсірілді. Бөлінген 86 штамның 29-ы кларитромицинге төзімді болды.
   education: Саппоро, Астана және Окинава құстарын салыстырыңыз. Түлкі мен мысық туралы нұсқаулықтарды немесе риф балықтары мен актинияларға арналған тапсырмаларды қараңыз. Жинақта жасуша карталары мен клиникалық ойлау жаттығулары да бар.

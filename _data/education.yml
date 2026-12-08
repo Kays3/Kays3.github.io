@@ -12,6 +12,12 @@ resources:
     links:
       - /files/education/astana-foxes-and-cats.pdf
       - /files/education/sapporo-foxes-and-cats.pdf
+  - key: neurodune
+    image: education/neurodune-field-plate.webp
+    links:
+      - https://kays3.github.io/neurodune/zebrafish/tectum.html
+      - https://kays3.github.io/neurodune/celegans/viewer.html
+      - https://github.com/Kays3/neurodune/tree/main/brainiac
   - key: cells
     image: research/geneformer-artistic-banner.webp
     links:
@@ -36,6 +42,20 @@ resources:
       - https://github.com/Kays3/entacmea-research#reference-transcriptome-snapshot
       - https://github.com/Kays3/entacmea-research/tree/main/results/figures
 en:
+  neurodune:
+    title: neurodune
+    body: "Open the zebrafish simulator. Choose a moving bar, then silence the optic tract. What happens to the modeled tectal response?"
+    answer: "Silencing the tract removes the retinal input to the modeled tectum. The retinal circuit still responds to the light."
+    links: ["Zebrafish simulator", "Worm connectome", "BrainIAC MRI pilot"]
+  gallery:
+    guides: "Field guides"
+    lessons: "Interactive lessons"
+    featured: "Featured projects"
+    open: "Explore neurodune"
+    summary: "Explore BrainIAC structural MRI research, follow a light signal through the zebrafish retina, or replay a sensory circuit in C. elegans."
+    paper: "Read the study"
+    figures: "Regional figures"
+    art: "GPT illustration of H. pylori above the gastric lining."
   winter-mammals:
     image_alt: Red fox and domestic tabby cat in separate winter scenes.
     title: "A fox or a cat in the courtyard?"
@@ -74,6 +94,20 @@ en:
     answer: A shift between distributions helps assess the filtering step. Overlap leaves individual transcripts ambiguous. Assigning their origin requires additional evidence such as sequence similarity.
     links: [Compare the three plots, Browse the figures]
 ja:
+  neurodune:
+    title: neurodune
+    body: "ゼブラフィッシュのシミュレーターで動く光の帯を選び、視索を遮断してみましょう。視蓋の応答はどう変わりますか。"
+    answer: "視索を遮断すると、モデルの視蓋には網膜からの入力が届かなくなります。網膜自体は光に応答します。"
+    links: ["ゼブラフィッシュのシミュレーター", "線虫の神経回路", "BrainIACによる脳MRI研究"]
+  gallery:
+    guides: "生き物の観察ガイド"
+    lessons: "体験して学ぶ"
+    featured: "注目のプロジェクト"
+    open: "neurodune を見る"
+    summary: "BrainIACを用いた脳MRI研究、ゼブラフィッシュの網膜を伝わる光刺激への応答、線虫の感覚回路を探索できます。"
+    paper: "論文を読む"
+    figures: "地域別の研究結果"
+    art: "胃粘膜付近のピロリ菌を描いたGPT生成イラスト。"
   winter-mammals:
     image_alt: 冬景色の中のキツネとキジトラ猫を別々に描いたコラージュ。
     title: "冬の街でキツネや猫を見かけたら"
@@ -112,6 +146,20 @@ ja:
     answer: 分布の変化はフィルタリングを評価する手がかりです。重なる部分では個々の転写産物の由来が曖昧なため、配列の類似性など別の証拠も必要です。
     links: [三つの分布を比較する, 研究図を見る]
 ru:
+  neurodune:
+    title: neurodune
+    body: "В симуляторе данио выберите движущуюся световую полосу и отключите зрительный тракт. Как изменится ответ зрительного тектума в модели?"
+    answer: "После отключения тракта сигнал от сетчатки перестаёт поступать в тектум. Сама сетчатка продолжает реагировать на свет."
+    links: ["Симулятор данио", "Коннектом нематоды", "Исследование МРТ с BrainIAC"]
+  gallery:
+    guides: "Полевые определители"
+    lessons: "Интерактивные занятия"
+    featured: "Избранные проекты"
+    open: "Открыть neurodune"
+    summary: "Изучите исследование МРТ с BrainIAC, проследите ответ сетчатки данио на свет или посмотрите, как сигнал проходит по сенсорной цепи нематоды."
+    paper: "Читать статью"
+    figures: "Данные по региону"
+    art: "Иллюстрация GPT: бактерии H. pylori у поверхности слизистой желудка."
   winter-mammals:
     image_alt: Рыжая лисица и полосатая домашняя кошка в двух отдельных зимних сценах.
     title: "Лисы и кошки в зимнем городе"
@@ -150,6 +198,20 @@ ru:
     answer: Сдвиг распределений помогает оценить фильтрацию. В области перекрытия происхождение отдельных транскриптов остаётся неопределённым. Для уточнения нужны дополнительные данные, например сходство последовательностей.
     links: [Сравнить три графика, Посмотреть рисунки]
 kk:
+  neurodune:
+    title: neurodune
+    body: "Зебрабалық симуляторында қозғалатын жарық жолағын таңдап, көру жолын өшіріңіз. Модельдегі көру тектумының жауабы қалай өзгереді?"
+    answer: "Көру жолын өшіргенде торқабықтан тектумға сигнал жетпейді. Торқабықтың өзі жарыққа жауап беруді жалғастырады."
+    links: ["Зебрабалық симуляторы", "Нематоданың коннектомы", "BrainIAC көмегімен жасалған МРТ зерттеуі"]
+  gallery:
+    guides: "Табиғатты бақылау"
+    lessons: "Интерактивті сабақтар"
+    featured: "Таңдаулы жобалар"
+    open: "neurodune жобасын ашу"
+    summary: "BrainIAC көмегімен жасалған ми МРТ зерттеуін қараңыз, зебрабалықтың торқабығы жарыққа қалай жауап беретінін немесе нематоданың сезімтал жүйке тізбегі қалай жұмыс істейтінін бақылаңыз."
+    paper: "Мақаланы оқу"
+    figures: "Өңірлік зерттеу нәтижелері"
+    art: "Асқазанның шырышты қабаты жанындағы H. pylori бактерияларының GPT жасаған суреті."
   winter-mammals:
     image_alt: Қызыл түлкі мен жолақты үй мысығы екі бөлек қысқы көріністе бейнеленген.
     title: "Қыста қалада түлкі не мысық көрсеңіз"

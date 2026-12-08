@@ -897,3 +897,32 @@ body:has(#wildlife-photos:checked) {
   .wildlife-photo-note { display: block; }
 }
 .bird-guide-banner__regions .wildlife-photos a { display: inline; }
+
+/* Research plates and field guides share the proportions of a naturalist print. */
+.island-pair, .island-education .education-grid, .island-guide-preview {
+  display: grid;
+  gap: clamp(1rem, 2.5vw, 2rem);
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.island-pair article, .island-education .education-lesson {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  border-top: 3px solid #408477;
+  border-bottom: 1px solid var(--kd-line);
+  padding: .8rem 0 1.2rem;
+}
+.island-pair article:nth-child(2), .island-education .education-lesson:nth-child(2) { border-top-color: #b87652; }
+.island-education .education-lesson:nth-child(3) { border-top-color: #596d90; }
+.island-pair article > img, .island-education .education-lesson > img,
+.island-education .wildlife-visual img, .island-guide-preview .wildlife-visual img {
+  width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: cover; border-radius: .2rem;
+}
+.island-pair h3, .island-education h3 { margin: .8rem 0 .4rem; line-height: 1.2; font-family: Georgia, serif; }
+.island-links { display: flex; flex-wrap: wrap; gap: .5rem 1.2rem; margin-top: auto; }
+.island-education .education-lesson details { margin-top: auto; }
+.island-education .island-heading { margin: 2rem 0 1rem; font-family: Georgia, serif; }
+.island-education .education-grid, .island-guide-preview { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 48em) {
+  .island-pair, .island-education .education-grid, .island-guide-preview { grid-template-columns: minmax(0, 1fr); }
+}
