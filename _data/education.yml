@@ -42,6 +42,13 @@ resources:
       - https://github.com/Kays3/entacmea-research#reference-transcriptome-snapshot
       - https://github.com/Kays3/entacmea-research/tree/main/results/figures
 en:
+  mammal_guides:
+    - city: Astana
+      anchor: astana
+      text: "Watch foxes from a distance and clear away meat scraps. If you see a cat outside, ask neighbours whether it has an owner. If you care for the cat, offer cat food and collect the bowl afterwards."
+    - city: Sapporo
+      anchor: sapporo
+      text: "Step back quietly when you see a fox. Bring pet food and kitchen scraps indoors. Ask neighbours about outdoor cats, coordinate with local cat carers and remove leftover food."
   neurodune:
     title: neurodune
     body: "Open the zebrafish simulator. Choose a moving bar, then silence the optic tract. What happens to the modeled tectal response?"
@@ -94,6 +101,13 @@ en:
     answer: A shift between distributions helps assess the filtering step. Overlap leaves individual transcripts ambiguous. Assigning their origin requires additional evidence such as sequence similarity.
     links: [Compare the three plots, Browse the figures]
 ja:
+  mammal_guides:
+    - city: アスタナ
+      anchor: astana
+      text: "キツネは離れた場所から観察し、肉の残りは外に置かないようにします。外にいる猫は飼い猫かもしれません。近所の人に確認し、世話をしている猫に餌を与えたら食器を片付けましょう。"
+    - city: 札幌
+      anchor: sapporo
+      text: "キツネを見かけたら静かに離れ、生ごみやペットの餌は屋内に入れましょう。外にいる猫については近所の人に尋ね、地域で世話をしている人と相談し、食べ残しを片付けます。"
   neurodune:
     title: neurodune
     body: "ゼブラフィッシュのシミュレーターで動く光の帯を選び、視索を遮断してみましょう。視蓋の応答はどう変わりますか。"
@@ -146,6 +160,13 @@ ja:
     answer: 分布の変化はフィルタリングを評価する手がかりです。重なる部分では個々の転写産物の由来が曖昧なため、配列の類似性など別の証拠も必要です。
     links: [三つの分布を比較する, 研究図を見る]
 ru:
+  mammal_guides:
+    - city: Астана
+      anchor: astana
+      text: "Наблюдайте за лисой издалека и убирайте остатки мяса. Если увидите кошку на улице, узнайте у соседей, есть ли у неё хозяин. Если вы за ней ухаживаете, дайте кошачий корм и уберите миску после еды."
+    - city: Саппоро
+      anchor: sapporo
+      text: "При встрече с лисой спокойно отойдите. Занесите в дом корм и пищевые отходы. Спросите соседей об уличной кошке, согласуйте кормление с теми, кто за ней ухаживает, и уберите остатки еды."
   neurodune:
     title: neurodune
     body: "В симуляторе данио выберите движущуюся световую полосу и отключите зрительный тракт. Как изменится ответ зрительного тектума в модели?"
@@ -198,6 +219,13 @@ ru:
     answer: Сдвиг распределений помогает оценить фильтрацию. В области перекрытия происхождение отдельных транскриптов остаётся неопределённым. Для уточнения нужны дополнительные данные, например сходство последовательностей.
     links: [Сравнить три графика, Посмотреть рисунки]
 kk:
+  mammal_guides:
+    - city: Астана
+      anchor: astana
+      text: "Түлкіні алыстан бақылаңыз, ет қалдығын далада қалдырмаңыз. Көшедегі мысықтың иесі бар-жоғын көршілерден сұраңыз. Мысыққа күтім жасасаңыз, оған арнайы жем беріп, соңынан ыдысын алып кетіңіз."
+    - city: Саппоро
+      anchor: sapporo
+      text: "Түлкіге кездессеңіз, тыныш қана шегініңіз. Үй жануарларының жемі мен ас қалдықтарын үйге кіргізіңіз. Мысық туралы көршілерден сұраңыз. Оны тамақтандыруды күтім жасайтын адамдармен келісіп, қалған жемді жинаңыз."
   neurodune:
     title: neurodune
     body: "Зебрабалық симуляторында қозғалатын жарық жолағын таңдап, көру жолын өшіріңіз. Модельдегі көру тектумының жауабы қалай өзгереді?"

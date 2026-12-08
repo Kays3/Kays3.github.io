@@ -30,23 +30,11 @@ layout: compress
     {% include browser-upgrade.html %}
     {% include language-switcher.html %}
     {% include masthead.html %}
-    {% if page.topic %}{% include wildlife-controls.html %}{% endif %}
-    {% if page.bird_regions %}
-    <header class="bird-guide-banner">
-      <h1>{{ page.title }}</h1>
-      <div class="bird-guide-banner__regions">
-        {% assign anchors = 'sapporo,astana,okinawa' | split: ',' %}
-        {% for region in page.bird_regions %}
-          {% assign area = anchors[forloop.index0] %}
-          <div>{% include wildlife-visual.html subject=area alt=region preview=true %}<a href="#{{ area }}">{{ region }}</a></div>
-        {% endfor %}
-      </div>
-    </header>
+    {% if page.education_collage %}
+      {% include education-banner.html %}
     {% elsif page.hero %}
     <header class="site-banner">
-      {% if page.topic == 'mammals' %}{% include wildlife-visual.html subject='mammals' alt=page.title %}
-      {% elsif page.topic == 'marine-life' %}{% include wildlife-visual.html subject='ocean' alt=page.title %}
-      {% else %}<img class="site-banner__art" src="{{ base_path }}/images/{{ page.hero }}" alt="">{% endif %}
+      <img class="site-banner__art" src="{{ base_path }}/images/{{ page.hero }}" alt="">
       <div class="site-banner__inner">
         {% if page.banner_quote %}
         <blockquote class="site-banner__quote">

@@ -5,24 +5,7 @@
 {% if page.topic %}
   <p><a href="{{ education_url | relative_url }}">← {{ copy.title }}</a></p>
 {% else %}
-  <p class="page-intro">{{ page.description }}</p>
   <div class="island-education">
-  <h2 class="island-heading">{{ copy.gallery.guides }}</h2>
-  {% include wildlife-controls.html %}
-  <div class="education-grid">
-    {% assign topics = 'birds,mammals,marine-life' | split: ',' %}
-    {% for topic in topics %}
-      {% assign path = education_url | append: topic | append: '/' %}
-      {% assign guide = site.pages | where: 'url', path | first %}
-      {% assign lessons = site.data.education.resources | where: 'topic', topic %}
-      <section class="education-lesson" id="{{ lessons.first.key }}">
-        {% assign subject = topic %}{% if topic == 'birds' %}{% assign subject = 'okinawa' %}{% elsif topic == 'marine-life' %}{% assign subject = 'ocean' %}{% endif %}
-        {% include wildlife-visual.html subject=subject alt=guide.title preview=true %}
-        <h3><a href="{{ path | relative_url }}">{{ guide.title }}</a></h3>
-        <p{% if topic == 'marine-life' %} id="anemone"{% endif %}>{{ guide.description }}</p>
-      </section>
-    {% endfor %}
-  </div>
   <h2 class="island-heading">{{ copy.gallery.lessons }}</h2>
 {% endif %}
 <div class="education-grid">
@@ -41,11 +24,19 @@
       {% if page.topic %}<h2>{{ lesson.title }}</h2>{% else %}<h3>{{ lesson.title }}</h3>{% endif %}
       <p>{{ lesson.body }}</p>
       {% if item.key == 'neurodune' %}<p><a href="https://kays3.github.io/neurodune/">{{ copy.gallery.open }} →</a></p>{% endif %}
+      {% if item.key == 'winter-mammals' %}
+        {% for city in copy.mammal_guides %}
+          <h3 id="{{ city.anchor }}">{{ city.city }}</h3>
+          <p>{{ city.text }}</p>
+          <p><a href="{{ item.links[forloop.index0] | relative_url }}">{{ lesson.links[forloop.index0] }}</a></p>
+        {% endfor %}
+      {% else %}
       <ul>
         {% for url in item.links %}
           <li><a href="{{ url }}">{{ lesson.links[forloop.index0] }}</a></li>
         {% endfor %}
       </ul>
+      {% endif %}
       <details><summary>{{ copy.check }}</summary><p>{{ lesson.answer }}</p></details>
     </section>
   {% endfor %}

@@ -7,8 +7,7 @@ description: "Узнайте, как поступить при встрече с
 permalink: /ru/education/mammals/
 author_profile: false
 topic: mammals
-hero: education/fox-and-cat-print.webp
-banner_size: clinical-art
+education_collage: true
 ---
 
 {% include education-resources.html %}
