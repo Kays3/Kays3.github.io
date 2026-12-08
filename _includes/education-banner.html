@@ -1,0 +1,51 @@
+{% assign language = page.lang | default: 'en' %}
+{% assign copy = site.data.education[language] %}
+{% assign hub = page.url %}
+<header class="education-banner">
+  <h1>{{ page.title }}</h1>
+  <p>{{ page.description }}</p>
+  {% include wildlife-controls.html %}
+  {% unless page.topic %}<h2>{{ copy.gallery.guides }}</h2>{% endunless %}
+  {% case page.topic %}
+    {% when 'birds' %}{% assign subjects = 'sapporo,astana,okinawa' | split: ',' %}
+    {% when 'mammals' %}{% assign subjects = 'fox,cat' | split: ',' %}
+    {% when 'marine-life' %}{% assign subjects = 'ocean,anemone' | split: ',' %}
+    {% else %}{% assign subjects = 'birds,mammals,marine-life' | split: ',' %}
+  {% endcase %}
+  <div class="education-mosaic education-mosaic--{{ subjects.size }}">
+    {% for subject in subjects %}
+      {% assign visual = subject %}
+      {% assign description = '' %}
+      {% assign photo_index = 0 %}
+      {% assign panel_id = '' %}
+      {% case page.topic %}
+        {% when 'birds' %}
+          {% assign label = page.bird_regions[forloop.index0] %}
+          {% assign target = '#' | append: subject %}
+        {% when 'mammals' %}
+          {% assign visual = 'mammals' %}
+          {% assign photo_index = forloop.index0 %}
+          {% assign city = copy.mammal_guides[forloop.index0] %}
+          {% assign label = city.city %}
+          {% assign target = '#' | append: city.anchor %}
+        {% when 'marine-life' %}
+          {% assign label = copy[subject].title %}
+          {% assign target = '#' | append: subject %}
+        {% else %}
+          {% assign route = hub | append: subject | append: '/' %}
+          {% assign guide = site.pages | where: 'url', route | first %}
+          {% assign target = route | relative_url %}
+          {% assign label = guide.title %}
+          {% assign description = guide.description %}
+          {% assign first_lesson = site.data.education.resources | where: 'topic', subject | first %}
+          {% assign panel_id = first_lesson.key %}
+          {% if subject == 'birds' %}{% assign visual = 'okinawa' %}{% elsif subject == 'marine-life' %}{% assign visual = 'ocean' %}{% endif %}
+      {% endcase %}
+      <div class="education-tile education-tile--{{ subject }}"{% if panel_id != '' %} id="{{ panel_id }}"{% endif %}>
+        {% include wildlife-visual.html subject=visual alt=label preview=true photo_index=photo_index %}
+        <a class="education-tile__link" href="{{ target }}">{{ label }}</a>
+        {% if description != '' %}<p{% if subject == 'marine-life' %} id="anemone"{% endif %}>{{ description }}</p>{% endif %}
+      </div>
+    {% endfor %}
+  </div>
+</header>

@@ -5,8 +5,7 @@ description: "Explore reef fish and sea anemones through research figures and sh
 permalink: /education/marine-life/
 author_profile: false
 topic: marine-life
-hero: education/reef-fish-print.webp
-banner_size: clinical-art
+education_collage: true
 ---
 
 {% include education-resources.html %}

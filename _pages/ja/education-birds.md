@@ -7,7 +7,7 @@ description: "札幌・アスタナ・沖縄の鳥をイラストで見比べま
 permalink: /ja/education/birds/
 author_profile: false
 topic: birds
-hero: education/astana-park-birds-print.webp
+education_collage: true
 bird_regions: [札幌, アスタナ, 沖縄]
 ---
 

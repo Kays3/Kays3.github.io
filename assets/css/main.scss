@@ -853,26 +853,56 @@ body { background-image: none; }
   to { top: 100%; transform: translateX(.8rem); }
 }
 
-.bird-guide-banner {
-  max-width: 72rem;
-  margin: 0 auto;
-  padding: 1.25rem 1rem;
-  h1 { margin: 0 0 .8rem; }
+/* Each education collage is static HTML emitted by Jekyll. */
+.education-banner {
+  max-width: 72rem; margin: 0 auto; padding: 1.5rem 1rem 0;
+  h1 { margin: 0; font-family: Georgia, serif; }
+  > p { max-width: 68ch; margin: .4rem 0 1rem; }
+  h2 { margin: 1rem 0 .65rem; font-family: Georgia, serif; }
 }
-.bird-guide-banner__regions {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: clamp(.4rem, 1.5vw, 1rem);
-  a { display: block; color: var(--kd-ocean); }
-  img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: contain; background: var(--kd-surface); }
-  span { display: block; padding-top: .3em; }
+.education-mosaic {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.45rem, 1.5vw, 1.1rem);
+  padding-top: .65rem; border-top: 3px solid #408477;
 }
-@media (max-width: 36em) {
-  .bird-guide-banner__regions { grid-template-columns: 1fr; }
-  .bird-guide-banner__regions > div { display: grid; grid-template-columns: 55% 1fr; align-items: center; gap: .75rem; }
-  .bird-guide-banner__regions img { aspect-ratio: auto; height: auto; }
+.education-mosaic--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.education-tile {
+  min-width: 0;
+  .wildlife-visual img { width: 100%; height: auto; aspect-ratio: 3 / 2; object-fit: contain; }
+  .wildlife-photos figure img { object-fit: cover; }
+  p { margin: .3rem 0; font-size: .92rem; }
 }
-
+.education-tile__link { display: inline-block; margin-top: .4rem; font-weight: 650; }
+.education-tile--fox, .education-tile--cat {
+  .wildlife-visual > img { aspect-ratio: 1.1; object-fit: cover; object-position: left; }
+}
+.education-tile--cat .wildlife-visual > img { object-position: right; }
+@media (min-width: 40.01em) {
+  .education-mosaic--3 {
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr);
+    align-items: stretch;
+    > :first-child { grid-row: span 2; }
+    > :nth-child(n+2) {
+      display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr);
+      align-content: center; align-items: center; column-gap: 1rem;
+      border-left: 1px solid var(--kd-line); padding-left: 1rem;
+      .wildlife-visual { grid-row: span 2; }
+      .education-tile__link { align-self: end; }
+      p { align-self: start; }
+    }
+  }
+  .education-mosaic--2 { max-width: 54rem; margin-inline: auto; }
+}
+@media (max-width: 40em) {
+  .education-mosaic { grid-template-columns: 1fr; }
+  .education-tile {
+    display: grid; grid-template-columns: minmax(0, 43%) minmax(0, 1fr);
+    align-content: center; align-items: center; column-gap: .75rem;
+    .wildlife-visual { grid-row: 1 / span 2; }
+    .education-tile__link { align-self: end; }
+    p { grid-column: 2; align-self: start; }
+  }
+}
 .wildlife-controls {
   max-width: 72rem; margin: 1rem auto; padding: .6rem 1rem; border: 1px solid var(--kd-line);
   label { display: inline-block; margin: .2rem 1rem .2rem 0; cursor: pointer; }
@@ -896,7 +926,6 @@ body:has(#wildlife-photos:checked) {
   .wildlife-photos { display: grid; }
   .wildlife-photo-note { display: block; }
 }
-.bird-guide-banner__regions .wildlife-photos a { display: inline; }
 
 /* Research plates and field guides share the proportions of a naturalist print. */
 .island-pair, .island-education .education-grid, .island-guide-preview {

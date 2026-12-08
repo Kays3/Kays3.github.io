@@ -5,8 +5,7 @@ description: "Learn what to do when a fox or an outdoor cat visits a courtyard i
 permalink: /education/mammals/
 author_profile: false
 topic: mammals
-hero: education/fox-and-cat-print.webp
-banner_size: clinical-art
+education_collage: true
 ---
 
 {% include education-resources.html %}

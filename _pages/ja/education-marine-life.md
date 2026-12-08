@@ -7,8 +7,7 @@ description: "研究の図と短い課題を通して、サンゴ礁の魚やイ
 permalink: /ja/education/marine-life/
 author_profile: false
 topic: marine-life
-hero: education/reef-fish-print.webp
-banner_size: clinical-art
+education_collage: true
 ---
 
 {% include education-resources.html %}

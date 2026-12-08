@@ -5,7 +5,8 @@
     <img class="wildlife-{{ variant }}-img" src="{{ '/images/' | append: visual[variant] | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy" decoding="async">
   {% endfor %}
   <div class="wildlife-photos">
-    {% for key in visual.photos %}
+    {% assign start = include.photo_index | default: 0 %}
+    {% for key in visual.photos offset:start %}
       {% if include.preview and forloop.index > 1 %}{% break %}{% endif %}
       {% assign photo = site.data.wildlife_photos[key] %}
       <figure>

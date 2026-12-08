@@ -7,7 +7,7 @@ description: "Сравните птиц Саппоро, Астаны и Окин
 permalink: /ru/education/birds/
 author_profile: false
 topic: birds
-hero: education/astana-park-birds-print.webp
+education_collage: true
 bird_regions: [Саппоро, Астана, Окинава]
 ---
 

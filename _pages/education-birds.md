@@ -5,7 +5,7 @@ description: "Explore the birds of Sapporo, Astana and Okinawa through illustrat
 permalink: /education/birds/
 author_profile: false
 topic: birds
-hero: education/astana-park-birds-print.webp
+education_collage: true
 bird_regions: [Sapporo, Astana, Okinawa]
 ---
 
