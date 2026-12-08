@@ -1,7 +1,7 @@
 <style>
-.education-lesson#winter-birds{perspective:1100px;overflow:hidden}
+.education-lesson#winter-birds{perspective:1100px;overflow:hidden;position:relative;border:1px solid rgba(31,91,133,.16);background:linear-gradient(180deg,rgba(235,247,255,.55),rgba(255,255,255,.92))}
 .education-lesson#winter-birds img{transform-style:preserve-3d;animation:winterBirdFloat 6s ease-in-out infinite;filter:drop-shadow(0 14px 18px rgba(17,63,58,.18))}
-.education-lesson#winter-birds::before{content:"❄";position:absolute;opacity:.32;animation:snowDrift 5s linear infinite;pointer-events:none}
+.education-lesson#winter-birds::before{content:"❄";position:absolute;z-index:2;opacity:.32;animation:snowDrift 5s linear infinite;pointer-events:none}.education-lesson#winter-birds li{margin:.35rem 0}.education-lesson#winter-birds a{font-weight:650;text-underline-offset:3px}.education-lesson#winter-birds details{margin-top:.8rem;padding:.65rem .8rem;border-radius:12px;background:rgba(229,244,250,.7)}
 @keyframes winterBirdFloat{0%,100%{transform:rotateX(0deg) rotateY(-2deg) translateY(0)}50%{transform:rotateX(1deg) rotateY(2deg) translateY(-7px)}}
 @keyframes snowDrift{0%{transform:translate(15px,-20px) rotate(0);opacity:0}25%{opacity:.45}100%{transform:translate(260px,260px) rotate(240deg);opacity:0}}
 @media (prefers-reduced-motion:reduce){.education-lesson#winter-birds img,.education-lesson#winter-birds::before{animation:none}}
