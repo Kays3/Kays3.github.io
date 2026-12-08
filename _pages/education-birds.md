@@ -37,4 +37,4 @@ In Astana’s parks, look along trunks for the black-and-white great spotted woo
 
 The flightless Okinawa rail walks through the undergrowth of Yambaru. Compare its strong legs with the long, slender legs of the stilt, which wades in shallow water. Which bird could you recognize from its silhouette alone? [Okinawa Island checklist](https://avibase.bsc-eoc.org/checklist.jsp?region=jponoi)
 
-[Poster inspiration: Bingata Studio Benikichi’s *Birds of the Ryukyus*](https://www.o-kyohan.co.jp/products/detail.php?product_id=2103)
+[Poster inspiration: Bingata Studio Benikichi’s *Birds of the Ryukyus*](https://benikichi.com/order-stock/%e7%b4%85%e5%9e%8b%e3%83%9d%e3%82%b9%e3%82%bf%e3%83%bc%e3%80%8c%e7%90%89%e7%90%83%e3%81%ae%e9%b3%a5%e3%80%8d/)

@@ -39,4 +39,4 @@ bird_regions: [札幌, アスタナ, 沖縄]
 
 飛べないヤンバルクイナは、やんばるの森の下生えを歩きます。その力強い脚と、浅瀬を歩くセイタカシギの細長い脚を見比べましょう。影だけで見分けられるのはどの鳥でしょうか。 [沖縄本島の鳥類リスト](https://avibase.bsc-eoc.org/checklist.jsp?region=jponoi)
 
-[着想を得た作品：紅型工房べにきち「琉球の鳥」](https://www.o-kyohan.co.jp/products/detail.php?product_id=2103)
+[着想を得た作品：紅型工房べにきち「琉球の鳥」](https://benikichi.com/order-stock/%e7%b4%85%e5%9e%8b%e3%83%9d%e3%82%b9%e3%82%bf%e3%83%bc%e3%80%8c%e7%90%89%e7%90%83%e3%81%ae%e9%b3%a5%e3%80%8d/)
