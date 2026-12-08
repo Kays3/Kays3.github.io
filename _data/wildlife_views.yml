@@ -1,0 +1,32 @@
+sapporo:
+  print: education/sapporo-crows-print.webp
+  original: education/sapporo-crows.webp
+  photos: [large-billed-crow, carrion-crow]
+astana:
+  print: education/astana-park-birds-print.webp
+  original: education/astana-park-birds.webp
+  photos: [great-spotted-woodpecker, fieldfare, eurasian-blue-tit]
+okinawa:
+  print: education/okinawa-birds.webp
+  original: education/okinawa-birds-watercolor.webp
+  photos: [okinawa-rail, okinawa-woodpecker, ruddy-kingfisher, japanese-white-eye, black-winged-stilt, black-naped-tern]
+winter-birds:
+  print: education/winter-birds-print.webp
+  original: education/winter-birds-collage.webp
+  photos: [common-raven, great-spotted-woodpecker, fieldfare, eurasian-blue-tit, long-tailed-tit]
+mammals:
+  print: education/fox-and-cat-print.webp
+  original: education/fox-and-cat.webp
+  photos: [red-fox, cat]
+winter-mammals:
+  print: education/fox-and-cat-print.webp
+  original: education/winter-mammals-collage.webp
+  photos: [red-fox, cat]
+ocean:
+  print: education/reef-fish-print.webp
+  original: research/reef-fish-transposable-elements-art.webp
+  photos: [spiny-chromis, ocellaris-clownfish]
+anemone:
+  print: education/anemone-print.webp
+  original: research/marine/entacmaea-symbiosis-illustration.webp
+  photos: [bubble-tip-anemone]

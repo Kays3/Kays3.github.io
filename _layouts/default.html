@@ -30,19 +30,23 @@ layout: compress
     {% include browser-upgrade.html %}
     {% include language-switcher.html %}
     {% include masthead.html %}
+    {% if page.topic %}{% include wildlife-controls.html %}{% endif %}
     {% if page.bird_regions %}
     <header class="bird-guide-banner">
       <h1>{{ page.title }}</h1>
       <div class="bird-guide-banner__regions">
-        {% assign images = 'sapporo-crows,astana-park-birds,okinawa-birds' | split: ',' %}
         {% assign anchors = 'sapporo,astana,okinawa' | split: ',' %}
         {% for region in page.bird_regions %}
-          <a href="#{{ anchors[forloop.index0] }}"><img src="{{ base_path }}/images/education/{{ images[forloop.index0] }}.webp" alt=""><span>{{ region }}</span></a>
+          {% assign area = anchors[forloop.index0] %}
+          <div>{% include wildlife-visual.html subject=area alt=region preview=true %}<a href="#{{ area }}">{{ region }}</a></div>
         {% endfor %}
       </div>
     </header>
     {% elsif page.hero %}
-    <header class="site-banner{% if page.banner_size %} site-banner--{{ page.banner_size }}{% endif %}" style="--banner-image: url('{{ base_path }}/images/{{ page.hero }}');{% if page.hero_position %} --banner-position: {{ page.hero_position }};{% endif %}">
+    <header class="site-banner">
+      {% if page.topic == 'mammals' %}{% include wildlife-visual.html subject='mammals' alt=page.title %}
+      {% elsif page.topic == 'marine-life' %}{% include wildlife-visual.html subject='ocean' alt=page.title %}
+      {% else %}<img class="site-banner__art" src="{{ base_path }}/images/{{ page.hero }}" alt="">{% endif %}
       <div class="site-banner__inner">
         {% if page.banner_quote %}
         <blockquote class="site-banner__quote">

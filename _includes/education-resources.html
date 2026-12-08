@@ -6,6 +6,7 @@
   <p><a href="{{ education_url | relative_url }}">← {{ copy.title }}</a></p>
 {% else %}
   <p class="page-intro">{{ page.description }}</p>
+  {% include wildlife-controls.html %}
   <div class="education-grid">
     {% assign topics = 'birds,mammals,marine-life' | split: ',' %}
     {% for topic in topics %}
@@ -13,7 +14,9 @@
       {% assign guide = site.pages | where: 'url', path | first %}
       {% assign lessons = site.data.education.resources | where: 'topic', topic %}
       <section class="education-lesson" id="{{ lessons.first.key }}">
-        <a href="{{ path | relative_url }}"><img {% if topic == 'birds' %}class="wildlife-collage"{% endif %} src="{{ '/images/' | append: guide.hero | relative_url }}" alt=""><h2>{{ guide.title }}</h2></a>
+        {% assign subject = topic %}{% if topic == 'birds' %}{% assign subject = 'astana' %}{% elsif topic == 'marine-life' %}{% assign subject = 'ocean' %}{% endif %}
+        {% include wildlife-visual.html subject=subject alt=guide.title preview=true %}
+        <h2><a href="{{ path | relative_url }}">{{ guide.title }}</a></h2>
         <p{% if topic == 'marine-life' %} id="anemone"{% endif %}>{{ guide.description }}</p>
       </section>
     {% endfor %}
@@ -25,7 +28,8 @@
     {% assign lesson = copy[item.key] %}
     <section class="education-lesson" id="{{ item.key }}">
       {% if item.key == 'winter-birds' %}<div class="winter-bird-banner">{% endif %}
-      <img src="{{ '/images/' | append: item.image | relative_url }}" {% if lesson.image_alt %}class="wildlife-collage"{% endif %} alt="{{ lesson.image_alt | escape }}" loading="lazy" decoding="async">
+      {% if item.topic %}{% include wildlife-visual.html subject=item.key alt=lesson.image_alt %}
+      {% else %}<img src="{{ '/images/' | append: item.image | relative_url }}" alt="" loading="lazy" decoding="async">{% endif %}
       {% if item.key == 'winter-birds' %}
         <div class="snow-layer" aria-hidden="true" hidden></div>
         <button class="snow-toggle" type="button" hidden data-on="{{ copy.snow_on | escape }}" data-off="{{ copy.snow_off | escape }}"></button>

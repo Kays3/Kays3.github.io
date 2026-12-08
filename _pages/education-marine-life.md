@@ -5,7 +5,7 @@ description: "Explore reef fish and sea anemones through research figures and sh
 permalink: /education/marine-life/
 author_profile: false
 topic: marine-life
-hero: research/reef-fish-transposable-elements-art.webp
+hero: education/reef-fish-print.webp
 banner_size: clinical-art
 ---
 

@@ -7,7 +7,7 @@ description: "Изучите рифовых рыб и актиний с помо
 permalink: /ru/education/marine-life/
 author_profile: false
 topic: marine-life
-hero: research/reef-fish-transposable-elements-art.webp
+hero: education/reef-fish-print.webp
 banner_size: clinical-art
 ---
 

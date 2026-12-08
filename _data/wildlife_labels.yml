@@ -1,0 +1,20 @@
+en:
+  legend: Wildlife images
+  modes: [Okinawan style, Original illustration, Open-license photos]
+  art: Illustrations generated with OpenAI. Print reference
+  photos: Species reference photographs. Locations and original files are documented on the linked photo pages. Images are resized for display.
+ja:
+  legend: 生き物の画像
+  modes: [紅型風, 元のイラスト, オープンライセンスの写真]
+  art: イラストはOpenAIで生成。紅型の参考作品
+  photos: 種を見分けるための参考写真です。撮影地や元の画像は各写真のリンク先で確認できます。掲載用にサイズを調整しています。
+ru:
+  legend: Изображения животных
+  modes: [В стиле Окинавы, Исходная иллюстрация, Фото с открытой лицензией]
+  art: Иллюстрации созданы с помощью OpenAI. Источник вдохновения
+  photos: Фотографии для определения видов. Места съёмки и оригиналы указаны по ссылкам. Размер изображений адаптирован для сайта.
+kk:
+  legend: Жануарлардың суреттері
+  modes: [Окинава нақышы, Бастапқы иллюстрация, Ашық лицензиялы фотолар]
+  art: Иллюстрациялар OpenAI көмегімен жасалды. Көркемдік үлгі
+  photos: Фотолар түрлерді тануға арналған. Түсірілген жері мен түпнұсқасы әр фотоның сілтемесінде берілген. Өлшемдері сайтқа бейімделген.

@@ -1,0 +1,17 @@
+{% assign lang = page.lang | default: 'en' %}
+{% assign study = site.data.home_study[lang] %}
+{% assign repo = 'https://github.com/Kays3/H.pylori' %}
+<section class="reading-section" id="h-pylori">
+  <h2><i>H. pylori</i> · {{ study.place }}</h2>
+  <p>{{ study.summary }}</p>
+  <div class="education-grid">
+    {% assign plots = 'Figure1_ForestPlot_Hpylori_Prevalence,Figure2_ForestPlot_Clarithromycin_Resistance' | split: ',' %}
+    {% for plot in plots %}
+      <figure>
+        <a href="{{ repo }}/blob/main/results/meta-analysis/{{ plot }}.pdf"><img src="{{ '/images/research/' | append: plot | append: '.webp' | relative_url }}" alt="{{ study.plots[forloop.index0] | escape }}" loading="lazy"></a>
+        <figcaption>{{ study.plots[forloop.index0] }} · <a href="{{ repo }}/blob/main/results/meta-analysis/{{ plot }}.pdf">PDF</a></figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+  <p>Dauyey et al. (2026), <i>Frontiers in Microbiology</i>. <a href="https://doi.org/10.3389/fmicb.2026.1747006">doi:10.3389/fmicb.2026.1747006</a> · <a href="{{ repo }}">Kays3/H.pylori</a></p>
+</section>

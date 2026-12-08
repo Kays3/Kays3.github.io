@@ -1,0 +1,11 @@
+{% assign wl_lang = page.lang | default: 'en' %}
+{% assign wl_labels = site.data.wildlife_labels[wl_lang] %}
+<fieldset class="wildlife-controls">
+  <legend>{{ wl_labels.legend }}</legend>
+  {% assign modes = 'print,original,photos' | split: ',' %}
+  {% for mode in modes %}
+    <label><input type="radio" name="wildlife-mode" value="{{ mode }}" id="wildlife-{{ mode }}"{% if forloop.first %} checked{% endif %}> {{ wl_labels.modes[forloop.index0] }}</label>
+  {% endfor %}
+  <small class="wildlife-art-credit">{{ wl_labels.art }} · <a href="https://www.o-kyohan.co.jp/products/detail.php?product_id=2103">紅型工房べにきち「琉球の鳥」</a></small>
+  <small class="wildlife-photo-note">{{ wl_labels.photos }}</small>
+</fieldset>
