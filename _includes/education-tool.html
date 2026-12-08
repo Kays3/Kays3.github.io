@@ -2,7 +2,23 @@
 {% assign education = site.data.education_tool[education_lang] | default: site.data.education_tool.en %}
 <section class="reading-section" id="education" aria-labelledby="education-title">
   <h2 id="education-title">{{ education.title }}</h2>
-  <p>{{ education.text }}</p>
+  {% unless include.wildlife %}<p>{{ education.text }}</p>{% endunless %}
   {% assign education_prefix = "" %}{% unless education_lang == "en" %}{% assign education_prefix = "/" | append: education_lang %}{% endunless %}
+  {% if include.wildlife %}
+    <p>{{ site.data.home_study[education_lang].education }}</p>
+    {% include wildlife-controls.html %}
+    <div class="education-grid">
+      {% assign topics = 'birds,mammals,marine-life' | split: ',' %}
+      {% for topic in topics %}
+        {% assign path = education_prefix | append: '/education/' | append: topic | append: '/' %}
+        {% assign guide = site.pages | where: 'url', path | first %}
+        {% assign subject = topic %}{% if topic == 'birds' %}{% assign subject = 'astana' %}{% elsif topic == 'marine-life' %}{% assign subject = 'ocean' %}{% endif %}
+        <div class="education-lesson">
+          {% include wildlife-visual.html subject=subject alt=guide.title preview=true %}
+          <a href="{{ path | relative_url }}">{{ guide.title }}</a>
+        </div>
+      {% endfor %}
+    </div>
+  {% endif %}
   <p><a href="{{ education_prefix | append: '/education/' | relative_url }}">{{ education.browse }}</a> · <a href="https://kays3.github.io/step3-trainer-public/">{{ education.open }}</a> · <a href="https://github.com/Kays3/step3-trainer-public/blob/main/CONTRIBUTING.md">{{ education.contribute }}</a></p>
 </section>

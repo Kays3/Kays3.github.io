@@ -7,7 +7,7 @@ description: "札幌やアスタナの庭でキツネや猫に出会ったとき
 permalink: /ja/education/mammals/
 author_profile: false
 topic: mammals
-hero: education/fox-and-cat.webp
+hero: education/fox-and-cat-print.webp
 banner_size: clinical-art
 ---
 

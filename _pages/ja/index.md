@@ -16,6 +16,7 @@ banner_quote_source: "https://podcasts.apple.com/ca/podcast/aldous-huxley-there-
 ---
 
 <div class="reading-home"><section class="reading-intro reading-intro--solo" aria-labelledby="home-title"><div><div class="about-profile"><span class="about-name">Kaisar Dauyey</span></div><p class="eyebrow">医師・研究者</p><h2 id="home-title">医学から問いを。生物学から答えを。</h2><p class="reading-lead">私の研究は、人、集団、あるいは生物についての問いから始まります。臨床での観察、遺伝学、計算解析を通じて、得られた証拠が何を示すのかを考えます。</p><p>感染症、がん、免疫疾患、脳、そしてケアを担う人々について研究してきました。博士論文では、古代人のゲノムと、海洋環境の変化に対するサンゴ礁魚類の応答を扱いました。</p><div class="reading-actions"><a href="{{ site.baseurl }}/ja/research/">研究を見る →</a> <a href="{{ site.baseurl }}/ja/publications/">論文を読む →</a></div><p class="reading-caption">医学の学位：Nazarbayev University。遺伝学博士：総合研究大学院大学（SOKENDAI）。現在は北海道大学で博士研究員として研究しています。</p></div></section>
+{% include home-study.html %}
 <div class="reading-duo">{% include home-anemone.html %}{% include home-isp.html %}</div>
 
 <section class="reading-section"><h2>問いから研究をたどる</h2><div class="reading-paths"><a href="{{ site.baseurl }}/ja/research/#infectious-disease"><strong>感染症と抗菌薬耐性</strong><small>150人の患者を対象とした研究で、生存する H. pylori 分離株86株を得ました。感受性試験から地域の耐性状況を調べ、周辺地域の研究と比較しました。</small><b aria-hidden="true">→</b></a>
@@ -26,7 +27,7 @@ banner_quote_source: "https://podcasts.apple.com/ca/podcast/aldous-huxley-there-
 <section class="reading-section"><h2>主な論文と博士論文</h2><div class="writing-collage"><article class="reading-study writing-card writing-card--infection">{% include writing-visual.html kind="infection" number="01" %}<div><h3>アルマトイの抗菌薬耐性</h3><p>150人の患者を対象とした研究で、生存する H. pylori 分離株86株を得ました。感受性試験から地域の耐性状況を調べ、周辺地域の研究と比較しました。</p><a href="https://doi.org/10.3389/fmicb.2026.1747006">論文 ↗</a></div></article>
 <article class="reading-study writing-card writing-card--care">{% include writing-visual.html kind="care" number="02" %}<div><h3>ケアを支える人々</h3><p>カザフスタンの緩和ケア従事者60人へのインタビューから、精神的負担、バーンアウト、仕事の受け止め方を検討しました。</p><a href="https://doi.org/10.1186/s12904-025-01798-z">論文 ↗</a></div></article>
 <article class="reading-study writing-card writing-card--thesis">{% include writing-visual.html kind="thesis" number="03" %}<div><h3>古代人と変わりゆくサンゴ礁</h3><p>古代人のゲノムにおけるポリジェニックスコアと、サンゴ礁魚類の脳トランスクリプトーム72試料におけるTE関連転写産物を解析しました。</p><a href="https://ir.soken.ac.jp/records/2000266">博士論文の記録 ↗</a></div></article></div>{% assign collage_language = page.lang | default: 'en' %}<p class="writing-caption">{{ site.data.writing_collage[collage_language].caption }}</p></section>
-{% include education-tool.html %}
+{% include education-tool.html wildlife=true %}
 
 {% include current-research.html %}
 
