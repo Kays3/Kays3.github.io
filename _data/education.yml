@@ -4,6 +4,7 @@ resources:
     links:
       - /files/education/astana-winter-feeder.pdf
       - /files/education/sapporo-winter-birds.pdf
+      - https://www.city.sapporo.jp/s075/174789.html
   - key: winter-mammals
     image: education/fox-and-cat.webp
     links:
@@ -38,9 +39,9 @@ en:
     links: ["Astana · Kazakh and Russian (PDF)", "Sapporo · Japanese and English (PDF)"]
   winter-birds:
     title: "Winter birds of Astana and Sapporo"
-    body: "Two illustrated A4 posters. Choose food for an Astana feeder, then spot six Sapporo birds finding their own winter meals."
-    answer: "Sapporo City asks visitors to avoid feeding wild birds. Look for berries, fruit and insects where the birds forage."
-    links: ["Astana · Kazakh and Russian (PDF)", "Sapporo · Japanese and English (PDF)"]
+    body: "Two visual A4 field guides connect two snowy cities. In Astana, learn safer feeder choices and small bread portions. In Sapporo, identify six winter birds and the berries, seeds, cones and bark insects they find for themselves."
+    answer: "Different cities need different wildlife guidance. Sapporo City asks people not to feed wild birds: feeding can concentrate birds, increase infection risk and make wildlife dependent on human food. Observe natural foraging instead."
+    links: ["Astana · Kazakh and Russian (PDF)", "Sapporo · Japanese and English (PDF)", "Sapporo City · wildlife feeding guidance"]
   title: Education
   intro: Explore a cell map, read evidence from reef fish, or make a clinical decision. Each exercise starts with a public figure or a browser tool you can use without installing software.
   check: Check your reasoning
@@ -72,9 +73,9 @@ ja:
     links: ["アスタナ · カザフ語・ロシア語（PDF）", "札幌 · 日本語・英語（PDF）"]
   winter-birds:
     title: "アスタナと札幌の冬の野鳥"
-    body: "イラスト入りのA4ポスターです。アスタナの餌台に置けるものと、札幌の野鳥６種が冬に見つける食べ物を紹介します。"
-    answer: "札幌市は野鳥への餌付けを控えるよう呼びかけています。木の実や虫を探す様子を離れて観察しましょう。"
-    links: ["アスタナ · カザフ語・ロシア語（PDF）", "札幌 · 日本語・英語（PDF）"]
+    body: "雪の街を比べるビジュアルA4ガイドです。アスタナでは餌台に適した食べ物とパンの少量の与え方を、札幌では冬鳥6種と、木の実・種・球果・樹皮の虫など自然の食べ物を紹介します。"
+    answer: "札幌市は野鳥や野生動物に餌を与えないよう呼びかけています。鳥が集中すると感染症が広がりやすくなり、人の食べ物への依存にもつながります。冬は葉が落ちて鳥を見つけやすい季節。自然に採食する姿を観察しましょう。"
+    links: ["アスタナ · カザフ語・ロシア語（PDF）", "札幌 · 日本語・英語（PDF）", "札幌市 · 野生鳥獣への餌やりについて"]
   title: 学習教材
   intro: 細胞の地図を読み、サンゴ礁の魚の研究図を検討し、臨床判断を試せます。各課題は、ソフトウェアをインストールせずに使える公開図やブラウザー教材から始められます。リンク先の教材は英語です。
   check: 考え方を確認する
@@ -106,9 +107,9 @@ ru:
     links: ["Астана · казахский и русский (PDF)", "Саппоро · японский и английский (PDF)"]
   winter-birds:
     title: "Зимние птицы Астаны и Саппоро"
-    body: "Два плаката для печати на А4. Один поможет выбрать корм для кормушки в Астане, другой покажет, чем зимой питаются шесть видов птиц в Саппоро."
-    answer: "Власти Саппоро просят жителей и гостей не подкармливать диких птиц. Понаблюдайте издалека, как птицы ищут плоды и насекомых."
-    links: ["Астана · казахский и русский (PDF)", "Саппоро · японский и английский (PDF)"]
+    body: "Два наглядных плаката А4 сравнивают зимнюю жизнь птиц в двух снежных городах. Для Астаны показаны подходящие корма и маленькие порции хлеба; для Саппоро - шесть зимних птиц и их естественная пища: ягоды, семена, шишки и насекомые под корой."
+    answer: "Город Саппоро просит не кормить диких птиц: скопление птиц повышает риск распространения инфекций, а подкормка может вызвать зависимость от пищи человека. Лучше наблюдать естественный поиск корма."
+    links: ["Астана · казахский и русский (PDF)", "Саппоро · японский и английский (PDF)", "Саппоро · официальные рекомендации о кормлении диких животных"]
   title: Образование
   intro: Изучите карту клеток, разберите результаты исследования рифовых рыб или примите решение в клинической задаче. Для начала достаточно браузера. Исходные материалы доступны на английском.
   check: Проверить рассуждение
@@ -140,9 +141,9 @@ kk:
     links: ["Астана · қазақша және орысша (PDF)", "Саппоро · жапонша және ағылшынша (PDF)"]
   winter-birds:
     title: "Астана мен Саппорода қыстайтын құстар"
-    body: "А4 пішіміндегі екі суретті плакат. Бірінен Астанадағы жемсауытқа не салуға болатынын, екіншісінен Саппородағы алты түрлі құстың қыста немен қоректенетінін көресіз."
-    answer: "Саппоро қаласының әкімдігі жабайы құстарға жем бермеуді сұрайды. Құстардың жеміс пен жәндік іздегенін алыстан бақылаңыз."
-    links: ["Астана · қазақша және орысша (PDF)", "Саппоро · жапонша және ағылшынша (PDF)"]
+    body: "Қарлы екі қаланы салыстыратын көрнекі А4 нұсқаулық. Астанада жемсауытқа лайық азық пен нанның шағын мөлшері көрсетіледі; Саппорода қыстайтын алты құс және олардың табиғи қорегі - жидек, тұқым, бүр және қабық астындағы жәндіктер таныстырылады."
+    answer: "Саппоро қаласы жабайы құстар мен жануарларға жем бермеуді сұрайды: құстардың бір жерге жиналуы инфекцияның таралуын күшейтіп, адам берген азыққа тәуелділік туғызуы мүмкін. Табиғи қорек іздегенін бақылаған дұрыс."
+    links: ["Астана · қазақша және орысша (PDF)", "Саппоро · жапонша және ағылшынша (PDF)", "Саппоро қаласы · жабайы жануарларды азықтандыру туралы"]
   title: Білім беру
   intro: Жасушалар картасын оқып, риф балықтары туралы зерттеудің деректерін талдаңыз немесе клиникалық шешім қабылдап көріңіз. Әр тапсырманы бастау үшін браузер жеткілікті. Сілтемедегі материалдар ағылшын тілінде.
   check: Пайымыңызды тексеріңіз
