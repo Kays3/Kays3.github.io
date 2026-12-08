@@ -1,14 +1,14 @@
 resources:
   - key: winter-birds
     topic: birds
-    image: education/winter-birds.webp
+    image: education/winter-birds-collage.webp
     links:
       - /files/education/astana-winter-feeder.pdf
       - /files/education/sapporo-winter-birds.pdf
       - https://www.city.sapporo.jp/s075/174789.html
   - key: winter-mammals
     topic: mammals
-    image: education/fox-and-cat.webp
+    image: education/winter-mammals-collage.webp
     links:
       - /files/education/astana-foxes-and-cats.pdf
       - /files/education/sapporo-foxes-and-cats.pdf
@@ -37,11 +37,13 @@ resources:
       - https://github.com/Kays3/entacmea-research/tree/main/results/figures
 en:
   winter-mammals:
+    image_alt: Red fox and domestic tabby cat in separate winter scenes.
     title: "A fox or a cat in the courtyard?"
     body: "Two illustrated A4 guides show how to give a fox space, help an outdoor cat and find local advice."
     answer: "Outdoor cats may have owners. Check with neighbours before offering food. Remove leftover cat food so it does not attract foxes."
     links: ["Astana · Kazakh and Russian (PDF)", "Sapporo · Japanese and English (PDF)"]
   winter-birds:
+    image_alt: Common raven, great spotted woodpecker, fieldfare, blue tit and white-headed long-tailed tit.
     title: "Winter birds of Astana and Sapporo"
     body: "Two illustrated A4 posters compare two snowy cities. Astana (Kazakh and Russian): house sparrows, a great tit and a pigeon at a feeder; what to offer (sunflower seeds, millet, oats, unsalted beef or horse fat), bread only in coin-sized pieces, and what never to put out (kazy and other salted meat, soup or leftovers, porridge, salty food). Sapporo (Japanese and English): six winter birds, the long-tailed tit (shima-enaga), Eurasian bullfinch, common redpoll, varied tit, great spotted woodpecker and Eurasian nuthatch, each with the berries, seeds, cones or bark insects it finds for itself."
     answer: "Why do the two posters disagree? Each follows its city. Sapporo City asks people not to feed wild birds: feeding draws birds together, raises the risk of spreading infection and makes them depend on human food. Watch them forage instead; bare winter trees make them easy to spot. Where feeding is accepted, as in Astana, salt and cooked food harm birds, so offer only plain seeds, grains and unsalted fat."
@@ -73,11 +75,13 @@ en:
     links: [Compare the three plots, Browse the figures]
 ja:
   winter-mammals:
+    image_alt: 冬景色の中のキツネとキジトラ猫を別々に描いたコラージュ。
     title: "冬の街でキツネや猫を見かけたら"
     body: "キツネとの距離の取り方や、外で見かけた猫の世話と相談先を紹介するA4ポスターです。"
     answer: "外にいる猫には飼い主がいることもあります。近所で確認し、キツネを引き寄せないように餌は片付けましょう。"
     links: ["アスタナ · カザフ語・ロシア語（PDF）", "札幌 · 日本語・英語（PDF）"]
   winter-birds:
+    image_alt: ワタリガラス、アカゲラ、ノハラツグミ、アオガラ、シマエナガのコラージュ。
     title: "アスタナと札幌の冬の野鳥"
     body: "雪の二つの街を比べるイラスト入りA4ポスターです。アスタナ版（カザフ語・ロシア語）は、餌台のスズメ・シジュウカラ・ハトと、与えてよいもの（ヒマワリの種、キビ、オーツ麦、塩気のない牛や馬の脂）、少量ならよいもの（硬貨ほどの大きさのパン）、与えてはいけないもの（カズなどの塩漬け肉、スープや残り物、おかゆ、塩辛い食べ物）を示します。札幌版（日本語・英語）は、シマエナガ・ウソ・ベニヒワ・ヤマガラ・アカゲラ・ゴジュウカラの6種と、それぞれが自分で見つける木の実・種子・球果・樹皮の中の昆虫を紹介します。"
     answer: "二つのポスターの方針が違うのは、それぞれの街の考え方に従っているからです。札幌市は野鳥に餌を与えないよう呼びかけています。鳥が集まると感染症が広がりやすくなり、人の食べ物に頼るようになるためです。葉が落ちた冬は鳥を見つけやすい季節。自然に採食する姿を観察しましょう。アスタナのように餌やりが一般的な街でも、塩分や調理した食べ物は鳥に有害なので、味付けのない種子・穀物・脂だけにします。"
@@ -109,11 +113,13 @@ ja:
     links: [三つの分布を比較する, 研究図を見る]
 ru:
   winter-mammals:
+    image_alt: Рыжая лисица и полосатая домашняя кошка в двух отдельных зимних сценах.
     title: "Лисы и кошки в зимнем городе"
     body: "Два плаката А4 о том, как вести себя при встрече с лисой и куда обратиться, если уличной кошке нужна помощь."
     answer: "У кошки может быть хозяин. Спросите у соседей, прежде чем её кормить. Уберите остатки корма, чтобы они не привлекали лис."
     links: ["Астана · казахский и русский (PDF)", "Саппоро · японский и английский (PDF)"]
   winter-birds:
+    image_alt: Ворон, большой пёстрый дятел, рябинник, лазоревка и белоголовая длиннохвостая синица.
     title: "Зимние птицы Астаны и Саппоро"
     body: "Два иллюстрированных плаката А4 сравнивают два снежных города. Астана (на казахском и русском): воробьи, большая синица и голубь у кормушки; что можно давать (семечки, пшено, овёс, несолёный говяжий или конский жир), хлеб только понемногу, кусочками размером с монету, и что давать нельзя (казы и другое солёное мясо, суп и готовую еду, кашу, солёную пищу). Саппоро (на японском и английском): шесть зимних птиц, ополовник (сима-энага), снегирь, обыкновенная чечётка, разноцветная синица, большой пёстрый дятел и обыкновенный поползень, и то, что каждая находит сама: ягоды, семена, шишки, насекомых под корой."
     answer: "Почему советы на плакатах различаются? Каждый следует правилам своего города. Саппоро просит не кормить диких птиц: подкормка собирает птиц вместе, повышает риск распространения инфекций и приучает их к пище человека. Лучше наблюдать, как они сами ищут корм; зимой на голых деревьях их легко заметить. Там, где кормить принято, как в Астане, соль и готовая еда вредны птицам, поэтому давайте только чистые семена, зерно и несолёный жир."
@@ -145,11 +151,13 @@ ru:
     links: [Сравнить три графика, Посмотреть рисунки]
 kk:
   winter-mammals:
+    image_alt: Қызыл түлкі мен жолақты үй мысығы екі бөлек қысқы көріністе бейнеленген.
     title: "Қыста қалада түлкі не мысық көрсеңіз"
     body: "Екі А4 плакатта түлкіні алыстан бақылау, көшедегі мысыққа көмектесу және жергілікті қызметке хабарласу жолдары көрсетілген."
     answer: "Көшедегі мысықтың иесі болуы мүмкін. Жем бермес бұрын көршілерден сұраңыз. Түлкі келмеуі үшін қалған жемді жинап алыңыз."
     links: ["Астана · қазақша және орысша (PDF)", "Саппоро · жапонша және ағылшынша (PDF)"]
   winter-birds:
+    image_alt: Құзғын, үлкен шұбар тоқылдақ, сайрақ, көк шымшық және ақ басты ұзынқұйрық шымшық бейнеленген.
     title: "Астана мен Саппорода қыстайтын құстар"
     body: "Қарлы екі қаланы салыстыратын суретті екі А4 плакат. Астана (қазақша және орысша): жемсауыттағы торғайлар, үлкен сарышымшық пен көгершін; не беруге болады (күнбағыс дәні, тары, сұлы, тұзсыз сиыр не жылқы майы), нанды тек аз мөлшерде, тиын көлеміндей ұсақ тіліммен беру, және не беруге болмайды (қазы, шұжық сияқты тұздалған ет, сорпа мен дайын тағам, ботқа, тұзды тағам). Саппоро (жапонша және ағылшынша): қыстайтын алты құс, ұзынқұйрық шымшық (сима-энага), суықторғай, кәдімгі шөже, ала сарышымшық, үлкен ала тоқылдақ және кәдімгі жылаңқұс, әрқайсысы өзі табатын жидек, тұқым, бүр мен қабық астындағы жәндіктер."
     answer: "Неге екі плакаттың кеңесі әртүрлі? Әрқайсысы өз қаласының ережесін ұстанады. Саппоро қаласы жабайы құстарға жем бермеуді сұрайды: жем құстарды бір жерге жинап, инфекцияның таралу қаупін арттырады және оларды адам азығына тәуелді етеді. Олардың өздері қорек іздегенін бақылаған дұрыс; қыста жапырағы түскен ағаштарда құстар оңай көрінеді. Астана сияқты жем беру қалыпты қалаларда да тұз бен дайын тағам құстарға зиян, сондықтан тек таза дән, жарма және тұзсыз май беріңіз."

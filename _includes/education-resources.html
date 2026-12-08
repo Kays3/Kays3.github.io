@@ -25,7 +25,7 @@
     {% assign lesson = copy[item.key] %}
     <section class="education-lesson" id="{{ item.key }}">
       {% if item.key == 'winter-birds' %}<div class="winter-bird-banner">{% endif %}
-      <img src="{{ '/images/' | append: item.image | relative_url }}" alt="" loading="lazy" decoding="async">
+      <img src="{{ '/images/' | append: item.image | relative_url }}" {% if lesson.image_alt %}class="wildlife-collage"{% endif %} alt="{{ lesson.image_alt | escape }}" loading="lazy" decoding="async">
       {% if item.key == 'winter-birds' %}
         <div class="snow-layer" aria-hidden="true" hidden></div>
         <button class="snow-toggle" type="button" hidden data-on="{{ copy.snow_on | escape }}" data-off="{{ copy.snow_off | escape }}"></button>
