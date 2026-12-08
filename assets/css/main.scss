@@ -879,3 +879,23 @@ body { background-image: none; }
 @keyframes education-snowfall {
   to { top: 100%; transform: translateX(.8rem); }
 }
+
+.bird-guide-banner {
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 1.25rem 1rem;
+  h1 { margin: 0 0 .8rem; }
+}
+.bird-guide-banner__regions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.4rem, 1.5vw, 1rem);
+  a { display: block; color: var(--kd-ocean); }
+  img { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: contain; background: var(--kd-surface); }
+  span { display: block; padding-top: .3em; }
+}
+@media (max-width: 36em) {
+  .bird-guide-banner__regions { grid-template-columns: 1fr; }
+  .bird-guide-banner__regions a { display: grid; grid-template-columns: 55% 1fr; align-items: center; gap: .75rem; }
+  .bird-guide-banner__regions img { aspect-ratio: auto; height: auto; }
+}

@@ -13,7 +13,7 @@
       {% assign guide = site.pages | where: 'url', path | first %}
       {% assign lessons = site.data.education.resources | where: 'topic', topic %}
       <section class="education-lesson" id="{{ lessons.first.key }}">
-        <a href="{{ path | relative_url }}"><img src="{{ '/images/' | append: guide.hero | relative_url }}" alt=""><h2>{{ guide.title }}</h2></a>
+        <a href="{{ path | relative_url }}"><img {% if topic == 'birds' %}class="wildlife-collage"{% endif %} src="{{ '/images/' | append: guide.hero | relative_url }}" alt=""><h2>{{ guide.title }}</h2></a>
         <p{% if topic == 'marine-life' %} id="anemone"{% endif %}>{{ guide.description }}</p>
       </section>
     {% endfor %}

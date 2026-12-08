@@ -30,7 +30,18 @@ layout: compress
     {% include browser-upgrade.html %}
     {% include language-switcher.html %}
     {% include masthead.html %}
-    {% if page.hero %}
+    {% if page.bird_regions %}
+    <header class="bird-guide-banner">
+      <h1>{{ page.title }}</h1>
+      <div class="bird-guide-banner__regions">
+        {% assign images = 'sapporo-crows,astana-park-birds,okinawa-birds' | split: ',' %}
+        {% assign anchors = 'sapporo,astana,okinawa' | split: ',' %}
+        {% for region in page.bird_regions %}
+          <a href="#{{ anchors[forloop.index0] }}"><img src="{{ base_path }}/images/education/{{ images[forloop.index0] }}.webp" alt=""><span>{{ region }}</span></a>
+        {% endfor %}
+      </div>
+    </header>
+    {% elsif page.hero %}
     <header class="site-banner{% if page.banner_size %} site-banner--{{ page.banner_size }}{% endif %}" style="--banner-image: url('{{ base_path }}/images/{{ page.hero }}');{% if page.hero_position %} --banner-position: {{ page.hero_position }};{% endif %}">
       <div class="site-banner__inner">
         {% if page.banner_quote %}
