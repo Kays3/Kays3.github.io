@@ -1,4 +1,9 @@
 resources:
+  - key: winter-birds
+    image: education/winter-birds.webp
+    links:
+      - /files/education/astana-winter-feeder.pdf
+      - /files/education/sapporo-winter-birds.pdf
   - key: cells
     image: research/geneformer-artistic-banner.webp
     links:
@@ -21,6 +26,11 @@ resources:
       - https://github.com/Kays3/entacmea-research#reference-transcriptome-snapshot
       - https://github.com/Kays3/entacmea-research/tree/main/results/figures
 en:
+  winter-birds:
+    title: "Winter birds of Astana and Sapporo"
+    body: "Two illustrated A4 posters. Choose food for an Astana feeder, then spot three Sapporo birds finding their own winter meals."
+    answer: "Sapporo City asks visitors to avoid feeding wild birds. Look for berries, fruit and insects where the birds forage."
+    links: ["Astana · Kazakh and Russian (PDF)", "Sapporo · Japanese and English (PDF)"]
   title: Education
   intro: Explore a cell map, read evidence from reef fish, or make a clinical decision. Each exercise starts with a public figure or a browser tool you can use without installing software.
   check: Check your reasoning
@@ -45,6 +55,11 @@ en:
     answer: A shift between distributions helps assess the filtering step. Overlap leaves individual transcripts ambiguous. Assigning their origin requires additional evidence such as sequence similarity.
     links: [Compare the three plots, Browse the figures]
 ja:
+  winter-birds:
+    title: "アスタナと札幌の冬の野鳥"
+    body: "イラスト入りのA4ポスターです。アスタナの餌台に置けるものと、札幌の野鳥３種が冬に見つける食べ物を紹介します。"
+    answer: "札幌市は野鳥への餌付けを控えるよう呼びかけています。木の実や虫を探す様子を離れて観察しましょう。"
+    links: ["アスタナ · カザフ語・ロシア語（PDF）", "札幌 · 日本語・英語（PDF）"]
   title: 学習教材
   intro: 細胞の地図を読み、サンゴ礁の魚の研究図を検討し、臨床判断を試せます。各課題は、ソフトウェアをインストールせずに使える公開図やブラウザー教材から始められます。リンク先の教材は英語です。
   check: 考え方を確認する
@@ -69,6 +84,11 @@ ja:
     answer: 分布の変化はフィルタリングを評価する手がかりです。重なる部分では個々の転写産物の由来が曖昧なため、配列の類似性など別の証拠も必要です。
     links: [三つの分布を比較する, 研究図を見る]
 ru:
+  winter-birds:
+    title: "Зимние птицы Астаны и Саппоро"
+    body: "Два плаката для печати на А4. Один поможет выбрать корм для кормушки в Астане, другой покажет, чем зимой питаются три вида птиц в Саппоро."
+    answer: "Власти Саппоро просят жителей и гостей не подкармливать диких птиц. Понаблюдайте издалека, как птицы ищут плоды и насекомых."
+    links: ["Астана · казахский и русский (PDF)", "Саппоро · японский и английский (PDF)"]
   title: Образование
   intro: Изучите карту клеток, разберите результаты исследования рифовых рыб или примите решение в клинической задаче. Для начала достаточно браузера. Исходные материалы доступны на английском.
   check: Проверить рассуждение
@@ -93,6 +113,11 @@ ru:
     answer: Сдвиг распределений помогает оценить фильтрацию. В области перекрытия происхождение отдельных транскриптов остаётся неопределённым. Для уточнения нужны дополнительные данные, например сходство последовательностей.
     links: [Сравнить три графика, Посмотреть рисунки]
 kk:
+  winter-birds:
+    title: "Астана мен Саппорода қыстайтын құстар"
+    body: "А4 пішіміндегі екі суретті плакат. Бірінен Астанадағы жемсауытқа не салуға болатынын, екіншісінен Саппородағы үш түрлі құстың қыста немен қоректенетінін көресіз."
+    answer: "Саппоро қаласының әкімдігі жабайы құстарға жем бермеуді сұрайды. Құстардың жеміс пен жәндік іздегенін алыстан бақылаңыз."
+    links: ["Астана · қазақша және орысша (PDF)", "Саппоро · жапонша және ағылшынша (PDF)"]
   title: Білім беру
   intro: Жасушалар картасын оқып, риф балықтары туралы зерттеудің деректерін талдаңыз немесе клиникалық шешім қабылдап көріңіз. Әр тапсырманы бастау үшін браузер жеткілікті. Сілтемедегі материалдар ағылшын тілінде.
   check: Пайымыңызды тексеріңіз
