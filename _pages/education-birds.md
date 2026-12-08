@@ -1,0 +1,22 @@
+---
+lang: en
+title: "Birds"
+description: "Compare the winter birds of Sapporo and Astana and download illustrated field guides."
+permalink: /education/birds/
+author_profile: false
+topic: birds
+hero: education/winter-birds.webp
+banner_size: clinical-art
+---
+
+{% include education-resources.html %}
+
+## Sapporo’s crows and ravens
+
+Watch a perched crow from the side. The large-billed crow (*Corvus macrorhynchos*) has a thick, curved bill and a steep forehead. The carrion crow (*Corvus corone*) has a slimmer bill and a more gently sloping forehead. Try sketching the outline before deciding which one you saw. [Nishioka Park bird guide](https://www.sapporo-park.or.jp/nishioka/?page_id=602)
+
+Common raven (*Corvus corax*) also appears in Sapporo’s historical record. A museum catalogue lists a specimen from Sapporo District dated 18 January 1891. That record tells us where one bird occurred, but not how often ravens visit the city today. [Hokkaido University specimen catalogue (PDF)](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/39602/BBG9_003.pdf#page=64)
+
+## More winter birds in Astana
+
+In Astana’s parks, look along trunks for the black-and-white great spotted woodpecker (*Dendrocopos major*). Check fruiting trees for the fieldfare (*Turdus pilaris*), a thrush with a grey head and a spotted breast. A third species to watch for is the blue tit (*Cyanistes caeruleus*), a small bird with a blue cap and white cheeks. [Astana biodiversity report (PDF, p. 42)](https://sustainability.telecom.kz/wp-content/uploads/2025/04/%D0%9E%D1%82%D1%87%D0%B5%D1%82-%D0%90%D1%81%D1%82%D0%B0%D0%BD%D0%B0-3.12.2024-ENG.pdf#page=42)

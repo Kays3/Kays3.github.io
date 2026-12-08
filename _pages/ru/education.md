@@ -3,7 +3,7 @@ layout: translated
 english_url: /education/
 lang: ru
 title: "Образование"
-description: "Практические задания по клиническому мышлению, Geneformer, окислению океана и транскриптомам актиний."
+description: "Выберите раздел о птицах, млекопитающих или морских обитателях либо перейдите к заданиям по клеточным картам и клиническому мышлению."
 permalink: /ru/education/
 author_profile: false
 hero: education/mountain-study.webp
