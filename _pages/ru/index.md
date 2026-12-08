@@ -17,7 +17,7 @@ banner_quote_source: "https://podcasts.apple.com/ca/podcast/aldous-huxley-there-
 
 <div class="reading-home"><section class="reading-intro reading-intro--solo" aria-labelledby="home-title"><div><div class="about-profile"><span class="about-name">Kaisar Dauyey</span></div><p class="eyebrow">Врач и исследователь</p><h2 id="home-title">Понять болезнь. Помочь человеку.</h2><p class="reading-lead">Сначала нужно понять, что происходит с человеком. Потом искать объяснение. Врачебная практика учит меня замечать детали, а генетика и анализ данных помогают их проверить.</p><p>Я пишу об инфекциях, онкологических заболеваниях, болезнях иммунной системы и о работе мозга. И о людях, которые заботятся о больных. В докторской работе я обратился к древним геномам человека и к рифовым рыбам, живущим в меняющемся океане.</p><div class="reading-actions"><a href="{{ site.baseurl }}/ru/research/">О моих исследованиях →</a> <a href="{{ site.baseurl }}/ru/publications/">Читать статьи →</a></div><p class="reading-caption">Медицинское образование я получил в Nazarbayev University, степень PhD по генетике в SOKENDAI. Сейчас занимаюсь исследованиями в Университете Хоккайдо.</p></div></section>
 {% include home-study.html %}
-<div class="reading-duo">{% include home-anemone.html %}{% include home-isp.html %}</div>
+
 
 <section class="reading-section"><h2>У каждого исследования свой вопрос</h2><div class="reading-paths"><a href="{{ site.baseurl }}/ru/research/#infectious-disease"><strong>Инфекции и устойчивость к антибиотикам</strong><small>Исследуем устойчивость H. pylori в Алматы. Местные данные помогают обоснованнее выбирать лечение.</small><b aria-hidden="true">→</b></a>
 <a href="{{ site.baseurl }}/ru/research/#clinical-systems"><strong>Человек и врачебная помощь</strong><small>Распознать болезнь вовремя и не потерять человека из виду после первого приёма.</small><b aria-hidden="true">→</b></a>
@@ -29,6 +29,7 @@ banner_quote_source: "https://podcasts.apple.com/ca/podcast/aldous-huxley-there-
 <article class="reading-study writing-card writing-card--thesis">{% include writing-visual.html kind="thesis" number="03" %}<div><h3>Древние геномы и жизнь рифа</h3><p>В диссертации я рассматривал две темы: полигенные оценки древних геномов человека и транскрипты, связанные с транспозонами, в 72 транскриптомах мозга рифовых рыб. В обоих случаях важно понять, что именно позволяет сказать генетический сигнал.</p><a href="https://ir.soken.ac.jp/records/2000266">Диссертация в репозитории SOKENDAI ↗</a></div></article></div>{% assign collage_language = page.lang | default: 'en' %}<p class="writing-caption">{{ site.data.writing_collage[collage_language].caption }}</p></section>
 {% include education-tool.html wildlife=true %}
 
+<div class="reading-duo">{% include home-anemone.html %}{% include home-isp.html %}</div>
 {% include current-research.html %}
 
 {% include reef-feature.html %}

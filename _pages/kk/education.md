@@ -3,10 +3,10 @@ layout: translated
 english_url: /education/
 lang: kk
 title: "Білім беру"
-description: "Құстар, сүтқоректілер және теңіз тіршілігі туралы оқыңыз немесе жасуша картасы мен клиникалық ойлау тапсырмаларын орындаңыз."
+description: "Табиғатты бақылау нұсқаулығын таңдаңыз немесе нейроғылым, жасуша биологиясы мен клиникалық ойлау бойынша интерактивті тапсырманы орындаңыз."
 permalink: /kk/education/
 author_profile: false
-hero: education/mountain-study.webp
+hero: research/aka-island-coral-turtle.webp
 banner_size: clinical-art
 ---
 

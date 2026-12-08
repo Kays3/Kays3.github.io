@@ -7,12 +7,12 @@
   {% if include.wildlife %}
     <p>{{ site.data.home_study[education_lang].education }}</p>
     {% include wildlife-controls.html %}
-    <div class="education-grid">
+    <div class="education-grid island-guide-preview">
       {% assign topics = 'birds,mammals,marine-life' | split: ',' %}
       {% for topic in topics %}
         {% assign path = education_prefix | append: '/education/' | append: topic | append: '/' %}
         {% assign guide = site.pages | where: 'url', path | first %}
-        {% assign subject = topic %}{% if topic == 'birds' %}{% assign subject = 'astana' %}{% elsif topic == 'marine-life' %}{% assign subject = 'ocean' %}{% endif %}
+        {% assign subject = topic %}{% if topic == 'birds' %}{% assign subject = 'okinawa' %}{% elsif topic == 'marine-life' %}{% assign subject = 'ocean' %}{% endif %}
         <div class="education-lesson">
           {% include wildlife-visual.html subject=subject alt=guide.title preview=true %}
           <a href="{{ path | relative_url }}">{{ guide.title }}</a>
