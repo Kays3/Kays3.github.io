@@ -28,7 +28,7 @@ resources:
 en:
   winter-birds:
     title: "Winter birds of Astana and Sapporo"
-    body: "Two illustrated A4 posters. Choose food for an Astana feeder, then spot three Sapporo birds finding their own winter meals."
+    body: "Two illustrated A4 posters. Choose food for an Astana feeder, then spot six Sapporo birds finding their own winter meals."
     answer: "Sapporo City asks visitors to avoid feeding wild birds. Look for berries, fruit and insects where the birds forage."
     links: ["Astana · Kazakh and Russian (PDF)", "Sapporo · Japanese and English (PDF)"]
   title: Education
@@ -57,7 +57,7 @@ en:
 ja:
   winter-birds:
     title: "アスタナと札幌の冬の野鳥"
-    body: "イラスト入りのA4ポスターです。アスタナの餌台に置けるものと、札幌の野鳥３種が冬に見つける食べ物を紹介します。"
+    body: "イラスト入りのA4ポスターです。アスタナの餌台に置けるものと、札幌の野鳥６種が冬に見つける食べ物を紹介します。"
     answer: "札幌市は野鳥への餌付けを控えるよう呼びかけています。木の実や虫を探す様子を離れて観察しましょう。"
     links: ["アスタナ · カザフ語・ロシア語（PDF）", "札幌 · 日本語・英語（PDF）"]
   title: 学習教材
@@ -86,7 +86,7 @@ ja:
 ru:
   winter-birds:
     title: "Зимние птицы Астаны и Саппоро"
-    body: "Два плаката для печати на А4. Один поможет выбрать корм для кормушки в Астане, другой покажет, чем зимой питаются три вида птиц в Саппоро."
+    body: "Два плаката для печати на А4. Один поможет выбрать корм для кормушки в Астане, другой покажет, чем зимой питаются шесть видов птиц в Саппоро."
     answer: "Власти Саппоро просят жителей и гостей не подкармливать диких птиц. Понаблюдайте издалека, как птицы ищут плоды и насекомых."
     links: ["Астана · казахский и русский (PDF)", "Саппоро · японский и английский (PDF)"]
   title: Образование
@@ -115,7 +115,7 @@ ru:
 kk:
   winter-birds:
     title: "Астана мен Саппорода қыстайтын құстар"
-    body: "А4 пішіміндегі екі суретті плакат. Бірінен Астанадағы жемсауытқа не салуға болатынын, екіншісінен Саппородағы үш түрлі құстың қыста немен қоректенетінін көресіз."
+    body: "А4 пішіміндегі екі суретті плакат. Бірінен Астанадағы жемсауытқа не салуға болатынын, екіншісінен Саппородағы алты түрлі құстың қыста немен қоректенетінін көресіз."
     answer: "Саппоро қаласының әкімдігі жабайы құстарға жем бермеуді сұрайды. Құстардың жеміс пен жәндік іздегенін алыстан бақылаңыз."
     links: ["Астана · қазақша және орысша (PDF)", "Саппоро · жапонша және ағылшынша (PDF)"]
   title: Білім беру
