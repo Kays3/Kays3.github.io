@@ -1,8 +1,27 @@
 {% assign language = page.lang | default: 'en' %}
 {% assign copy = site.data.education[language] %}
-<p class="page-intro">{{ copy.intro }}</p>
+{% assign prefix = '' %}{% unless language == 'en' %}{% assign prefix = '/' | append: language %}{% endunless %}
+{% assign education_url = prefix | append: '/education/' %}
+{% if page.topic %}
+  <p><a href="{{ education_url | relative_url }}">← {{ copy.title }}</a></p>
+{% else %}
+  <p class="page-intro">{{ page.description }}</p>
+  <div class="education-grid">
+    {% assign topics = 'birds,mammals,marine-life' | split: ',' %}
+    {% for topic in topics %}
+      {% assign path = education_url | append: topic | append: '/' %}
+      {% assign guide = site.pages | where: 'url', path | first %}
+      {% assign lessons = site.data.education.resources | where: 'topic', topic %}
+      <section class="education-lesson" id="{{ lessons.first.key }}">
+        <a href="{{ path | relative_url }}"><img src="{{ '/images/' | append: guide.hero | relative_url }}" alt=""><h2>{{ guide.title }}</h2></a>
+        <p{% if topic == 'marine-life' %} id="anemone"{% endif %}>{{ guide.description }}</p>
+      </section>
+    {% endfor %}
+  </div>
+{% endif %}
 <div class="education-grid">
   {% for item in site.data.education.resources %}
+    {% unless item.topic == page.topic %}{% continue %}{% endunless %}
     {% assign lesson = copy[item.key] %}
     <section class="education-lesson" id="{{ item.key }}">
       {% if item.key == 'winter-birds' %}<div class="winter-bird-banner">{% endif %}
@@ -23,4 +42,4 @@
     </section>
   {% endfor %}
 </div>
-<script defer src="{{ '/assets/js/education-snow.js' | relative_url }}"></script>
+{% if page.topic == 'birds' %}<script defer src="{{ '/assets/js/education-snow.js' | relative_url }}"></script>{% endif %}

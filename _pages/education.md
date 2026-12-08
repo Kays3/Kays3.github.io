@@ -1,7 +1,7 @@
 ---
 lang: en
 title: "Education"
-description: "Practice clinical reasoning and learn to interpret Geneformer, ocean acidification, and anemone transcriptome figures."
+description: "Explore birds, mammals and marine life, or try a cell-map or clinical reasoning exercise."
 permalink: /education/
 author_profile: false
 hero: education/mountain-study.webp

@@ -1,11 +1,13 @@
 resources:
   - key: winter-birds
+    topic: birds
     image: education/winter-birds.webp
     links:
       - /files/education/astana-winter-feeder.pdf
       - /files/education/sapporo-winter-birds.pdf
       - https://www.city.sapporo.jp/s075/174789.html
   - key: winter-mammals
+    topic: mammals
     image: education/fox-and-cat.webp
     links:
       - /files/education/astana-foxes-and-cats.pdf
@@ -17,6 +19,7 @@ resources:
       - https://github.com/Kays3/geneformer-petadimension-starter/blob/main/quickstart/img/umap_300_cells.png
       - https://github.com/Kays3/geneformer-research-methods#run-the-first-benchmark
   - key: ocean
+    topic: marine-life
     image: research/reef-fish-transposable-elements-art.webp
     links:
       - https://github.com/Kays3/TE_Ocean_Acidification_Evidence#visual-tour
@@ -27,6 +30,7 @@ resources:
       - https://kays3.github.io/step3-trainer-public/
       - https://github.com/Kays3/step3-trainer-public/blob/main/CONTRIBUTING.md
   - key: anemone
+    topic: marine-life
     image: research/marine/entacmaea-symbiosis-illustration.webp
     links:
       - https://github.com/Kays3/entacmea-research#reference-transcriptome-snapshot
