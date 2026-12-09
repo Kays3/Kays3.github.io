@@ -6,6 +6,7 @@ permalink: "/kk/research/fish-illustrations/"
 lang: "kk"
 english_url: "/research/fish-illustrations/"
 author_profile: false
+hero: research/marine/aka-jima-ocellaris-1.webp
 ---
 
 <p class="page-intro">Мұнда мобиломды салыстырмалы зерттеуге қатысты он бір балық түрінің суреті мен анимациясы берілген. Қимылдарын жасағанда Окинавадағы Ака аралында түсірген бейнелеріме сүйендім.</p><video autoplay muted loop controls playsinline preload="auto" style="width:100%;max-width:960px" aria-label="Балық иллюстрациялары" src="{{ site.baseurl }}/assets/fish-illustrations/animated-v3/supplementary-fish-animation.mp4"></video><p>Суреттер OpenAI кескін жасау құралымен әзірленді. Қимылдары көрнекілік үшін берілген, балықтың табиғи мінез-құлқының бейнежазбасы емес. Жаңа материалдар тиісті құқықтар қолданылатын шекте CC BY 4.0 лицензиясымен ұсынылады. Өзге авторлардың материалдарына бастапқы пайдалану шарттары сақталады.</p><p><a href="{{ site.baseurl }}/assets/fish-illustrations/index.html">Барлық 11 түрдің галереясы, ағылшын тілінде ↗</a> · <a href="{{ site.baseurl }}/assets/fish-illustrations/CREDITS.md">Дереккөздер және жасанды интеллекті қолдану туралы ↗</a></p>

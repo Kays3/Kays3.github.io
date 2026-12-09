@@ -2,6 +2,7 @@
 title: "Reef fish illustrations and animation"
 permalink: /research/fish-illustrations/
 author_profile: false
+hero: research/marine/aka-jima-ocellaris-1.webp
 description: "Eleven fish species illustrated for a comparative genomics project, with animated tails, fins and anemones and full source credits."
 ---
 

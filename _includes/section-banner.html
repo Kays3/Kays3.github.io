@@ -1,0 +1,33 @@
+{% assign art = page.hero %}
+{% if page.lesson_key %}
+  {% assign lesson = site.data.education.resources | where: 'key', page.lesson_key | first %}
+  {% assign art = lesson.image %}
+{% elsif page.education_collage %}
+  {% case page.topic %}
+    {% when 'birds' %}{% assign art = 'education/okinawa-birds-watercolor.webp' %}
+    {% when 'mammals' %}{% assign art = 'education/fox-and-cat.webp' %}
+    {% when 'marine-life' %}{% assign art = 'research/marine/aka-jima-ocellaris-2.webp' %}
+    {% else %}{% assign art = 'education/mountain-study.webp' %}
+  {% endcase %}
+{% endif %}
+<header class="site-banner">
+  {% if page.topic == 'birds' %}
+    <div class="site-banner__art site-banner__plates" aria-hidden="true">
+      <img src="{{ '/images/education/astana-park-birds-print.webp' | relative_url }}" alt="">
+      <img src="{{ '/images/' | append: art | relative_url }}" alt="">
+    </div>
+  {% else %}
+  <img class="site-banner__art{% if page.lesson_key == 'neurodune' %} site-banner__art--specimens{% endif %}" src="{{ '/images/' | append: art | relative_url }}" alt=""{% if page.hero_position %} style="--banner-focus: {{ page.hero_position | escape }}"{% endif %}>
+  {% endif %}
+  <div class="site-banner__inner">
+    <h1 class="site-banner__title">{{ page.banner_title | default: page.title }}</h1>
+    {% if page.banner_quote %}
+      <blockquote class="site-banner__quote">
+        <p lang="en">“{{ page.banner_quote | escape }}”</p>
+        <cite><a href="{{ page.banner_quote_source | escape }}">Aldous Huxley</a></cite>
+      </blockquote>
+    {% elsif page.education_collage %}
+      <p class="site-banner__description">{{ page.description }}</p>
+    {% endif %}
+  </div>
+</header>
