@@ -1014,3 +1014,20 @@ body:has(#wildlife-photos:checked) {
 .cutoff-table { display:table; width:100%; table-layout:fixed; margin:.75rem 0; }
 .cutoff-table td,.cutoff-table th { text-align:center; overflow-wrap:anywhere; }
 .cutoff-table caption { font-weight:650; text-align:left; }
+
+.roc-title { scroll-margin-top: 1rem; }
+.roc-workbench { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; align-items: center; }
+.roc-plot svg { display: block; width: 100%; height: auto; }
+.roc-plot strong, .roc-plot span { display: block; font-size: .85rem; }
+.roc-plot span { text-align: center; }
+.roc-ticks { fill: var(--kd-ink); font-size: 10px; }
+.roc-grid, .roc-chance, .roc-line { fill: none; }
+.roc-grid { stroke: var(--kd-line); }
+.roc-chance { stroke: var(--kd-muted); stroke-dasharray: 3 4; }
+.roc-line { stroke: var(--kd-ocean); stroke-width: 2.5; }
+#roc-point { fill: var(--kd-paper); stroke: var(--kd-ink); stroke-width: 3; }
+.roc-workbench:has(.roc-plot[hidden]) { grid-template-columns: 1fr; }
+@media(max-width: 48em) {
+  .roc-workbench { grid-template-columns: 1fr; gap: .75rem; }
+  .roc-plot { max-width: 23rem; width: 100%; margin: auto; }
+}
