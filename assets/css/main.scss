@@ -1008,6 +1008,7 @@ body:has(#wildlife-photos:checked) {
   font-weight:650; border-radius:.25rem;
 }
 .cutoff-control { display:flex; gap:.75rem; align-items:center; }
+.cutoff-control[hidden] { display:none; }
 .cutoff-control input { flex:1; width:0; min-width:0; min-height:44px; }
 .cutoff-control button { min-width:44px; min-height:44px; font-size:1.2rem; cursor:pointer; }
 .cutoff-table { display:table; width:100%; table-layout:fixed; margin:.75rem 0; }

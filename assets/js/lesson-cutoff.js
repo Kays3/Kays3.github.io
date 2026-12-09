@@ -23,4 +23,6 @@
   plus.onclick = () => { slider.stepUp(); updateCounts(); };
   slider.addEventListener("input", updateCounts);
   updateCounts();
+  exercise.querySelector(".cutoff-control").hidden = false;
+  document.getElementById("cutoff-reference").open = false;
 })();
