@@ -83,7 +83,4 @@ banner_quote_source: "https://www.quotationspage.com/quote/24956.html"
 
 ## 推薦者
 
-<div class="timeline timeline--references">
-  <div class="timeline-item"><div class="timeline-date">現在の受入教員</div><div><h3>中岡 慎治 教授</h3><p>大学院先端生命科学研究院</p><p>北海道大学 · 日本</p><p><a href="mailto:[removed]">[removed]</a></p></div></div>
-  <div class="timeline-item"><div class="timeline-date">博士課程の指導教員</div><div><h3>中村 保一 教授</h3><p>国立遺伝学研究所 / 総合研究大学院大学</p><p>三島 · 日本</p><p><a href="mailto:[removed]">[removed]</a></p></div></div>
-</div>
+<p>推薦者の連絡先はご依頼に応じてお知らせします。<a href="/ja/contact/">連絡先</a>からお問い合わせください。</p>

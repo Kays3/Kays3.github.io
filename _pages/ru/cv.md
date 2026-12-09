@@ -83,7 +83,4 @@ banner_quote_source: "https://www.quotationspage.com/quote/24956.html"
 
 ## Рекомендатели
 
-<div class="timeline timeline--references">
-  <div class="timeline-item"><div class="timeline-date">Текущий руководитель постдокторантуры</div><div><h3>Профессор Синдзи Накаока</h3><p>Faculty of Advanced Life Science</p><p>Университет Хоккайдо · Япония</p><p><a href="mailto:[removed]">[removed]</a></p></div></div>
-  <div class="timeline-item"><div class="timeline-date">Научный руководитель PhD</div><div><h3>Профессор Ясукадзу Накамура</h3><p>National Institute of Genetics / SOKENDAI</p><p>Мисима · Япония</p><p><a href="mailto:[removed]">[removed]</a></p></div></div>
-</div>
+<p>Контакты рекомендателей предоставляются по запросу. Напишите мне через <a href="/ru/contact/">страницу контактов</a>.</p>

@@ -255,6 +255,10 @@ defaults:
       path: "googlec24acd3403b43eb7.html"
     values:
       sitemap: false
+  - scope:
+      path: "private"
+    values:
+      sitemap: false
   # _posts
   - scope:
       path: ""

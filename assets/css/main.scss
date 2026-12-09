@@ -359,6 +359,7 @@ figcaption { font-family: var(--kd-sans); }
 .research-photo-grid { display: grid; gap: 0.75rem; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .research-photo-grid figure { background: var(--kd-surface); border: 1px solid var(--kd-line); border-radius: 10px; margin: 0; overflow: hidden; padding: 0.35rem; }
 .research-photo-grid--three { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.research-photo-grid--one { grid-template-columns: minmax(0, 1fr); max-width: 26rem; }
 .research-photo-grid figure.is-contain img { background: #fff; object-fit: contain; }
 .research-photo-grid figure > a { display: block; }
 .research-photo-grid img { aspect-ratio: var(--card-art-ratio); display: block; object-fit: cover; width: 100%; }
