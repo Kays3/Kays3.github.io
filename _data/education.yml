@@ -43,6 +43,16 @@ resources:
       - https://github.com/Kays3/entacmea-research/tree/main/results/figures
 en:
   lesson_nav:
+    lab: "Open the full ROC & 2×2 lab"
+    counts: "Patient counts"
+    result: "Test result"
+    present: "Condition present"
+    absent: "Condition absent"
+    positive: "Positive"
+    negative: "Negative"
+    lower_cut: "Decrease cutoff"
+    raise_cut: "Increase cutoff"
+    compare: "Compare all cutoffs"
     inspect: "Inspect a region"
     lower: "Lower cluster"
     right: "Right-hand cluster"
@@ -120,6 +130,16 @@ en:
     links: [Compare the three plots, Browse the figures]
 ja:
   lesson_nav:
+    lab: "ROC曲線と2×2表の演習を開く"
+    counts: "患者数"
+    result: "検査結果"
+    present: "疾患あり"
+    absent: "疾患なし"
+    positive: "陽性"
+    negative: "陰性"
+    lower_cut: "閾値を下げる"
+    raise_cut: "閾値を上げる"
+    compare: "すべての閾値を比較"
     inspect: "領域を選んで観察"
     lower: "下の集団"
     right: "右の集団"
@@ -197,6 +217,16 @@ ja:
     links: [三つの分布を比較する, 研究図を見る]
 ru:
   lesson_nav:
+    lab: "Открыть лабораторию ROC и таблицу 2×2"
+    counts: "Число пациентов"
+    result: "Результат теста"
+    present: "Есть заболевание"
+    absent: "Нет заболевания"
+    positive: "Положительный"
+    negative: "Отрицательный"
+    lower_cut: "Снизить порог"
+    raise_cut: "Повысить порог"
+    compare: "Сравнить все пороги"
     inspect: "Рассмотреть участок"
     lower: "Нижняя группа"
     right: "Группа справа"
@@ -274,6 +304,16 @@ ru:
     links: [Сравнить три графика, Посмотреть рисунки]
 kk:
   lesson_nav:
+    lab: "ROC және 2×2 кесте жаттығуын ашу"
+    counts: "Пациент саны"
+    result: "Тест нәтижесі"
+    present: "Ауру бар"
+    absent: "Ауру жоқ"
+    positive: "Оң"
+    negative: "Теріс"
+    lower_cut: "Шекті төмендету"
+    raise_cut: "Шекті көтеру"
+    compare: "Барлық шекті салыстыру"
     inspect: "Аймақты таңдау"
     lower: "Төменгі топ"
     right: "Оң жақтағы топ"
