@@ -1,0 +1,50 @@
+{% assign copy = site.data.education[page.lang] %}
+{% assign nav = copy.lesson_nav %}
+{% assign item = site.data.education.resources | where: 'key', page.lesson_key | first %}
+{% assign lesson = copy[item.key] %}
+{% assign hub = page.url | split: '/lessons/' | first | append: '/' %}
+<div class="interactive-lesson">
+  <a class="lesson-back" href="{{ hub | relative_url }}#lessons">← {{ nav.all }}</a>
+  {% if item.key == 'medicine' %}
+    <p>{{ nav.practice }}</p>
+    <fieldset class="cutoff-exercise">
+      <legend>{{ nav.cutoff }}</legend>
+      <label for="lesson-cutoff"><span class="screen-reader-text">{{ nav.cutoff }}</span><output id="cutoff-value" for="lesson-cutoff">5</output></label>
+      <input id="lesson-cutoff" type="range" min="0" max="10" value="5" step="1" disabled>
+      <div aria-live="polite" class="cutoff-counts">
+        <span>{{ nav.fp }} <b id="cutoff-fp">2</b></span>
+        <span>{{ nav.fn }} <b id="cutoff-fn">1</b></span>
+      </div>
+    </fieldset>
+    <script defer src="{{ '/assets/js/lesson-cutoff.js' | relative_url }}"></script>
+  {% elsif item.key == 'cells' %}
+    <p>{{ lesson.body }}</p>
+    <div class="cell-inspector">
+    <fieldset><legend>{{ nav.inspect }}</legend>
+      <label><input type="radio" name="cell-region" id="cell-lower" checked> {{ nav.lower }}</label>
+      <label><input type="radio" name="cell-region" id="cell-right"> {{ nav.right }}</label>
+    </fieldset>
+    <figure class="lesson-map"><div class="cell-plot">
+      <img src="{{ '/images/education/geneformer/umap-300.png' | relative_url }}" alt="{{ nav.map_alt }}"><span class="cell-marker" aria-hidden="true"></span></div>
+      <figcaption><a href="{{ '/images/education/geneformer/umap-300.png' | relative_url }}">{{ nav.zoom }} ↗</a> · <a href="https://github.com/Kays3/geneformer-petadimension-starter/blob/feb8cb2a38022c1a5e19d6c7cac0bd50e2756064/quickstart/img/umap_300_cells.png">Geneformer</a></figcaption>
+    </figure>
+    <p class="cell-note-lower">{{ nav.lower_note }}</p>
+    <p class="cell-note-right">{{ nav.right_note }}</p>
+    </div>
+  {% else %}
+    <p>{{ lesson.body }}</p>
+    <p><a href="{{ item.links[0] }}" target="_blank" rel="noopener">{{ nav.full }} ↗</a></p>
+    <iframe class="lesson-simulator" src="{{ item.links[0] }}" title="{{ lesson.links[0] }}"></iframe>
+  {% endif %}
+  <details class="lesson-answer"><summary>{{ copy.check }}</summary><p>{{ lesson.answer }}</p></details>
+  <h2>{{ nav.more }}</h2>
+  <ul>{% for url in item.links %}<li><a href="{{ url }}">{{ lesson.links[forloop.index0] }}</a></li>{% endfor %}</ul>
+  <nav class="lesson-siblings" aria-label="{{ copy.gallery.lessons }}">
+    <a href="{{ hub | relative_url }}#lessons">← {{ nav.all }}</a>
+    {% for other in site.data.education.resources %}
+      {% unless other.topic or other.key == item.key %}
+        <a href="{{ hub | append: 'lessons/' | append: other.key | append: '/' | relative_url }}">{{ nav[other.key] }} →</a>
+      {% endunless %}
+    {% endfor %}
+  </nav>
+</div>

@@ -4,26 +4,21 @@
 {% assign education_url = prefix | append: '/education/' %}
 {% if page.topic %}
   <p><a href="{{ education_url | relative_url }}">← {{ copy.title }}</a></p>
-{% else %}
-  <div class="island-education">
-  <h2 class="island-heading">{{ copy.gallery.lessons }}</h2>
-{% endif %}
+
 <div class="education-grid">
   {% for item in site.data.education.resources %}
     {% unless item.topic == page.topic %}{% continue %}{% endunless %}
     {% assign lesson = copy[item.key] %}
     <section class="education-lesson" id="{{ item.key }}">
       {% if item.key == 'winter-birds' %}<div class="winter-bird-banner">{% endif %}
-      {% if item.topic %}{% include wildlife-visual.html subject=item.key alt=lesson.image_alt %}
-      {% else %}<img src="{{ '/images/' | append: item.image | relative_url }}" alt="" loading="lazy" decoding="async">{% endif %}
+      {% include wildlife-visual.html subject=item.key alt=lesson.image_alt %}
       {% if item.key == 'winter-birds' %}
         <div class="snow-layer" aria-hidden="true" hidden></div>
         <button class="snow-toggle" type="button" hidden data-on="{{ copy.snow_on | escape }}" data-off="{{ copy.snow_off | escape }}"></button>
       </div>
       {% endif %}
-      {% if page.topic %}<h2>{{ lesson.title }}</h2>{% else %}<h3>{{ lesson.title }}</h3>{% endif %}
+      <h2>{{ lesson.title }}</h2>
       <p>{{ lesson.body }}</p>
-      {% if item.key == 'neurodune' %}<p><a href="https://kays3.github.io/neurodune/">{{ copy.gallery.open }} →</a></p>{% endif %}
       {% if item.key == 'winter-mammals' %}
         {% for city in copy.mammal_guides %}
           <h3 id="{{ city.anchor }}">{{ city.city }}</h3>
@@ -41,5 +36,5 @@
     </section>
   {% endfor %}
 </div>
-{% unless page.topic %}</div>{% endunless %}
+{% endif %}
 {% if page.topic == 'birds' %}<script defer src="{{ '/assets/js/education-snow.js' | relative_url }}"></script>{% endif %}

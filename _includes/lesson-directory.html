@@ -1,0 +1,11 @@
+<nav class="lesson-directory" id="lessons" aria-labelledby="lessons-title">
+  <h2 id="lessons-title">{{ copy.gallery.lessons }}</h2>
+  <div class="lesson-cards">
+    {% for lesson in site.data.education.resources %}{% unless lesson.topic %}
+      <a id="{{ lesson.key }}" href="{{ hub | append: 'lessons/' | append: lesson.key | append: '/' | relative_url }}">
+        <img src="{{ '/images/' | append: lesson.image | relative_url }}" width="96" height="76" alt="">
+        <strong>{{ copy.lesson_nav[lesson.key] }}</strong><span aria-hidden="true">→</span>
+      </a>
+    {% endunless %}{% endfor %}
+  </div>
+</nav>
