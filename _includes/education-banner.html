@@ -1,9 +1,7 @@
 {% assign language = page.lang | default: 'en' %}
 {% assign copy = site.data.education[language] %}
 {% assign hub = page.url %}
-<header class="education-banner">
-  <h1>{{ page.title }}</h1>
-  <p>{{ page.description }}</p>
+<div class="education-banner">
   {% unless page.topic %}{% include lesson-directory.html %}{% endunless %}
   {% include wildlife-controls.html %}
   {% unless page.topic %}<h2>{{ copy.gallery.guides }}</h2>{% endunless %}
@@ -49,4 +47,4 @@
       </div>
     {% endfor %}
   </div>
-</header>
+</div>
