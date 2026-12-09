@@ -8,9 +8,9 @@
   {% if item.key == 'medicine' %}
     <h2 id="roc" class="roc-title">{{ nav.roc }}</h2>
     <p>{{ nav.practice }}</p>
-    {% assign affected = '3,5,6,7,8,9' | split: ',' %}
-    {% assign unaffected = '1,2,3,4,5,7' | split: ',' %}
-    <fieldset class="cutoff-exercise" data-affected="{{ affected | join: ',' }}" data-unaffected="{{ unaffected | join: ',' }}">
+    {% assign cutoffs = site.data.diagnostic_cutoffs %}
+    {% assign initial = cutoffs[5] %}
+    <fieldset class="cutoff-exercise" data-cutoffs="{{ cutoffs | jsonify | escape }}">
       <legend>{{ nav.cutoff }}</legend>
       <div class="roc-workbench">
       <div class="roc-plot" hidden>
@@ -36,12 +36,12 @@
         <caption>{{ nav.counts }}</caption>
         <thead><tr><th scope="col">{{ nav.result }}</th><th scope="col">{{ nav.present }}</th><th scope="col">{{ nav.absent }}</th></tr></thead>
         <tbody>
-          <tr><th scope="row">{{ nav.positive }}</th><td id="cutoff-tp">5</td><td id="cutoff-fp">2</td></tr>
-          <tr><th scope="row">{{ nav.negative }}</th><td id="cutoff-fn">1</td><td id="cutoff-tn">4</td></tr>
+          <tr><th scope="row">{{ nav.positive }}</th><td id="cutoff-tp">{{ initial.tp }}</td><td id="cutoff-fp">{{ initial.fp }}</td></tr>
+          <tr><th scope="row">{{ nav.negative }}</th><td id="cutoff-fn">{{ initial.fn }}</td><td id="cutoff-tn">{{ initial.tn }}</td></tr>
         </tbody>
       </table>
       <p class="roc-rates" hidden>{{ nav.sensitivity }} <b id="roc-sensitivity"></b> · {{ nav.specificity }} <b id="roc-specificity"></b></p>
-      <output id="cutoff-summary" aria-live="polite" data-fp="{{ nav.fp }}" data-fn="{{ nav.fn }}">{{ nav.fp }}: 2 · {{ nav.fn }}: 1</output>
+      <output id="cutoff-summary" aria-live="polite" data-fp="{{ nav.fp }}" data-fn="{{ nav.fn }}">{{ nav.fp }}: {{ initial.fp }} · {{ nav.fn }}: {{ initial.fn }}</output>
       </div></div>
     </fieldset>
     <section class="roc-practice"><h2>{{ nav.step3 }}</h2><p>{{ nav.challenge }}</p>
@@ -50,15 +50,12 @@
     </section>
     <details class="lesson-answer" id="cutoff-reference" open><summary>{{ nav.compare }}</summary>
       <table class="cutoff-table"><thead><tr><th>{{ nav.cutoff }}</th><th>{{ nav.fp }}</th><th>{{ nav.fn }}</th></tr></thead><tbody>
-        {% for threshold in (0..10) %}
-          {% assign fp = 0 %}{% assign fn = 0 %}
-          {% for score in unaffected %}{% assign n = score | plus: 0 %}{% if n >= threshold %}{% assign fp = fp | plus: 1 %}{% endif %}{% endfor %}
-          {% for score in affected %}{% assign n = score | plus: 0 %}{% if n < threshold %}{% assign fn = fn | plus: 1 %}{% endif %}{% endfor %}
-          <tr><th scope="row">{{ threshold }}</th><td>{{ fp }}</td><td>{{ fn }}</td></tr>
+        {% for row in cutoffs %}
+          <tr><th scope="row">{{ row.cutoff }}</th><td>{{ row.fp }}</td><td>{{ row.fn }}</td></tr>
         {% endfor %}
       </tbody></table>
     </details>
-    <script defer src="{{ '/assets/js/lesson-cutoff.js' | relative_url }}?v=3"></script>
+    <script defer src="{{ '/assets/js/lesson-cutoff.js' | relative_url }}?v=4"></script>
   {% elsif item.key == 'cells' %}
     <p>{{ lesson.body }}</p>
     <div class="cell-inspector">
