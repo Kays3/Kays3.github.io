@@ -1031,3 +1031,18 @@ body:has(#wildlife-photos:checked) {
   .roc-workbench { grid-template-columns: 1fr; gap: .75rem; }
   .roc-plot { max-width: 23rem; width: 100%; margin: auto; }
 }
+
+/* Research page: one numbered layout for every topic */
+.topic-row--wide .reading-section { padding: 0; margin: 0; border: 0; max-width: none; }
+.topic-row--wide h3 { font-family: var(--kd-serif); font-weight: 400; font-size: clamp(1.3rem, 2.2vw, 1.6rem); margin: 2.2rem 0 0.3rem; }
+.topic-row--wide h3 + .eyebrow { margin-bottom: 0.8rem; }
+.topic-row--wide .reading-duo { margin: 1.5rem 0 0; }
+details.research-publications > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 0.4rem; margin: 0; }
+details.research-publications > summary::-webkit-details-marker { display: none; }
+details.research-publications > summary::before { content: "▸"; color: var(--kd-ocean); }
+details.research-publications[open] > summary::before { content: "▾"; }
+details.research-publications[open] > summary { margin-bottom: 0.45rem; }
+.research-note { font-size: 0.92rem !important; margin-top: 1rem; }
+.people-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 64em) { .people-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+@media (max-width: 40em) { .people-grid--four { grid-template-columns: 1fr; } }
