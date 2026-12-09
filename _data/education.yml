@@ -41,6 +41,12 @@ resources:
     links:
       - https://github.com/Kays3/entacmea-research#reference-transcriptome-snapshot
       - https://github.com/Kays3/entacmea-research/tree/main/results/figures
+  - key: kwaidan
+    image: education/kwaidan-heike-ghosts.webp
+    links:
+      - https://kays3.github.io/kwaidan-benkyo/#d20261209
+      - https://github.com/Kays3/kwaidan-benkyo
+      - https://www.aozora.gr.jp/cards/000258/files/42927_15424.html
 en:
   lesson_nav:
     roc: "Interactive ROC curve"
@@ -68,6 +74,7 @@ en:
     neurodune: "Trace a zebrafish visual circuit"
     cells: "Compare cell groups on a map"
     medicine: "Test a diagnostic cutoff"
+    kwaidan: "Read Japanese classics aloud"
     more: "More to explore"
     all: "All lessons"
     cutoff: "Test score cutoff"
@@ -89,6 +96,12 @@ en:
     body: "Open the zebrafish simulator. Choose a moving bar, then silence the optic tract. What happens to the modeled tectal response?"
     answer: "Silencing the tract removes the retinal input to the modeled tectum. The retinal circuit still responds to the light."
     links: ["Zebrafish simulator", "Worm connectome", "BrainIAC MRI pilot"]
+  kwaidan:
+    title: "Read a Japanese classic aloud"
+    body: "Open “The Story of Mimi-nashi-Hōichi” from Lafcadio Hearn’s Kwaidan, in Tokawa Akizō’s Japanese translation. Tap a sentence to hear it read from there. Then read the first two paragraphs with furigana off. After what did the Heike ghosts begin to cause less harm?"
+    answer: "After Amidaji temple was built at Akamagaseki and its cemetery was laid out. The text says that from then on the Heike did less harm than before. Turn on the paragraph translation to check."
+    links: ["Open the reader", "Source code and lesson files", "The text on Aozora Bunko"]
+    full: "Open the reader in its own tab"
   gallery:
     guides: "Field guides"
     lessons: "Interactive lessons"
@@ -162,6 +175,7 @@ ja:
     neurodune: "ゼブラフィッシュの視覚回路をたどる"
     cells: "細胞地図でグループを比べる"
     medicine: "診断の閾値を試す"
+    kwaidan: "日本の古典を朗読で読む"
     more: "関連資料"
     all: "レッスン一覧"
     cutoff: "検査スコアの閾値"
@@ -183,6 +197,12 @@ ja:
     body: "ゼブラフィッシュのシミュレーターで動く光の帯を選び、視索を遮断してみましょう。視蓋の応答はどう変わりますか。"
     answer: "視索を遮断すると、モデルの視蓋には網膜からの入力が届かなくなります。網膜自体は光に応答します。"
     links: ["ゼブラフィッシュのシミュレーター", "線虫の神経回路", "BrainIACによる脳MRI研究"]
+  kwaidan:
+    title: "朗読つきで古典を読む"
+    body: "小泉八雲『怪談』（戸川明三訳）から「耳無芳一の話」を開きます。文を押すと、その文から読み上げます。次に、ふりがなを消して最初の二段落を読んでみましょう。平家の亡霊が以前ほど禍いをしなくなったのは、何の後ですか。"
+    answer: "赤間ヶ関に阿彌陀寺が建立され、その墓地ができてからです。本文には「この寺が建立され、その墓が出来てから以後」とあります。段落ごとの英訳でも確かめられます。"
+    links: ["リーダーを開く", "ソースコードと教材ファイル", "青空文庫の本文"]
+    full: "リーダーを別のタブで開く"
   gallery:
     guides: "生き物の観察ガイド"
     lessons: "体験して学ぶ"
@@ -256,6 +276,7 @@ ru:
     neurodune: "Проследить зрительный сигнал у данио"
     cells: "Сравнить группы клеток на карте"
     medicine: "Проверить диагностический порог"
+    kwaidan: "Читать японскую классику вслух"
     more: "Дополнительные материалы"
     all: "Все занятия"
     cutoff: "Порог теста"
@@ -277,6 +298,12 @@ ru:
     body: "В симуляторе данио выберите движущуюся световую полосу и отключите зрительный тракт. Как изменится ответ зрительного тектума в модели?"
     answer: "После отключения тракта сигнал от сетчатки перестаёт поступать в тектум. Сама сетчатка продолжает реагировать на свет."
     links: ["Симулятор данио", "Коннектом нематоды", "Исследование МРТ с BrainIAC"]
+  kwaidan:
+    title: "Японская классика вслух"
+    body: "Откройте «Повесть о безухом Хоити» из «Кайдана» Лафкадио Хирна в японском переводе Тогавы Акидзо. Нажмите на предложение, и чтение начнётся с него. Потом прочитайте первые два абзаца без фуриганы. После чего духи Хэйкэ стали причинять меньше зла?"
+    answer: "После того как в Акамагасэки построили храм Амидадзи и устроили при нём кладбище. В тексте сказано, что с тех пор Хэйкэ вредили реже, чем прежде. Проверьте по английскому переводу абзаца."
+    links: ["Открыть читалку", "Исходный код и файлы уроков", "Текст в библиотеке Аодзора Бунко"]
+    full: "Открыть читалку в отдельной вкладке"
   gallery:
     guides: "Полевые определители"
     lessons: "Интерактивные занятия"
@@ -350,6 +377,7 @@ kk:
     neurodune: "Зебрабалықтың көру тізбегін бақылау"
     cells: "Картадағы жасуша топтарын салыстыру"
     medicine: "Диагностикалық шекті тексеру"
+    kwaidan: "Жапон классикасын дауыстап оқу"
     more: "Қосымша материалдар"
     all: "Барлық сабақтар"
     cutoff: "Тест ұпайының шегі"
@@ -371,6 +399,12 @@ kk:
     body: "Зебрабалық симуляторында қозғалатын жарық жолағын таңдап, көру жолын өшіріңіз. Модельдегі көру тектумының жауабы қалай өзгереді?"
     answer: "Көру жолын өшіргенде торқабықтан тектумға сигнал жетпейді. Торқабықтың өзі жарыққа жауап беруді жалғастырады."
     links: ["Зебрабалық симуляторы", "Нематоданың коннектомы", "BrainIAC көмегімен жасалған МРТ зерттеуі"]
+  kwaidan:
+    title: "Жапон классикасын дауыстап оқу"
+    body: "Лафкадио Хирнның «Кайдан» жинағынан «Құлақсыз Хоити туралы хикаяны» Тогава Акидзоның жапонша аудармасында ашыңыз. Сөйлемді бассаңыз, оқу сол жерден басталады. Содан кейін алғашқы екі абзацты фуриганасыз оқып көріңіз. Хэйкэ рухтары бұрынғыдай зиян келтіруді не болғаннан кейін азайтты?"
+    answer: "Акамагасэкиде Амидадзи ғибадатханасы салынып, жанынан зират жасалғаннан кейін. Мәтінде содан бері Хэйкэ бұрынғыдан аз зиян келтіре бастағаны айтылады. Абзацтың ағылшынша аудармасымен тексеріңіз."
+    links: ["Оқу бетін ашу", "Бастапқы код пен сабақ файлдары", "Аодзора Бункодағы мәтін"]
+    full: "Оқу бетін бөлек қойындыда ашу"
   gallery:
     guides: "Табиғатты бақылау"
     lessons: "Интерактивті сабақтар"
