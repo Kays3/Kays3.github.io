@@ -6,12 +6,26 @@
 <div class="interactive-lesson">
   <a class="lesson-back" href="{{ hub | relative_url }}#lessons">← {{ nav.all }}</a>
   {% if item.key == 'medicine' %}
-    <p><a class="trainer-launch" href="https://kays3.github.io/step3-trainer-public/roc/">{{ nav.lab }} →</a></p>
+    <h2 id="roc" class="roc-title">{{ nav.roc }}</h2>
     <p>{{ nav.practice }}</p>
     {% assign affected = '3,5,6,7,8,9' | split: ',' %}
     {% assign unaffected = '1,2,3,4,5,7' | split: ',' %}
     <fieldset class="cutoff-exercise" data-affected="{{ affected | join: ',' }}" data-unaffected="{{ unaffected | join: ',' }}">
       <legend>{{ nav.cutoff }}</legend>
+      <div class="roc-workbench">
+      <div class="roc-plot" hidden>
+        <strong>{{ nav.sensitivity }}</strong>
+        <svg viewBox="0 0 250 188" role="img" aria-label="{{ nav.roc }} · {{ nav.sensitivity }} / {{ nav.fpr }}">
+          <path class="roc-grid" d="M30 10V160H230 M30 85H230 M130 10V160"/>
+          <path class="roc-chance" d="M30 160L230 10"/>
+          <polyline id="roc-line" class="roc-line" points=""/>
+          <circle id="roc-point" r="5"/>
+          <g class="roc-ticks" text-anchor="end"><text x="26" y="164">0</text><text x="26" y="89">0.5</text><text x="26" y="14">1</text></g>
+          <g class="roc-ticks" text-anchor="middle"><text x="30" y="179">0</text><text x="130" y="179">0.5</text><text x="230" y="179">1</text></g>
+        </svg>
+        <span>{{ nav.fpr }}</span>
+      </div>
+      <div>
       <label for="lesson-cutoff">{{ nav.cutoff }} <output id="cutoff-value" for="lesson-cutoff">5</output></label>
       <div class="cutoff-control" hidden>
         <button type="button" id="cutoff-minus" aria-label="{{ nav.lower_cut }}">−</button>
@@ -26,8 +40,14 @@
           <tr><th scope="row">{{ nav.negative }}</th><td id="cutoff-fn">1</td><td id="cutoff-tn">4</td></tr>
         </tbody>
       </table>
+      <p class="roc-rates" hidden>{{ nav.sensitivity }} <b id="roc-sensitivity"></b> · {{ nav.specificity }} <b id="roc-specificity"></b></p>
       <output id="cutoff-summary" aria-live="polite" data-fp="{{ nav.fp }}" data-fn="{{ nav.fn }}">{{ nav.fp }}: 2 · {{ nav.fn }}: 1</output>
+      </div></div>
     </fieldset>
+    <section class="roc-practice"><h2>{{ nav.step3 }}</h2><p>{{ nav.challenge }}</p>
+      <details class="lesson-answer"><summary>{{ copy.check }}</summary><p>{{ nav.solution }}</p></details>
+      <a class="trainer-launch" href="https://kays3.github.io/step3-trainer-public/roc/">{{ nav.lab }} →</a>
+    </section>
     <details class="lesson-answer" id="cutoff-reference" open><summary>{{ nav.compare }}</summary>
       <table class="cutoff-table"><thead><tr><th>{{ nav.cutoff }}</th><th>{{ nav.fp }}</th><th>{{ nav.fn }}</th></tr></thead><tbody>
         {% for threshold in (0..10) %}
@@ -38,7 +58,7 @@
         {% endfor %}
       </tbody></table>
     </details>
-    <script defer src="{{ '/assets/js/lesson-cutoff.js' | relative_url }}?v=2"></script>
+    <script defer src="{{ '/assets/js/lesson-cutoff.js' | relative_url }}?v=3"></script>
   {% elsif item.key == 'cells' %}
     <p>{{ lesson.body }}</p>
     <div class="cell-inspector">
@@ -58,7 +78,7 @@
     <p><a href="{{ item.links[0] }}" target="_blank" rel="noopener">{{ nav.full }} ↗</a></p>
     <iframe class="lesson-simulator" src="{{ item.links[0] }}" title="{{ lesson.links[0] }}"></iframe>
   {% endif %}
-  <details class="lesson-answer"><summary>{{ copy.check }}</summary><p>{{ lesson.answer }}</p></details>
+  {% unless item.key == 'medicine' %}<details class="lesson-answer"><summary>{{ copy.check }}</summary><p>{{ lesson.answer }}</p></details>{% endunless %}
   <h2>{{ nav.more }}</h2>
   <ul>{% for url in item.links %}<li><a href="{{ url }}">{{ lesson.links[forloop.index0] }}</a></li>{% endfor %}</ul>
   <nav class="lesson-siblings" aria-label="{{ copy.gallery.lessons }}">
