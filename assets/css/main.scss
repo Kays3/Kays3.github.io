@@ -1047,3 +1047,34 @@ details.research-publications[open] > summary { margin-bottom: 0.45rem; }
 .people-grid--four { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (min-width: 64em) { .people-grid--four { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 @media (max-width: 40em) { .people-grid--four { grid-template-columns: 1fr; } }
+
+/* The hub uses the same track and image frame for every lesson, guide and PDF. */
+.education-catalog {
+  .catalog-grid, .lesson-cards, .education-mosaic {
+    display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem;
+  }
+  .catalog-heading { align-items: center; }
+  .catalog-heading > div { grid-column: span 2; }
+  .lesson-cards a, .education-tile, .catalog-poster { display: block; min-width: 0; padding: 0; border: 0; }
+  .lesson-cards a { background: transparent; }
+  .lesson-cards a > span { margin-left: .4rem; }
+  .catalog-poster strong, .catalog-poster span { display: block; }
+  .catalog-grid img, .lesson-cards a img, .education-tile .wildlife-visual img {
+    width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain;
+    margin: 0 0 .4rem; background: var(--kd-surface);
+  }
+  @media (max-width: 52em) {
+    .catalog-grid, .lesson-cards, .education-mosaic { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .catalog-heading > div { grid-column: auto; }
+  }
+  @media (max-width: 36em) {
+    .catalog-grid, .lesson-cards, .education-mosaic { grid-template-columns: minmax(0,1fr); }
+  }
+}
+.home-science-media {
+  display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; align-items: start;
+  > figure { display: block; width: 100%; max-width: none; margin: 0; min-width: 0; }
+  > figure > img { width: 100%; height: auto; }
+  figcaption { width: 100%; }
+  @media (max-width: 42em) { grid-template-columns: minmax(0,1fr); }
+}

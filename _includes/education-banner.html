@@ -1,7 +1,13 @@
 {% assign language = page.lang | default: 'en' %}
 {% assign copy = site.data.education[language] %}
 {% assign hub = page.url %}
-<div class="education-banner">
+<div class="education-banner{% unless page.topic %} education-catalog{% endunless %}">
+  {% unless page.topic %}
+  <header class="catalog-grid catalog-heading">
+    <img src="{{ '/images/education/mountain-study.webp' | relative_url }}" alt="">
+    <div><h1>{{ page.title }}</h1><p>{{ page.description }}</p></div>
+  </header>
+  {% endunless %}
   {% unless page.topic %}{% include lesson-directory.html %}{% endunless %}
   {% include wildlife-controls.html %}
   {% unless page.topic %}<h2>{{ copy.gallery.guides }}</h2>{% endunless %}
@@ -47,4 +53,22 @@
       </div>
     {% endfor %}
   </div>
+{% unless page.topic %}
+  <h2>{{ copy.posters_heading }}</h2>
+  <div class="catalog-grid">
+    {% for item in site.data.education.resources %}
+      {% if item.topic == 'birds' or item.topic == 'mammals' %}
+        {% assign lesson = copy[item.key] %}
+        {% for url in item.links limit:2 %}
+          {% assign filename = url | split: '/' | last | replace: '.pdf', '.jpg' %}
+          <a class="catalog-poster" href="{{ url | relative_url }}">
+            <img class="catalog-image" src="{{ '/images/education/posters/' | append: filename | relative_url }}" alt="" loading="lazy">
+            <strong>{% if item.topic == 'birds' %}{{ copy.birds_label }}{% else %}{{ copy.mammals_label }}{% endif %}</strong>
+            <span>{{ lesson.links[forloop.index0] }}</span>
+          </a>
+        {% endfor %}
+      {% endif %}
+    {% endfor %}
+  </div>
+{% endunless %}
 </div>

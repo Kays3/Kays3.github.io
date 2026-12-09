@@ -49,6 +49,9 @@ resources:
       - https://www.aozora.gr.jp/cards/000148/files/799_14972.html
       - https://www.aozora.gr.jp/cards/000258/files/42927_15424.html
 en:
+  birds_label: "Birds"
+  mammals_label: "Foxes and cats"
+  posters_heading: "Printable A4 posters"
   lesson_nav:
     roc: "Interactive ROC curve"
     sensitivity: "Sensitivity"
@@ -150,6 +153,9 @@ en:
     answer: A shift between distributions helps assess the filtering step. Overlap leaves individual transcripts ambiguous. Assigning their origin requires additional evidence such as sequence similarity.
     links: [Compare the three plots, Browse the figures]
 ja:
+  birds_label: "鳥"
+  mammals_label: "キツネと猫"
+  posters_heading: "印刷用A4ポスター"
   lesson_nav:
     roc: "ROC曲線を操作する"
     sensitivity: "感度"
@@ -251,6 +257,9 @@ ja:
     answer: 分布の変化はフィルタリングを評価する手がかりです。重なる部分では個々の転写産物の由来が曖昧なため、配列の類似性など別の証拠も必要です。
     links: [三つの分布を比較する, 研究図を見る]
 ru:
+  birds_label: "Птицы"
+  mammals_label: "Лисы и кошки"
+  posters_heading: "Плакаты для печати на A4"
   lesson_nav:
     roc: "Интерактивная ROC-кривая"
     sensitivity: "Чувствительность"
@@ -352,6 +361,9 @@ ru:
     answer: Сдвиг распределений помогает оценить фильтрацию. В области перекрытия происхождение отдельных транскриптов остаётся неопределённым. Для уточнения нужны дополнительные данные, например сходство последовательностей.
     links: [Сравнить три графика, Посмотреть рисунки]
 kk:
+  birds_label: "Құстар"
+  mammals_label: "Түлкілер мен мысықтар"
+  posters_heading: "Басып шығаруға арналған A4 постерлері"
   lesson_nav:
     roc: "Интерактивті ROC қисығы"
     sensitivity: "Сезімталдық"

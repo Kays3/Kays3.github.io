@@ -31,7 +31,7 @@ layout: compress
     {% include language-switcher.html %}
     {% include masthead.html %}
     {% if page.hero or page.education_collage or page.lesson_key %}
-      {% include section-banner.html %}
+      {% unless page.education_collage and page.topic == nil %}{% include section-banner.html %}{% endunless %}
     {% endif %}
     {% if page.education_collage %}{% include education-banner.html %}{% endif %}
     {{ content }}

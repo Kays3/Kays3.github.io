@@ -1,0 +1,10 @@
+{% assign language = page.lang | default: 'en' %}
+{% assign study = site.data.home_study[language] %}
+<section id="neuroscience" class="reading-section">
+  <h2>{{ study.neuro }}</h2>
+  <p>{{ study.neuro_text }}</p>
+  <div class="reading-actions">
+    <a href="https://pubmed.ncbi.nlm.nih.gov/32066362/">{{ study.stroke }}</a>
+    <a href="https://github.com/Kays3/geneformer-vs-brainiac/tree/main/zebrafish-brain-fm">{{ study.retina }}</a>
+  </div>
+</section>
