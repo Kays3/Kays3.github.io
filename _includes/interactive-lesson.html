@@ -13,7 +13,7 @@
     <fieldset class="cutoff-exercise" data-affected="{{ affected | join: ',' }}" data-unaffected="{{ unaffected | join: ',' }}">
       <legend>{{ nav.cutoff }}</legend>
       <label for="lesson-cutoff">{{ nav.cutoff }} <output id="cutoff-value" for="lesson-cutoff">5</output></label>
-      <div class="cutoff-control">
+      <div class="cutoff-control" hidden>
         <button type="button" id="cutoff-minus" aria-label="{{ nav.lower_cut }}">−</button>
         <input id="lesson-cutoff" type="range" min="0" max="10" value="5" step="1">
         <button type="button" id="cutoff-plus" aria-label="{{ nav.raise_cut }}">+</button>
@@ -28,7 +28,7 @@
       </table>
       <output id="cutoff-summary" aria-live="polite" data-fp="{{ nav.fp }}" data-fn="{{ nav.fn }}">{{ nav.fp }}: 2 · {{ nav.fn }}: 1</output>
     </fieldset>
-    <details class="lesson-answer"><summary>{{ nav.compare }}</summary>
+    <details class="lesson-answer" id="cutoff-reference" open><summary>{{ nav.compare }}</summary>
       <table class="cutoff-table"><thead><tr><th>{{ nav.cutoff }}</th><th>{{ nav.fp }}</th><th>{{ nav.fn }}</th></tr></thead><tbody>
         {% for threshold in (0..10) %}
           {% assign fp = 0 %}{% assign fn = 0 %}
@@ -38,7 +38,7 @@
         {% endfor %}
       </tbody></table>
     </details>
-    <script defer src="{{ '/assets/js/lesson-cutoff.js' | relative_url }}"></script>
+    <script defer src="{{ '/assets/js/lesson-cutoff.js' | relative_url }}?v=2"></script>
   {% elsif item.key == 'cells' %}
     <p>{{ lesson.body }}</p>
     <div class="cell-inspector">
