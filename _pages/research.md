@@ -58,7 +58,7 @@ banner_size: research-art
   <p>Related public projects: <a href="https://github.com/Kays3/TE_Anemonefish_Symbiosis">anemonefish–anemone transposable-element hypothesis</a> and <a href="https://github.com/Kays3/TE_Ocean_Acidification_Evidence">reef fish and ocean acidification</a>. The anemonefish project is an early-stage hypothesis.</p>
 <h3 id="research-updates">Illustrating the fish in our comparative mobilome study</h3><p class="eyebrow">Research updates · 13 October 2026</p>
   <p>The v3 species illustration animation adds fin and tail motion, independently swaying anemones, upward head-first swimming and an artistic blink. Motion was inspired by my footage of <em>A. ocellaris</em> at Aka Island, Kerama National Park, Okinawa.</p>
-  <video controls playsinline preload="none" style="width:100%;max-width:960px" aria-label="V3 supplementary fish illustration animation" src="/assets/fish-illustrations/animated-v3/supplementary-fish-animation.mp4"></video>
+  <video class="loop-video" autoplay muted loop controls playsinline preload="metadata" style="width:100%;max-width:960px" aria-label="V3 supplementary fish illustration animation" src="/assets/fish-illustrations/animated-v3/supplementary-fish-animation.mp4"></video>
   <p>Artwork generated with OpenAI image generation; movement is illustrative, not recorded behaviour. New contributions are offered under CC BY 4.0 to the extent rights exist; third-party references retain their original terms.</p>
   <p><a href="/research/fish-illustrations/">Explore all eleven animated species</a> · <a href="/assets/fish-illustrations/CREDITS.md">Source credits and AI disclosure</a></p>
 </div></article>
@@ -75,9 +75,23 @@ banner_size: research-art
     <article class="people-card"><p class="eyebrow">Field and methods</p><h3>OIST and international teams</h3><p>Marine fieldwork and computational collaborations keep samples, methods, and interpretation connected.</p></article>
   </div>
   <div class="research-photo-grid research-photo-grid--three">
-    <figure><a href="https://www.oita-glocal.jp/2026/05/3162/" rel="noopener noreferrer"><img src="/images/collaborations/oita-glocal-seminar-2026.jpg" alt="Group photograph from the 46th Glocal Infectious Diseases Research Seminar at Oita University in 2026" width="768" height="576" loading="lazy" decoding="async"></a><figcaption><strong>Oita, 2026</strong><span>46th Glocal Infectious Diseases Research Seminar, Oita University. <a href="https://www.oita-glocal.jp/2026/05/3162/" rel="noopener noreferrer">Seminar report</a>.</span></figcaption></figure>
-    <figure><a href="https://www.oist.jp/outreach/update/seed-program-saeki-kakujo-oita-students-visited-oist" rel="noopener noreferrer"><img src="/images/collaborations/oist-saeki-kakujo-2023.jpg" alt="Students from Saeki Kakujo High School visiting OIST in 2023" width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption><strong>OIST, 2023</strong><span>SEED programme visit by Saeki Kakujo High School. Photo © OIST, <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a>.</span></figcaption></figure>
+    <figure><a href="https://www.oita-glocal.jp/2026/05/3162/" rel="noopener noreferrer"><img src="/images/collaborations/oita-glocal-seminar-2026.jpg" alt="Group photograph from the 46th Glocal Infectious Diseases Research Seminar at Oita University in 2026" width="768" height="576" loading="lazy" decoding="async"></a><figcaption><strong>Oita, 2026</strong><span>Participants of the 46th Glocal Infectious Diseases Research Seminar, Oita University. Photo: Research Center for GLOBAL and LOCAL Infectious Diseases, Oita University, from the <a href="https://www.oita-glocal.jp/2026/05/3162/" rel="noopener noreferrer">seminar report</a>.</span></figcaption></figure>
+    <figure><a href="https://www.oist.jp/outreach/update/seed-program-saeki-kakujo-oita-students-visited-oist" rel="noopener noreferrer"><img src="/images/collaborations/oist-saeki-kakujo-2023.jpg" alt="Students from Saeki Kakujo High School visiting OIST in 2023" width="1920" height="1080" loading="lazy" decoding="async"></a><figcaption><strong>OIST, 2023</strong><span>Students of Saeki Kakujo High School, Oita, on an OIST SEED programme visit. Photo © Okinawa Institute of Science and Technology Graduate University (OIST), <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener noreferrer">CC BY 4.0</a>, from <a href="https://www.oist.jp/outreach/update/seed-program-saeki-kakujo-oita-students-visited-oist" rel="noopener noreferrer">OIST news</a>.</span></figcaption></figure>
     <figure><img src="/images/collaborations/marine-science-cat.jpg" alt="A calico cat resting on a wooden deck above the sea at Aka Island, with green hills behind" width="1200" height="900" loading="lazy" decoding="async"><figcaption><strong>Field station, supervised</strong><span>The resident cat at the Aka Island field station, where the reef fish work was done.</span></figcaption></figure>
   </div>
   <p><a class="text-link" href="/contact/">Start a research conversation <span aria-hidden="true">→</span></a></p>
 </section>
+
+<script>
+/* Fish animation: loops silently while on screen; stays still when reduced motion is requested. */
+(function () {
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)');
+  document.querySelectorAll('video.loop-video').forEach(function (v) {
+    var onScreen = true;
+    function sync() { if (!onScreen || (reduce && reduce.matches)) { v.pause(); } else { var p = v.play(); if (p && p.catch) { p.catch(function () {}); } } }
+    if (reduce && reduce.matches) { v.removeAttribute('autoplay'); v.pause(); }
+    if ('IntersectionObserver' in window) { new IntersectionObserver(function (e) { onScreen = e[0].isIntersecting; sync(); }).observe(v); }
+    if (reduce && reduce.addEventListener) { reduce.addEventListener('change', sync); }
+  });
+}());
+</script>
