@@ -42,6 +42,24 @@ resources:
       - https://github.com/Kays3/entacmea-research#reference-transcriptome-snapshot
       - https://github.com/Kays3/entacmea-research/tree/main/results/figures
 en:
+  lesson_nav:
+    inspect: "Inspect a region"
+    lower: "Lower cluster"
+    right: "Right-hand cluster"
+    lower_note: "The lower group is mostly blue. The legend identifies blue points as B cells."
+    right_note: "Orange and green points meet here. The legend identifies them as CD4 and CD8 T cells."
+    neurodune: "Trace a zebrafish visual circuit"
+    cells: "Compare cell groups on a map"
+    medicine: "Test a diagnostic cutoff"
+    more: "More to explore"
+    all: "All lessons"
+    cutoff: "Test score cutoff"
+    fp: "False positives"
+    fn: "False negatives"
+    practice: "Move the cutoff for 12 simulated patients, six with the condition and six without. A score at or above the cutoff counts as positive. Predict which errors will increase when you lower it."
+    map_alt: "Geneformer map of 300 blood cells, colored by cluster-derived cell type."
+    zoom: "Enlarge the cell map"
+    full: "Open the simulator in its own tab"
   mammal_guides:
     - city: Astana
       anchor: astana
@@ -101,6 +119,24 @@ en:
     answer: A shift between distributions helps assess the filtering step. Overlap leaves individual transcripts ambiguous. Assigning their origin requires additional evidence such as sequence similarity.
     links: [Compare the three plots, Browse the figures]
 ja:
+  lesson_nav:
+    inspect: "領域を選んで観察"
+    lower: "下の集団"
+    right: "右の集団"
+    lower_note: "下の集団は主に青色です。凡例では青い点はB細胞です。"
+    right_note: "ここではオレンジ色と緑色の点が隣り合っています。凡例ではそれぞれCD4 T細胞とCD8 T細胞です。"
+    neurodune: "ゼブラフィッシュの視覚回路をたどる"
+    cells: "細胞地図でグループを比べる"
+    medicine: "診断の閾値を試す"
+    more: "関連資料"
+    all: "レッスン一覧"
+    cutoff: "検査スコアの閾値"
+    fp: "偽陽性"
+    fn: "偽陰性"
+    practice: "病気のある6人とない6人の模擬データを使います。スコアが閾値以上なら陽性です。閾値を下げるとどの誤りが増えるか予測し、スライダーで確かめましょう。"
+    map_alt: "血液細胞300個のGeneformer地図。色はクラスターに基づく細胞型を表します。"
+    zoom: "細胞地図を拡大"
+    full: "シミュレーターを別のタブで開く"
   mammal_guides:
     - city: アスタナ
       anchor: astana
@@ -160,6 +196,24 @@ ja:
     answer: 分布の変化はフィルタリングを評価する手がかりです。重なる部分では個々の転写産物の由来が曖昧なため、配列の類似性など別の証拠も必要です。
     links: [三つの分布を比較する, 研究図を見る]
 ru:
+  lesson_nav:
+    inspect: "Рассмотреть участок"
+    lower: "Нижняя группа"
+    right: "Группа справа"
+    lower_note: "В нижней группе преобладают синие точки. В легенде этим цветом обозначены B-клетки."
+    right_note: "Здесь соседствуют оранжевые и зелёные точки. В легенде они обозначают CD4 и CD8 T-клетки соответственно."
+    neurodune: "Проследить зрительный сигнал у данио"
+    cells: "Сравнить группы клеток на карте"
+    medicine: "Проверить диагностический порог"
+    more: "Дополнительные материалы"
+    all: "Все занятия"
+    cutoff: "Порог теста"
+    fp: "Ложноположительные результаты"
+    fn: "Ложноотрицательные результаты"
+    practice: "В модели 12 пациентов: у шести есть заболевание, у шести его нет. Результат положительный, если балл не ниже порога. Предскажите, каких ошибок станет больше при снижении порога, и проверьте ползунком."
+    map_alt: "Карта Geneformer для 300 клеток крови. Цвет обозначает тип клетки по результатам кластеризации."
+    zoom: "Увеличить карту клеток"
+    full: "Открыть симулятор в отдельной вкладке"
   mammal_guides:
     - city: Астана
       anchor: astana
@@ -219,6 +273,24 @@ ru:
     answer: Сдвиг распределений помогает оценить фильтрацию. В области перекрытия происхождение отдельных транскриптов остаётся неопределённым. Для уточнения нужны дополнительные данные, например сходство последовательностей.
     links: [Сравнить три графика, Посмотреть рисунки]
 kk:
+  lesson_nav:
+    inspect: "Аймақты таңдау"
+    lower: "Төменгі топ"
+    right: "Оң жақтағы топ"
+    lower_note: "Төменгі топта көк нүктелер басым. Шартты белгілер бойынша олар B-жасушалар."
+    right_note: "Мұнда қызғылт сары және жасыл нүктелер көршілес орналасқан. Олар тиісінше CD4 және CD8 T-жасушаларын білдіреді."
+    neurodune: "Зебрабалықтың көру тізбегін бақылау"
+    cells: "Картадағы жасуша топтарын салыстыру"
+    medicine: "Диагностикалық шекті тексеру"
+    more: "Қосымша материалдар"
+    all: "Барлық сабақтар"
+    cutoff: "Тест ұпайының шегі"
+    fp: "Жалған оң нәтижелер"
+    fn: "Жалған теріс нәтижелер"
+    practice: "Модельдегі 12 адамның алтауында ауру бар, алтауында жоқ. Ұпай шекке тең немесе одан жоғары болса, нәтиже оң саналады. Шекті төмендеткенде қай қате көбейетінін болжап, жүгірткіні жылжытып тексеріңіз."
+    map_alt: "Geneformer картасындағы 300 қан жасушасы кластер бойынша анықталған жасуша түріне қарай боялған."
+    zoom: "Жасуша картасын үлкейту"
+    full: "Симуляторды бөлек қойындыда ашу"
   mammal_guides:
     - city: Астана
       anchor: astana

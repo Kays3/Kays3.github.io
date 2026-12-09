@@ -955,3 +955,37 @@ body:has(#wildlife-photos:checked) {
 @media (max-width: 48em) {
   .island-pair, .island-education .education-grid, .island-guide-preview { grid-template-columns: minmax(0, 1fr); }
 }
+
+.lesson-directory { margin: 1.4rem 0 2rem; scroll-margin-top: 5rem; }
+.lesson-cards { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: .75rem; }
+.lesson-cards a {
+  display: grid; grid-template-columns: 4rem 1fr auto; align-items: center; gap: .7rem;
+  padding: .55rem .75rem .55rem .55rem; color: var(--kd-ink); background: var(--kd-surface);
+  border: 1px solid var(--kd-line); border-bottom: 3px solid var(--kd-ocean); text-decoration: none;
+  &:hover strong, &:focus-visible strong { text-decoration: underline; }
+  img { width: 4rem; height: 4rem; object-fit: cover; }
+}
+.interactive-lesson { max-width: 58rem; margin-inline: auto; }
+.lesson-back, .lesson-siblings a { display: inline-flex; align-items: center; min-height: 44px; }
+.lesson-simulator { width: 100%; height: clamp(32rem, 75vh, 52rem); border: 1px solid var(--kd-line); }
+.lesson-map { margin: 1rem 0; display: block; }
+.lesson-map img { width: 100%; max-width: 46rem; height: auto; display: block; }
+.lesson-answer, .cutoff-exercise { margin: 1.5rem 0; padding: 1rem; border: 1px solid var(--kd-line); }
+.lesson-answer summary { cursor: pointer; font-weight: bold; }
+.cutoff-exercise input { display: block; width: 100%; max-width: 34rem; margin: 1rem 0; accent-color: var(--kd-ocean); }
+.cutoff-counts, .lesson-siblings { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; }
+.lesson-siblings { margin-top: 2rem; border-top: 1px solid var(--kd-line); }
+@media (max-width: 56em) { .lesson-cards { grid-template-columns: 1fr; } }
+.cell-inspector fieldset { padding: .65rem 1rem; border: 1px solid var(--kd-line); }
+.cell-inspector label { display: inline-flex; gap: .4em; align-items: center; min-height: 44px; margin-right: 1.2em; cursor: pointer; }
+.cell-inspector input { width: auto; margin: 0; }
+.cell-plot { position: relative; max-width: 46rem; }
+.cell-marker { position: absolute; pointer-events: none; border: 2px dashed #152b44; border-radius: 50%; box-shadow: 0 0 0 2px white; }
+.cell-inspector:has(#cell-lower:checked) {
+  .cell-marker { left: 33%; top: 75%; width: 15%; height: 17%; }
+  .cell-note-right { display: none; }
+}
+.cell-inspector:has(#cell-right:checked) {
+  .cell-marker { left: 43%; top: 50%; width: 17%; height: 29%; }
+  .cell-note-lower { display: none; }
+}

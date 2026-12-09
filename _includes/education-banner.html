@@ -4,6 +4,7 @@
 <header class="education-banner">
   <h1>{{ page.title }}</h1>
   <p>{{ page.description }}</p>
+  {% unless page.topic %}{% include lesson-directory.html %}{% endunless %}
   {% include wildlife-controls.html %}
   {% unless page.topic %}<h2>{{ copy.gallery.guides }}</h2>{% endunless %}
   {% case page.topic %}
