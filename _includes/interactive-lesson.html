@@ -72,7 +72,7 @@
     </div>
   {% else %}
     <p>{{ lesson.body }}</p>
-    <p><a href="{{ item.links[0] }}" target="_blank" rel="noopener">{{ nav.full }} ↗</a></p>
+    <p><a href="{{ item.links[0] }}" target="_blank" rel="noopener">{{ lesson.full | default: nav.full }} ↗</a></p>
     <iframe class="lesson-simulator" src="{{ item.links[0] }}" title="{{ lesson.links[0] }}"></iframe>
   {% endif %}
   {% unless item.key == 'medicine' %}<details class="lesson-answer"><summary>{{ copy.check }}</summary><p>{{ lesson.answer }}</p></details>{% endunless %}
