@@ -6,16 +6,38 @@
 <div class="interactive-lesson">
   <a class="lesson-back" href="{{ hub | relative_url }}#lessons">← {{ nav.all }}</a>
   {% if item.key == 'medicine' %}
+    <p><a class="trainer-launch" href="https://kays3.github.io/step3-trainer-public/roc/">{{ nav.lab }} →</a></p>
     <p>{{ nav.practice }}</p>
-    <fieldset class="cutoff-exercise">
+    {% assign affected = '3,5,6,7,8,9' | split: ',' %}
+    {% assign unaffected = '1,2,3,4,5,7' | split: ',' %}
+    <fieldset class="cutoff-exercise" data-affected="{{ affected | join: ',' }}" data-unaffected="{{ unaffected | join: ',' }}">
       <legend>{{ nav.cutoff }}</legend>
-      <label for="lesson-cutoff"><span class="screen-reader-text">{{ nav.cutoff }}</span><output id="cutoff-value" for="lesson-cutoff">5</output></label>
-      <input id="lesson-cutoff" type="range" min="0" max="10" value="5" step="1" disabled>
-      <div aria-live="polite" class="cutoff-counts">
-        <span>{{ nav.fp }} <b id="cutoff-fp">2</b></span>
-        <span>{{ nav.fn }} <b id="cutoff-fn">1</b></span>
+      <label for="lesson-cutoff">{{ nav.cutoff }} <output id="cutoff-value" for="lesson-cutoff">5</output></label>
+      <div class="cutoff-control">
+        <button type="button" id="cutoff-minus" aria-label="{{ nav.lower_cut }}">−</button>
+        <input id="lesson-cutoff" type="range" min="0" max="10" value="5" step="1">
+        <button type="button" id="cutoff-plus" aria-label="{{ nav.raise_cut }}">+</button>
       </div>
+      <table class="cutoff-table">
+        <caption>{{ nav.counts }}</caption>
+        <thead><tr><th scope="col">{{ nav.result }}</th><th scope="col">{{ nav.present }}</th><th scope="col">{{ nav.absent }}</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">{{ nav.positive }}</th><td id="cutoff-tp">5</td><td id="cutoff-fp">2</td></tr>
+          <tr><th scope="row">{{ nav.negative }}</th><td id="cutoff-fn">1</td><td id="cutoff-tn">4</td></tr>
+        </tbody>
+      </table>
+      <output id="cutoff-summary" aria-live="polite" data-fp="{{ nav.fp }}" data-fn="{{ nav.fn }}">{{ nav.fp }}: 2 · {{ nav.fn }}: 1</output>
     </fieldset>
+    <details class="lesson-answer"><summary>{{ nav.compare }}</summary>
+      <table class="cutoff-table"><thead><tr><th>{{ nav.cutoff }}</th><th>{{ nav.fp }}</th><th>{{ nav.fn }}</th></tr></thead><tbody>
+        {% for threshold in (0..10) %}
+          {% assign fp = 0 %}{% assign fn = 0 %}
+          {% for score in unaffected %}{% assign n = score | plus: 0 %}{% if n >= threshold %}{% assign fp = fp | plus: 1 %}{% endif %}{% endfor %}
+          {% for score in affected %}{% assign n = score | plus: 0 %}{% if n < threshold %}{% assign fn = fn | plus: 1 %}{% endif %}{% endfor %}
+          <tr><th scope="row">{{ threshold }}</th><td>{{ fp }}</td><td>{{ fn }}</td></tr>
+        {% endfor %}
+      </tbody></table>
+    </details>
     <script defer src="{{ '/assets/js/lesson-cutoff.js' | relative_url }}"></script>
   {% elsif item.key == 'cells' %}
     <p>{{ lesson.body }}</p>
