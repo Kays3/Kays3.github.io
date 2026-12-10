@@ -1,0 +1,252 @@
+/* Ryukyu restyle.
+   Loaded last from assets/css/main.scss, so it overrides the earlier palette and components.
+   Follows the bingata stencil prints on the Birds and Mammals education pages: cream washi paper,
+   soft indigo, vermilion, ochre and olive, with seigaiha waves and a hibiscus ornament.
+   Every text colour pair is at least 4.5:1 in both modes; ochre and pale blue are decoration only. */
+
+/* Motifs. Kept as Sass variables: the Ruby Sass used by GitHub Pages cannot parse url() in custom properties. */
+$ry-seigaiha-band: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='12'%3E%3Cg fill='none' stroke='%23000' stroke-width='1.5'%3E%3Cpath d='M1 12a11 11 0 0 1 22 0M5 12a7 7 0 0 1 14 0M9 12a3 3 0 0 1 6 0'/%3E%3C/g%3E%3C/svg%3E");
+$ry-seigaiha-footer: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Crect width='40' height='20' fill='%231f3156'/%3E%3Ccircle cx='20' cy='0' r='19.5' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='0' r='14' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='0' r='8.5' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='0' cy='10' r='19.5' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='0' cy='10' r='14' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='0' cy='10' r='8.5' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='40' cy='10' r='19.5' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='40' cy='10' r='14' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='40' cy='10' r='8.5' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='20' r='19.5' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='20' r='14' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='20' r='8.5' fill='%231f3156' stroke='%2334507f' stroke-width='1.3'/%3E%3C/svg%3E");
+$ry-seigaiha-footer-dark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='20'%3E%3Crect width='40' height='20' fill='%230d1320'/%3E%3Ccircle cx='20' cy='0' r='19.5' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='0' r='14' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='0' r='8.5' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='0' cy='10' r='19.5' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='0' cy='10' r='14' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='0' cy='10' r='8.5' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='40' cy='10' r='19.5' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='40' cy='10' r='14' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='40' cy='10' r='8.5' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='20' r='19.5' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='20' r='14' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3Ccircle cx='20' cy='20' r='8.5' fill='%230d1320' stroke='%231f2b45' stroke-width='1.3'/%3E%3C/svg%3E");
+$ry-hibiscus: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24'%3E%3Cmask id='m'%3E%3Crect width='24' height='24' fill='%23fff'/%3E%3Ccircle cx='12' cy='12' r='1.8' fill='%23000'/%3E%3C/mask%3E%3Cg fill='%23000' mask='url(%23m)'%3E%3Cellipse cx='12' cy='6.2' rx='3.9' ry='5.6' transform='rotate(0 12 12)'/%3E%3Cellipse cx='12' cy='6.2' rx='3.9' ry='5.6' transform='rotate(72 12 12)'/%3E%3Cellipse cx='12' cy='6.2' rx='3.9' ry='5.6' transform='rotate(144 12 12)'/%3E%3Cellipse cx='12' cy='6.2' rx='3.9' ry='5.6' transform='rotate(216 12 12)'/%3E%3Cellipse cx='12' cy='6.2' rx='3.9' ry='5.6' transform='rotate(288 12 12)'/%3E%3C/g%3E%3C/svg%3E");
+$ry-washi: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.3 0 0 0 0 0.12 0.35 0 0 0 -0.147'/%3E%3C/filter%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.03' numOctaves='2' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.3 0 0 0 0 0.12 0.27999999999999997 0 0 0 -0.126'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23g)'/%3E%3Crect width='300' height='300' filter='url(%23f)'/%3E%3C/svg%3E");
+$ry-washi-dark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.7' numOctaves='3' seed='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.8 0 0 0 0 0.85 0 0 0 0 0.95 0.13 0 0 0 -0.055'/%3E%3C/filter%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.018 0.03' numOctaves='2' seed='9' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.8 0 0 0 0 0.85 0 0 0 0 0.95 0.1 0 0 0 -0.047'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23g)'/%3E%3Crect width='300' height='300' filter='url(%23f)'/%3E%3C/svg%3E");
+$ry-scallop-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12' viewBox='0 0 48 12'%3E%3Cpath d='M0 12V6a12 12 0 0 1 24 0 12 12 0 0 1 24 0v6Z' fill='%23000'/%3E%3C/svg%3E");
+$ry-scallop-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='12' viewBox='0 0 48 12'%3E%3Cpath d='M0 0V6a12 12 0 0 0 24 0 12 12 0 0 0 24 0V0Z' fill='%23000'/%3E%3C/svg%3E");
+
+:root {
+  --kd-paper: #f3e8d2;
+  --kd-surface: #fbf5e8;
+  --kd-sand: #eadcc0;
+  --kd-line: #d6c4a2;
+  --kd-ink: #262a3a;
+  --kd-muted: #5a5246;
+  --kd-ocean: #2a4a7f;
+  --kd-ocean-deep: #1f3763;
+  --kd-nav: #26406e;
+  --kd-on-accent: #ffffff;
+  --kd-focus: #a3361c;
+  --kd-forest: #4f5d1c;
+  --kd-coral: #a3361c;
+  --kd-pathology: #8a4a2e;
+  --kd-pathology-soft: #f3e0cf;
+  --kd-family: #4f5d1c;
+  --kd-family-soft: #e8e6cc;
+  --kd-brass: #c98a2b;
+  --kd-paper-grain: transparent;
+  --kd-glow: 0 10px 26px rgba(70, 50, 20, 0.12);
+  --kd-shadow: var(--kd-glow);
+  --kd-sans: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --kd-serif: "M PLUS Rounded 1c", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --ry-vermilion: #c8502c;
+  --ry-ochre: #c98a2b;
+  --ry-olive: #7b8a34;
+  --ry-sky: #6f8fbf;
+  --ry-band: #6f8fbf;
+  --ry-footer: #1f3156;
+  --ry-radius: 14px;
+  --ry-radius-sm: 8px;
+
+  --global-footer-bg-color: var(--ry-footer);
+  --global-footer-text-color: #f3e8d2;
+  --global-code-background-color: #efe4cc;
+}
+
+html[data-theme="dark"] {
+  --kd-paper: #121826;
+  --kd-surface: #1a2233;
+  --kd-sand: #232c40;
+  --kd-line: #344061;
+  --kd-ink: #f1e8d6;
+  --kd-muted: #c9bda8;
+  --kd-ocean: #9db9e8;
+  --kd-ocean-deep: #c3d5f2;
+  --kd-nav: #0d1320;
+  --kd-on-accent: #121826;
+  --kd-focus: #f2c879;
+  --kd-forest: #c2cf86;
+  --kd-coral: #f0a07f;
+  --kd-pathology: #f0b48e;
+  --kd-pathology-soft: #2b2a33;
+  --kd-family: #c2cf86;
+  --kd-family-soft: #232a22;
+  --kd-brass: #f2c879;
+  --kd-glow: 0 12px 30px rgba(0, 0, 0, 0.45);
+  --ry-vermilion: #f0a07f;
+  --ry-ochre: #e0b062;
+  --ry-olive: #b4c27a;
+  --ry-sky: #7f9fd0;
+  --ry-band: #5f7fb3;
+  --ry-footer: #0d1320;
+  --global-code-background-color: #1d2537;
+}
+
+/* Page: cream washi with faint fibres, like the print backgrounds. */
+body { background: $ry-washi 0 0 / 300px 300px, var(--kd-paper); font-family: var(--kd-sans); }
+html[data-theme="dark"] body { background: $ry-washi-dark 0 0 / 300px 300px, var(--kd-paper); }
+
+/* Type: rounded headings, open body text. */
+h1, h2, h3, h4, .page__title, .author__name,
+.reading-intro h2, .reading-section h2, .reading-study h3, .reading-next h2,
+.writing-guide h2, .reading-paths strong, .site-banner__title, .site-banner__name,
+.project-card h2, .interest-card h2, .visitor-tracker h2 {
+  font-family: var(--kd-serif);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.reading-intro h2 { font-weight: 800; line-height: 1.15; }
+.reading-section h2, .writing-guide h2, .reading-next h2 { font-weight: 700; }
+.reading-paths strong { font-weight: 500; }
+.site-banner__quote p { font-family: var(--kd-sans); font-style: italic; }
+.page__title { border-bottom: 0; padding-bottom: 0.55em; position: relative; }
+
+/* Seigaiha wave band: under page titles, under banners and between sections. */
+.page__title::after, .site-banner::after, .reading-section::before {
+  content: "";
+  display: block;
+  height: 12px;
+  background-color: var(--ry-band);
+  -webkit-mask: $ry-seigaiha-band 0 0 / 24px 12px repeat-x;
+  mask: $ry-seigaiha-band 0 0 / 24px 12px repeat-x;
+}
+.page__title::after { width: min(18rem, 60%); margin-top: 0.5em; }
+
+/* Eyebrows carry a small vermilion hibiscus. */
+.eyebrow { color: var(--kd-coral); font-weight: 800; letter-spacing: 0.18em; }
+.eyebrow::before {
+  content: ""; display: inline-block; width: 1.05em; height: 1.05em; margin-right: 0.45em; vertical-align: -0.18em;
+  background-color: var(--ry-vermilion);
+  -webkit-mask: $ry-hibiscus center / contain no-repeat;
+  mask: $ry-hibiscus center / contain no-repeat;
+}
+/* Headings that the earlier styles set in Georgia. */
+.reading-study h3, .current-te-question h3, .island-pair h3, .island-education h3,
+.island-education .island-heading, .education-banner h2, .topic-row--wide h3 {
+  font-family: var(--kd-serif); font-weight: 700;
+}
+.writing-approach { font-family: var(--kd-serif); font-weight: 500; }
+.writing-number { font-family: var(--kd-serif); font-weight: 800; }
+.topic-row__number, .about-focus__number { font-family: var(--kd-serif); color: var(--kd-coral); font-weight: 800; }
+
+/* Navigation: an indigo bar with an ochre marker and a scalloped wave edge. */
+.masthead { background: var(--kd-nav); border-bottom: 0; box-shadow: 0 6px 18px rgba(30, 40, 70, 0.18); position: relative; }
+.masthead::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: -11px; height: 12px; pointer-events: none;
+  background-color: var(--kd-nav);
+  -webkit-mask: $ry-scallop-down 0 0 / 48px 12px repeat-x;
+  mask: $ry-scallop-down 0 0 / 48px 12px repeat-x;
+}
+.greedy-nav a { font-family: var(--kd-sans); font-weight: 800; letter-spacing: 0.12em; }
+.greedy-nav .visible-links a::before, .greedy-nav .visible-links a:before { background: var(--ry-ochre); height: 3px; border-radius: 3px; }
+.masthead__menu-item.selected a { border-bottom: 3px solid var(--ry-ochre); }
+.greedy-nav .hidden-links { border-radius: var(--ry-radius-sm); box-shadow: var(--kd-glow); }
+.theme-switch { font-family: var(--kd-sans); font-weight: 800; }
+.theme-switch[aria-checked="true"] .theme-switch__track { background: rgba(201, 138, 43, 0.6); }
+
+/* Language switcher. */
+.language-switcher { background: var(--kd-surface); }
+.language-switcher a { border-radius: 12px; }
+.language-switcher a[aria-current="page"] { background: rgba(111, 143, 191, 0.2); border-color: var(--ry-sky); }
+
+/* Banners: framed like a print, with a wave band under the title. */
+.site-banner { border-bottom: 0; }
+.site-banner::after { margin-top: 0.3rem; }
+.site-banner__art, .site-banner__plates { border-radius: var(--ry-radius) var(--ry-radius) 0 0; }
+.site-banner__title { font-weight: 800; }
+
+/* Sections. */
+.reading-section, .visitor-tracker { border-top: 0; }
+.reading-section::before { width: 7.5rem; margin-bottom: 2.4rem; }
+/* Only between consecutive sections; a section that opens a numbered row already has that row's rule. */
+.reading-section:first-child::before { display: none; }
+.section-heading, .topic-stack, .section-index { border-color: var(--kd-line); }
+
+/* Cards: paper cards with a stencil-coloured top edge. */
+.interest-card, .project-card, .passion-card, .about-focus__card, .reading-next, .repo-snippet,
+.about-story__card, .people-card, .education-tile, .lesson-cards > *, .catalog-poster {
+  background: var(--kd-surface);
+  border: 1px solid var(--kd-line);
+  border-radius: var(--ry-radius);
+  box-shadow: var(--kd-glow);
+}
+.interest-card, .project-card, .passion-card, .about-focus__card, .reading-next, .people-card { border-top: 4px solid var(--ry-ochre); }
+.people-card:nth-child(4n+2), .project-card:nth-child(4n+2), .interest-card:nth-child(4n+2) { border-top-color: var(--ry-sky); }
+.people-card:nth-child(4n+3), .project-card:nth-child(4n+3), .interest-card:nth-child(4n+3) { border-top-color: var(--ry-vermilion); }
+.people-card:nth-child(4n+4), .project-card:nth-child(4n+4), .interest-card:nth-child(4n+4) { border-top-color: var(--ry-olive); }
+.passion-card--pathology { border-top-color: var(--kd-pathology); }
+.passion-card--family { border-top-color: var(--kd-family); }
+.interest-card:has(.text-link):hover, .interest-card:has(.text-link):focus-within,
+.project-card:hover, .people-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--kd-line);
+  border-top-color: var(--ry-vermilion);
+  box-shadow: 0 16px 36px rgba(70, 50, 20, 0.18);
+}
+.project-card, .people-card { transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease; }
+.project-card__media img, .research-photo-grid img, .reading-study img, .writing-collage img,
+.reef-art img, .about-story__card img, .education-tile img {
+  border-radius: var(--ry-radius-sm);
+}
+.reading-cats .cat-animation { border-radius: var(--ry-radius); box-shadow: var(--kd-glow); }
+.cv-photo { border-color: var(--ry-ochre); box-shadow: 0 0 0 5px var(--kd-sand); }
+
+/* Buttons and tags. */
+.page__content .about-button { border-radius: 999px; box-shadow: none; font-weight: 800; padding-inline: 1.3rem; }
+.page__content .about-button:hover { box-shadow: none; }
+.page__content .about-button--primary { box-shadow: 0 8px 18px rgba(42, 74, 127, 0.25); }
+.page__content .about-button--primary:hover { background: var(--kd-coral); border-color: var(--kd-coral); color: #ffffff; }
+html[data-theme="dark"] .page__content .about-button--primary:hover { color: var(--kd-on-accent); }
+.tag-row span, .tag-cloud span { border-radius: 999px; background: var(--kd-sand); }
+.reading-paths > a { border-bottom-style: dashed; }
+.reading-paths b { color: var(--kd-coral); }
+
+/* Quotes, tables, rules. */
+.page__content blockquote { border-left: 4px solid var(--ry-sky); border-radius: 0 var(--ry-radius-sm) var(--ry-radius-sm) 0; background: var(--kd-surface); }
+.page__content th { background: var(--kd-sand); }
+.page__content hr { border: 0; height: 12px; background-color: var(--ry-band); -webkit-mask: $ry-seigaiha-band center / 24px 12px repeat-x; mask: $ry-seigaiha-band center / 24px 12px repeat-x; }
+.field-quote { color: var(--kd-ocean-deep); font-family: var(--kd-serif); font-weight: 500; }
+
+/* Footer: an indigo seigaiha sea under a scalloped edge. */
+.page__footer {
+  background: $ry-seigaiha-footer 0 0 / 40px 20px, var(--ry-footer);
+  border-top: 0;
+  position: relative;
+  margin-top: 4rem;
+}
+html[data-theme="dark"] .page__footer { background: $ry-seigaiha-footer-dark 0 0 / 40px 20px, var(--ry-footer); }
+.page__footer::before {
+  content: "";
+  position: absolute; left: 0; right: 0; top: -11px; height: 12px;
+  background-color: var(--ry-footer);
+  -webkit-mask: $ry-scallop-up 0 0 / 48px 12px repeat-x;
+  mask: $ry-scallop-up 0 0 / 48px 12px repeat-x;
+}
+.page__footer-follow, .page__footer-copyright { position: relative; }
+.page__footer a { color: #f2c879; }
+.page__footer a:hover { color: #ffffff; }
+
+/* Loader: a bingata sun. */
+.solar__sun { fill: var(--ry-ochre); }
+.solar__planet--2 { fill: var(--ry-sky); }
+.solar__planet--3 { fill: var(--ry-vermilion); }
+
+/* Keyboard focus stays visible. */
+a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--kd-focus); outline-offset: 3px; border-radius: 4px; }
+.masthead a:focus-visible, .page__footer a:focus-visible { outline-color: #f2c879; }
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card, .people-card, .interest-card { transition: none; }
+  .project-card:hover, .people-card:hover, .interest-card:hover { transform: none; }
+}
+
+@media print {
+  body { background: #fff; }
+  .masthead::after, .page__title::after, .site-banner::after, .reading-section::before, .page__footer::before { display: none; }
+  .page__footer { background: none; }
+  .interest-card, .project-card, .passion-card, .reading-next, .repo-snippet, .people-card { box-shadow: none; }
+}
+
+/* Featured pairs on the home and education pages: indigo and vermilion edges, like the print colours. */
+.island-pair article, .island-education .education-lesson { border-top-color: var(--ry-sky); }
+.island-pair article:nth-child(2), .island-education .education-lesson:nth-child(2) { border-top-color: var(--ry-vermilion); }
