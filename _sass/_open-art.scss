@@ -15,17 +15,24 @@
   .open-art--side img { max-height: none; width: 100%; }
 }
 .site-banner__credit { grid-column: 1 / -1; margin: .4rem 0 0; font-size: .78rem; color: var(--kd-muted); }
-.neuro-sim { margin: 2rem 0 0; }
-.neuro-sim h3 { margin: 0 0 .4rem; }
-.neuro-sim__stage { position: relative; overflow: hidden; border-radius: 10px; border: 1px solid var(--kd-line); background: #f5e6c4; }
-.neuro-sim__stage img { display: block; width: 100%; height: auto; max-height: 26rem; object-fit: contain; opacity: .85; }
-.neuro-sim__run {
-  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
-  padding: .8rem 1.4rem; border-radius: 999px; background: var(--kd-ocean); color: var(--kd-on-accent) !important;
-  font-weight: 800; text-decoration: none; box-shadow: 0 10px 24px rgba(0, 0, 0, .25); text-align: center;
+.neuro-sim { margin: 2rem 0 0; border: 1px solid var(--kd-line); border-radius: 12px; background: var(--kd-surface); }
+.neuro-sim > summary {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem 1rem;
+  padding: .9rem 1.1rem; cursor: pointer; list-style: none; font-weight: 800;
 }
-.neuro-sim__run:hover, .neuro-sim__run:focus-visible { background: var(--kd-coral); }
-.neuro-sim__stage.is-running { background: #fff; }
-.neuro-sim__stage iframe { display: block; width: 100%; height: min(80vh, 46rem); border: 0; }
-.neuro-sim figcaption { margin-top: .5rem; font-size: .85rem; color: var(--kd-muted); }
-@media print { .neuro-sim__run { display: none; } }
+.neuro-sim > summary::-webkit-details-marker { display: none; }
+.neuro-sim > summary::after { content: "▾"; color: var(--kd-ocean); transition: transform 160ms ease; }
+.neuro-sim[open] > summary::after { transform: rotate(180deg); }
+.neuro-sim__label { font-family: var(--kd-serif); font-size: 1.15rem; color: var(--kd-ink); }
+.neuro-sim__hint { margin-left: auto; font-size: .85rem; color: var(--kd-ocean); }
+.neuro-sim > p { margin: 0 1.1rem .8rem; }
+.neuro-sim__viewport {
+  position: relative; margin: 0 1.1rem; height: 34rem; overflow: hidden;
+  border: 1px solid var(--kd-line); border-radius: 8px; background: #ffffff;
+}
+.neuro-sim__viewport iframe { position: absolute; top: 0; left: 0; border: 0; transform-origin: 0 0; }
+.neuro-sim .neuro-sim__links { margin: .7rem 1.1rem 1rem; font-size: .85rem; color: var(--kd-muted); }
+/* Desktop only: the mini view needs a wide screen. Phones use the neurodune link on the card above. */
+@media (max-width: 64em), (hover: none) and (pointer: coarse) { .neuro-sim { display: none; } }
+@media (prefers-reduced-motion: reduce) { .neuro-sim > summary::after { transition: none; } }
+@media print { .neuro-sim { display: none; } }
