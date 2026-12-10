@@ -1,0 +1,16 @@
+{% comment %} Collage of the author's underwater photographs, mounted like prints. {% endcomment %}
+{% assign dl_lang = page.lang | default: 'en' %}
+{% assign dl = site.data.dive_log %}
+{% assign dl_l = dl.labels[dl_lang] | default: dl.labels.en %}
+<div class="dive-log">
+  {% for p in dl.photos %}
+  <figure class="dive-print dive-print--{{ forloop.index }}">
+    <div class="dive-print__mat">
+      <img src="{{ '/images/' | append: p.file | relative_url }}" alt="{{ p.caption[dl_lang] | default: p.caption.en | strip_html | escape }}" width="{{ p.width }}" height="{{ p.height }}" loading="lazy" decoding="async">
+      {% if forloop.first %}<span class="dive-print__seal" aria-hidden="true">{{ dl_l.seal }}</span>{% endif %}
+    </div>
+    <figcaption>{{ p.caption[dl_lang] | default: p.caption.en }}</figcaption>
+  </figure>
+  {% endfor %}
+  <p class="dive-log__credit">{{ dl_l.credit }}</p>
+</div>

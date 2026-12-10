@@ -51,3 +51,5 @@ On 2026-12-09 all photographs of people, the referee contacts and the case-repor
 ## Open-access artwork
 
 Since 10 December 2026 the home page uses public-domain, CC0 and CC BY artwork instead of AI-generated images: Hokusai's *Eight Views of the Ryūkyū Islands*, Cajal, Haeckel, Darwin and Flemming. The *H. pylori* stencil print was made for this site from Gray's *Anatomy* and a free-use electron micrograph. The same works illustrate the Research page. Sources, licences and processing are in [open-art/CREDITS.md](open-art/CREDITS.md). The earlier AI-generated home images remain in the repository and are still used on other pages.
+
+- `aka-island-reef.webp`: web copy (1400 px) of `aka-island-reef.jpg`, made on 2026-12-10 for the CV dive-log collage. The CV collage also uses the underwater photographs listed above (`research/marine/*.webp`, `contact-reef-turtle.webp`); `contact-reef-turtle.jpeg` shows a blue sea star on the reef floor.
