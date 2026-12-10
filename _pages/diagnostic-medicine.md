@@ -19,7 +19,7 @@ banner_size: diagnostic-art
   <div class="specialty-hero__copy">
     <p class="eyebrow">Diagnostic medicine</p>
     <h2 id="pathology-why-title">The diagnosis that every other specialty depends on</h2>
-    <p>In the clinic I sent samples away and waited. Now I work on the other side of that wait. My current research at Hokkaido University tests Geneformer in silico perturbation and CellOracle-style regulatory networks adapted to bulk RNA-seq. I compare predictions with measured responses and independent data.</p>
+    <p>In the clinic I sent samples away and waited. Now I work on the other side of that wait. My current research at Hokkaido University tests Geneformer in silico perturbation and studies single-cell RNA-seq from 10x Genomics, using CellChat to infer signalling between cell types. I compare predictions with measured responses and independent data.</p>
     <p>I am equally drawn to the molecular and microbiological sides of the field. A pathogenic <em>BRCA2</em> variant, a resistant <em>Helicobacter pylori</em> isolate, and a T cell dysfunction score on a slide are all the same kind of object to me: evidence a clinician can act on.</p>
   </div>
   <figure class="specialty-figure"><img src="/images/research/digital-pathology-spatial-cover.webp" alt="Whole slide tissue sections of small cell lung cancer with spatial T cell identity and dysfunction scores overlaid" width="1280" height="720" fetchpriority="high" decoding="async"><figcaption><strong>Tissue first.</strong> Spatial T cell and dysfunction scores over H&amp;E sections of small cell lung cancer. Underlying images from NCBI GEO dataset GSE263196.</figcaption></figure>

@@ -21,7 +21,7 @@ banner_quote_source: "https://www.quotationspage.com/quote/24956.html"
 
 ## 研究の重点
 
-<div class="cv-focus"><article><h3>神経科学</h3><ul><li>急性期脳卒中後の失語症の計算論的神経画像研究（CHUV・ローザンヌ大学、2020年）</li><li>海洋酸性化下のサンゴ礁魚類の脳トランスクリプトーム（博士論文）</li><li>古代人と現代人のゲノムにおける認知の遺伝学（<em>Journal of Human Genetics</em>、2022年）</li><li>国際臨床試験での神経学的・精神医学的評価尺度</li></ul><p><a href="{{ site.baseurl }}/ja/research/#neuroscience">神経科学の研究 →</a></p></article><article><h3>遺伝学・ゲノミクス</h3><ul><li>古代人ゲノムとポリジェニックスコア</li><li>サンゴ礁魚類とイソギンチャクの転移因子</li><li>カザフスタンにおける<em>H. pylori</em>の抗菌薬耐性：宿主と病原体のゲノミクス</li><li>カザフ人集団における遺伝性がんのバリアント</li></ul><p><a href="{{ site.baseurl }}/ja/research/">研究一覧 →</a></p></article><article><h3>AI：応用と探究</h3><ul><li>単一細胞トランスクリプトームでのGeneformer in silico摂動。未使用ドナーとランダム遺伝子対照で検証</li><li>bulk RNA-seqに適用したCellOracle型ネットワーク摂動</li><li>脳MRI基盤モデルBrainIACのエンコーダー固定パイロット（33人）</li><li>ゼブラフィッシュ網膜の細胞型識別で、基盤モデルを単純なベースラインと比較</li><li>ゼブラフィッシュ視覚回路と線虫<em>C. elegans</em>コネクトームのブラウザ・シミュレーション</li></ul><p><a href="https://kays3.github.io/neurodune/">neurodune ↗</a></p></article></div>
+<div class="cv-focus"><article><h3>神経科学</h3><ul><li>急性期脳卒中後の失語症の計算論的神経画像研究（CHUV・ローザンヌ大学、2020年）</li><li>海洋酸性化下のサンゴ礁魚類の脳トランスクリプトーム（博士論文）</li><li>古代人と現代人のゲノムにおける認知の遺伝学（<em>Journal of Human Genetics</em>、2022年）</li><li>国際臨床試験での神経学的・精神医学的評価尺度</li></ul><p><a href="{{ site.baseurl }}/ja/research/#neuroscience">神経科学の研究 →</a></p></article><article><h3>遺伝学・ゲノミクス</h3><ul><li>古代人ゲノムとポリジェニックスコア</li><li>サンゴ礁魚類とイソギンチャクの転移因子</li><li>カザフスタンにおける<em>H. pylori</em>の抗菌薬耐性：宿主と病原体のゲノミクス</li><li>カザフ人集団における遺伝性がんのバリアント</li></ul><p><a href="{{ site.baseurl }}/ja/research/">研究一覧 →</a></p></article><article><h3>AI：応用と探究</h3><ul><li>単一細胞トランスクリプトームでのGeneformer in silico摂動。未使用ドナーとランダム遺伝子対照で検証</li><li>10x Genomicsの単一細胞RNA-seqとCellChatによる細胞間コミュニケーション解析</li><li>脳MRI基盤モデルBrainIACのエンコーダー固定パイロット（33人）</li><li>ゼブラフィッシュ網膜の細胞型識別で、基盤モデルを単純なベースラインと比較</li><li>ゼブラフィッシュ視覚回路と線虫<em>C. elegans</em>コネクトームのブラウザ・シミュレーション</li></ul><p><a href="https://kays3.github.io/neurodune/">neurodune ↗</a></p></article></div>
 
 ## 現在の役職
 
@@ -65,7 +65,7 @@ banner_quote_source: "https://www.quotationspage.com/quote/24956.html"
 
 ## 手法・専門領域
 
-<div class="tag-cloud" aria-label="研究・臨床の手法"><span>基盤モデル</span><span>Geneformer</span><span>in silico摂動</span><span>単一細胞RNA-seq</span><span>bulk RNA-seq</span><span>遺伝子制御ネットワーク</span><span>機械学習</span><span>計算神経科学</span><span>神経画像</span><span>脳トランスクリプトミクス</span><span>ポリジェニックスコア</span><span>集団遺伝学</span><span>古代人ゲノム</span><span>転移因子</span><span>ゲノムアノテーション</span><span>バイオインフォマティクス</span><span>Python</span><span>R</span><span>統計解析</span><span>研究デザイン</span><span>論文執筆</span><span>臨床試験の評価</span><span>臨床微生物学</span><span>被験者募集</span><span>インフォームド・コンセント</span></div>
+<div class="tag-cloud" aria-label="研究・臨床の手法"><span>基盤モデル</span><span>Geneformer</span><span>in silico摂動</span><span>単一細胞RNA-seq</span><span>10x Genomics</span><span>CellChat</span><span>bulk RNA-seq</span><span>遺伝子制御ネットワーク</span><span>機械学習</span><span>計算神経科学</span><span>神経画像</span><span>脳トランスクリプトミクス</span><span>ポリジェニックスコア</span><span>集団遺伝学</span><span>古代人ゲノム</span><span>転移因子</span><span>ゲノムアノテーション</span><span>バイオインフォマティクス</span><span>Python</span><span>R</span><span>統計解析</span><span>研究デザイン</span><span>論文執筆</span><span>臨床試験の評価</span><span>臨床微生物学</span><span>被験者募集</span><span>インフォームド・コンセント</span></div>
 
 ## 医療資格
 

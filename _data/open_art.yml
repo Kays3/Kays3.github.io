@@ -221,10 +221,10 @@ publications-screen:
   height: 747
   made: true
   title:
-    en: "Five works for five lines of research, mounted as a folding screen"
-    ja: "五つの研究分野を表す五つの作品を屏風のように並べた図"
-    ru: "Пять работ для пяти направлений исследований, собранные как складная ширма"
-    kk: "Бес зерттеу бағытына арналған бес туынды, жиналмалы ширма түрінде"
+    en: "Five works for five lines of research, blended into one panorama"
+    ja: "五つの研究分野を表す五つの作品をつなげた一枚の絵"
+    ru: "Пять работ для пяти направлений исследований, слитые в одну панораму"
+    kk: "Бес зерттеу бағытына арналған бес туынды, бір панорамаға біріктірілген"
   sources:
     - { text: "H. pylori print (this site)", url: "/images/open-art/h-pylori-stencil-print.webp", license: "CC BY 4.0" }
     - { text: "Luke Fildes, The Doctor (1891)", url: "https://commons.wikimedia.org/wiki/File:The_Doctor_Luke_Fildes_crop.jpg", license: pd }
