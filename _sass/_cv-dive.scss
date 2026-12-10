@@ -1,0 +1,53 @@
+/* CV: research focus cards and the dive-log collage, mounted like bingata prints. */
+.cv-profile { font-size: 1.08rem; line-height: 1.7; max-width: 46rem; }
+.cv-focus { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 1rem 0 2rem; }
+.cv-focus article { padding: 1rem 1.1rem; background: var(--kd-surface); border: 1px solid var(--kd-line); border-top: 4px solid var(--kd-ocean); border-radius: 12px; }
+.cv-focus article:nth-child(2) { border-top-color: var(--kd-coral); }
+.cv-focus article:nth-child(3) { border-top-color: var(--kd-forest); }
+.cv-focus h3 { margin: 0 0 .5rem; font-size: 1.1rem; }
+.cv-focus p, .cv-focus li { font-size: .92rem; line-height: 1.55; }
+.cv-focus ul { margin: 0 0 .6rem; padding-left: 1.1rem; }
+@media (max-width: 52em) { .cv-focus { grid-template-columns: minmax(0, 1fr); } }
+
+.dive-log {
+  display: grid; gap: 1.1rem; margin: 1.25rem 0 2rem;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+.dive-print { margin: 0; }
+.dive-print--1 { grid-column: span 4; grid-row: span 2; }
+.dive-print--2, .dive-print--3 { grid-column: span 2; }
+.dive-print--4, .dive-print--5, .dive-print--6 { grid-column: span 2; }
+.dive-print__mat {
+  position: relative; padding: .7rem; background: #fbf5e8;
+  border: 1px solid #d6c4a2; border-radius: 4px;
+  box-shadow: 0 1px 0 #fff inset, 0 12px 28px rgba(40, 30, 10, .16);
+  transform: rotate(-.4deg); transition: transform 200ms ease, box-shadow 200ms ease;
+}
+.dive-print:nth-child(even) .dive-print__mat { transform: rotate(.5deg); }
+.dive-print__mat img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; outline: 2px solid #26406e; outline-offset: -2px; }
+.dive-print--1 .dive-print__mat img { aspect-ratio: auto; height: 100%; }
+.dive-print--1 .dive-print__mat { height: calc(100% - 2.2rem); }
+.dive-print__mat::after {
+  /* washi grain over the photo, as if printed on paper */
+  content: ""; position: absolute; inset: .7rem; pointer-events: none; mix-blend-mode: multiply; opacity: .35;
+  background: radial-gradient(circle at 30% 40%, rgba(120, 90, 40, .25) 0 1px, transparent 1.5px) 0 0 / 5px 5px;
+}
+.dive-print__seal {
+  position: absolute; right: 1.3rem; bottom: 1.3rem; display: grid; place-items: center;
+  width: 2.4rem; height: 2.4rem; border: 2px solid #c8502c; border-radius: 4px; color: #c8502c;
+  font: 700 1.3rem/1 "M PLUS Rounded 1c", serif; background: rgba(251, 245, 232, .85); transform: rotate(-6deg);
+}
+.dive-print figcaption { margin-top: .55rem; font-size: .85rem; color: var(--kd-muted); }
+.dive-print:hover .dive-print__mat { transform: rotate(0) translateY(-3px); box-shadow: 0 18px 36px rgba(40, 30, 10, .22); }
+.dive-log__credit { grid-column: 1 / -1; margin: 0; font-size: .8rem; color: var(--kd-muted); }
+html[data-theme="dark"] .dive-print__mat { background: #1a2233; border-color: #344061; }
+html[data-theme="dark"] .dive-print__mat::after { opacity: .12; }
+@media (max-width: 52em) {
+  .dive-log { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .dive-print--1 { grid-column: 1 / -1; grid-row: auto; }
+  .dive-print--1 .dive-print__mat { height: auto; }
+  .dive-print--1 .dive-print__mat img { aspect-ratio: 4 / 3; height: auto; }
+  .dive-print--2, .dive-print--3, .dive-print--4, .dive-print--5, .dive-print--6 { grid-column: span 1; }
+}
+@media (max-width: 34em) { .dive-log { grid-template-columns: minmax(0, 1fr); } .dive-print { grid-column: auto !important; } }
+@media (prefers-reduced-motion: reduce) { .dive-print__mat { transition: none; transform: none !important; } }

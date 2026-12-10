@@ -1,0 +1,56 @@
+# Underwater photographs by Kaisar Dauyey for the CV "Diving and underwater photography" collage
+# (_includes/dive-log.html). Image provenance: images/README.md.
+labels:
+  en: { credit: "Photographs: Kaisar Dauyey", seal: "海" }
+  ja: { credit: "写真：ダウエイ・カイザー", seal: "海" }
+  ru: { credit: "Фото: Кайсар Дауеев", seal: "海" }
+  kk: { credit: "Фото: Кайсар Дауеев", seal: "海" }
+photos:
+  - file: research/marine/stichodactyla-ocellaris.webp
+    width: 1920
+    height: 1440
+    caption:
+      en: "Ocellaris clownfish in a carpet anemone (<i>Stichodactyla</i>)"
+      ja: "ハタゴイソギンチャクの仲間（<i>Stichodactyla</i>）にすむカクレクマノミ"
+      ru: "Рыбы-клоуны оцеллярис в ковровой актинии (<i>Stichodactyla</i>)"
+      kk: "Кілем актиниясындағы (<i>Stichodactyla</i>) оцеллярис клоун балықтары"
+  - file: research/marine/aka-jima-ocellaris-2.webp
+    width: 1800
+    height: 1350
+    caption:
+      en: "Ocellaris clownfish, Aka Island"
+      ja: "カクレクマノミ、阿嘉島"
+      ru: "Рыбы-клоуны оцеллярис, остров Ака"
+      kk: "Оцеллярис клоун балықтары, Ака аралы"
+  - file: aka-island-reef.webp
+    width: 1400
+    height: 1050
+    caption:
+      en: "Sea turtle on the reef at Seragaki, Onna, by Okashigoten Onna"
+      ja: "サンゴ礁のウミガメ、恩納村瀬良垣（御菓子御殿 恩納店の前の海）"
+      ru: "Морская черепаха на рифе у Сэрагаки, Онна (рядом с Окасиготэн Онна)"
+      kk: "Сэрагакидегі рифте теңіз тасбақасы, Онна (Окасиготэн Онна маңы)"
+  - file: research/marine/entacmaea-tomato-clownfish.webp
+    width: 1920
+    height: 1440
+    caption:
+      en: "Tomato clownfish in a bubble-tip anemone (<i>Entacmaea</i>)"
+      ja: "タマイタダキイソギンチャク（<i>Entacmaea</i>）にすむハマクマノミ"
+      ru: "Томатный клоун в пузырчатой актинии (<i>Entacmaea</i>)"
+      kk: "Көпіршік ұшты актиниядағы (<i>Entacmaea</i>) қызанақ клоун балығы"
+  - file: research/marine/aka-jima-ocellaris-1.webp
+    width: 1800
+    height: 1350
+    caption:
+      en: "Ocellaris clownfish over their anemone, Aka Island"
+      ja: "イソギンチャクの上のカクレクマノミ、阿嘉島"
+      ru: "Рыбы-клоуны оцеллярис над своей актинией, остров Ака"
+      kk: "Өз актиниясы үстіндегі оцеллярис клоун балықтары, Ака аралы"
+  - file: contact-reef-turtle.webp
+    width: 4000
+    height: 3000
+    caption:
+      en: "Blue sea star on the reef floor, with a green sea turtle, Nishibama reef, Aka Island"
+      ja: "阿嘉島ニシバマのサンゴ礁の海底のアオヒトデとアオウミガメ"
+      ru: "Синяя морская звезда на дне рифа и зелёная черепаха, риф Нисибама, остров Ака"
+      kk: "Риф түбіндегі көк теңіз жұлдызы мен жасыл тасбақа, Нисибама рифі, Ака аралы"
