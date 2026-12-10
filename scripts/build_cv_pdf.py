@@ -1,4 +1,4 @@
-"""Generate the downloadable CVs from _pages/cv.md and its translations (requires reportlab, PyYAML).
+"""Generate the downloadable CVs from _pages/cv.md and its translations (requires reportlab, PyYAML, Pillow).
 
     python3 scripts/build_cv_pdf.py            # all languages
     python3 scripts/build_cv_pdf.py ja ru      # selected languages
@@ -8,6 +8,7 @@ fonts with Cyrillic or Japanese glyphs; common macOS and Linux locations are
 searched, or point CV_FONT_REGULAR / CV_FONT_BOLD / CV_FONT_ITALIC at your own.
 """
 from pathlib import Path
+import io
 import os
 import re
 import sys
@@ -23,9 +24,13 @@ from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 import yaml
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, KeepTogether, Flowable, Table, TableStyle
+from PIL import Image as PILImage
+from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, KeepTogether, Flowable, Table, TableStyle, Image
 
 ROOT = Path(__file__).resolve().parents[1]
+# Ryukyu palette (see _sass/_ryukyu.scss): indigo headings, vermilion accents.
+INDIGO = "#26406e"
+ACCENT = "#a3361c"
 
 LANGUAGES = {
     "en": {"source": "_pages/cv.md", "output": "files/kaisar-dauyey-cv.pdf",
@@ -115,7 +120,7 @@ class CircularPortrait(Flowable):
                          (size - height * scale) / 2,
                          width=width * scale, height=height * scale)
         canvas.restoreState()
-        canvas.setStrokeColor(colors.HexColor("#a3122f"))
+        canvas.setStrokeColor(colors.HexColor(ACCENT))
         canvas.circle(size / 2, size / 2, size / 2 - 1, stroke=1, fill=0)
 
 
@@ -132,7 +137,7 @@ def rich(text):
         label, url = match.groups()
         if url.startswith("/"):
             url = "https://kays3.github.io" + url
-        return f'<link href="{url}" color="#a3122f">{label}</link>'
+        return f'<link href="{url}" color="#2a4a7f">{label}</link>'
     return re.sub(r"\[([^\]]+)\]\(([^)]+)\)", link, text.strip())
 
 
@@ -140,11 +145,14 @@ def build(lang):
     config = LANGUAGES[lang]
     regular, bold = register_fonts(config["fonts"])
     wrap = {"wordWrap": "CJK"} if lang == "ja" else {}
-    source = resolve_liquid((ROOT / config["source"]).read_text().split("---", 2)[2], lang)
+    raw = (ROOT / config["source"]).read_text().split("---", 2)[2]
+    raw_sections = re.split(r"^## (.+)$", raw, flags=re.M)
+    sections_raw = dict(zip(raw_sections[1::2], raw_sections[2::2]))
+    source = resolve_liquid(raw, lang)
     sections = re.split(r"^## (.+)$", source, flags=re.M)
     styles = getSampleStyleSheet()
-    styles.add(ParagraphStyle("CVTitle", fontName=bold, fontSize=23, leading=28, textColor=colors.HexColor("#a3122f"), spaceAfter=5))
-    styles.add(ParagraphStyle("CVSection", fontName=bold, **wrap, fontSize=12, leading=16, textColor=colors.HexColor("#a3122f"), spaceBefore=10, spaceAfter=6, keepWithNext=True))
+    styles.add(ParagraphStyle("CVTitle", fontName=bold, fontSize=23, leading=28, textColor=colors.HexColor(INDIGO), spaceAfter=5))
+    styles.add(ParagraphStyle("CVSection", fontName=bold, **wrap, fontSize=12, leading=16, textColor=colors.HexColor(INDIGO), spaceBefore=10, spaceAfter=6, keepWithNext=True))
     styles.add(ParagraphStyle("CVBody", fontName=regular, **wrap, fontSize=9.5, leading=12.5, spaceAfter=4, alignment=TA_LEFT))
     styles.add(ParagraphStyle("CVRole", parent=styles["CVBody"], fontName=bold, keepWithNext=True))
     header = Table([[[Paragraph("Kaisar Dauyey", styles["CVTitle"]),
@@ -159,11 +167,37 @@ def build(lang):
         ("BOTTOMPADDING", (0, 0), (-1, -1), 8),
     ]))
     story = [header]
-    intro = re.search(r'<p class="page-intro">(.*?)</p>', sections[0], re.S)
+    intro = re.search(r'<p class="(?:page-intro|cv-profile)">(.*?)</p>', sections[0], re.S)
     if intro:
         story.append(Paragraph(rich(intro.group(1)), styles["CVBody"]))
     for heading, body in zip(sections[1::2], sections[2::2]):
         story.append(Paragraph(escape(heading), styles["CVSection"]))
+        if 'class="cv-focus"' in body:
+            for title, items, tail in re.findall(r"<article><h3>(.*?)</h3><ul>(.*?)</ul>(.*?)</article>", body, re.S):
+                block = [Paragraph(rich(title), styles["CVRole"])]
+                block += [Paragraph("• " + rich(li), styles["CVBody"]) for li in re.findall(r"<li>(.*?)</li>", items, re.S)]
+                story.append(KeepTogether(block + [Spacer(1, 3)]))
+            continue
+        if "dive-log.html" in sections_raw.get(heading, ""):
+            for p in re.findall(r"<p>(.*?)</p>", body, re.S):
+                story.append(Paragraph(rich(p), styles["CVBody"]))
+            log = yaml.safe_load((ROOT / "_data/dive_log.yml").read_text())
+            cells = []
+            for photo in log["photos"][:3]:
+                # small JPEG thumbnails keep the PDF light
+                thumb = PILImage.open(ROOT / "images" / photo["file"]).convert("RGB")
+                thumb.thumbnail((700, 700))
+                buffer = io.BytesIO()
+                thumb.save(buffer, "JPEG", quality=80)
+                buffer.seek(0)
+                w, h = thumb.size
+                width = (A4[0] - 38 * mm - 8 * mm) / 3
+                cells.append(Image(buffer, width=width, height=width * h / w))
+            row = Table([cells], colWidths=[(A4[0] - 38 * mm) / 3] * 3)
+            row.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "TOP"), ("LEFTPADDING", (0, 0), (-1, -1), 0), ("RIGHTPADDING", (0, 0), (-1, -1), 0)]))
+            labels = log["labels"].get(lang, log["labels"]["en"])
+            story.append(KeepTogether([row, Paragraph(f"<font color='#666666'>{escape(labels['credit'])}</font>", styles["CVBody"])]))
+            continue
         if 'class="timeline"' in body:
             section_heading = story.pop()
             for entry_index, (date, title, rest) in enumerate(re.findall(r'<div class="timeline-item"><div class="timeline-date">(.*?)</div><div><h3>(.*?)</h3>(.*?)</div></div>', body, re.S)):
