@@ -52,6 +52,18 @@ en:
   birds_label: "Birds"
   mammals_label: "Foxes and cats"
   posters_heading: "Printable A4 posters"
+  atlas:
+    heading: "Where the guides come from"
+    intro: "Each guide is written for one place. Choose a city on the map to see its posters and field guides."
+    map_label: "Map from Kazakhstan to Japan with Astana, Sapporo and Okinawa marked"
+    credit: "Map outlines: Natural Earth (public domain)"
+    posters: "A4 posters (PDF)"
+    guides: "Online field guides"
+    no_poster: "No printable poster yet. The online guides cover Okinawa’s birds and reefs."
+    places:
+      astana: { name: "Astana", region: "Kazakhstan", note: "Steppe city with long, cold winters" }
+      sapporo: { name: "Sapporo", region: "Hokkaido, Japan", note: "Snowy city between the mountains and the sea" }
+      okinawa: { name: "Okinawa", region: "Ryukyu Islands, Japan", note: "Subtropical islands and coral reefs" }
   lesson_nav:
     roc: "Interactive ROC curve"
     sensitivity: "Sensitivity"
@@ -156,6 +168,18 @@ ja:
   birds_label: "鳥"
   mammals_label: "キツネと猫"
   posters_heading: "印刷用A4ポスター"
+  atlas:
+    heading: "ガイドの舞台"
+    intro: "どのガイドも一つの土地のために作りました。地図の都市を選ぶと、その土地のポスターとフィールドガイドが見られます。"
+    map_label: "カザフスタンから日本までの地図。アスタナ、札幌、沖縄に印"
+    credit: "地図の輪郭：Natural Earth（パブリックドメイン）"
+    posters: "A4ポスター（PDF）"
+    guides: "オンラインのフィールドガイド"
+    no_poster: "印刷用ポスターはまだありません。沖縄の鳥とサンゴ礁はオンラインのガイドで紹介しています。"
+    places:
+      astana: { name: "アスタナ", region: "カザフスタン", note: "冬が長く厳しいステップの都市" }
+      sapporo: { name: "札幌", region: "日本・北海道", note: "山と海にはさまれた雪の街" }
+      okinawa: { name: "沖縄", region: "日本・琉球列島", note: "亜熱帯の島々とサンゴ礁" }
   lesson_nav:
     roc: "ROC曲線を操作する"
     sensitivity: "感度"
@@ -260,6 +284,18 @@ ru:
   birds_label: "Птицы"
   mammals_label: "Лисы и кошки"
   posters_heading: "Плакаты для печати на A4"
+  atlas:
+    heading: "Откуда эти путеводители"
+    intro: "Каждый путеводитель написан для одного места. Выберите город на карте, чтобы увидеть его плакаты и путеводители."
+    map_label: "Карта от Казахстана до Японии с отметками Астаны, Саппоро и Окинавы"
+    credit: "Контуры карты: Natural Earth (общественное достояние)"
+    posters: "Плакаты A4 (PDF)"
+    guides: "Онлайн-путеводители"
+    no_poster: "Плаката для печати пока нет. Птицы и рифы Окинавы описаны в онлайн-путеводителях."
+    places:
+      astana: { name: "Астана", region: "Казахстан", note: "Степной город с долгой холодной зимой" }
+      sapporo: { name: "Саппоро", region: "Хоккайдо, Япония", note: "Снежный город между горами и морем" }
+      okinawa: { name: "Окинава", region: "острова Рюкю, Япония", note: "Субтропические острова и коралловые рифы" }
   lesson_nav:
     roc: "Интерактивная ROC-кривая"
     sensitivity: "Чувствительность"
@@ -364,6 +400,18 @@ kk:
   birds_label: "Құстар"
   mammals_label: "Түлкілер мен мысықтар"
   posters_heading: "Басып шығаруға арналған A4 постерлері"
+  atlas:
+    heading: "Нұсқаулықтар қай жерден"
+    intro: "Әр нұсқаулық бір жерге арналған. Сол жердің постерлері мен нұсқаулықтарын көру үшін картадан қаланы таңдаңыз."
+    map_label: "Қазақстаннан Жапонияға дейінгі карта, Астана, Саппоро және Окинава белгіленген"
+    credit: "Карта контурлары: Natural Earth (қоғамдық игілік)"
+    posters: "A4 постерлері (PDF)"
+    guides: "Онлайн далалық нұсқаулықтар"
+    no_poster: "Басып шығаруға арналған постер әзірге жоқ. Окинаваның құстары мен рифтері онлайн нұсқаулықтарда."
+    places:
+      astana: { name: "Астана", region: "Қазақстан", note: "Қысы ұзақ әрі суық дала қаласы" }
+      sapporo: { name: "Саппоро", region: "Хоккайдо, Жапония", note: "Тау мен теңіз арасындағы қарлы қала" }
+      okinawa: { name: "Окинава", region: "Рюкю аралдары, Жапония", note: "Субтропиктік аралдар мен маржан рифтері" }
   lesson_nav:
     roc: "Интерактивті ROC қисығы"
     sensitivity: "Сезімталдық"

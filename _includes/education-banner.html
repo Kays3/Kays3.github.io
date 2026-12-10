@@ -53,22 +53,5 @@
       </div>
     {% endfor %}
   </div>
-{% unless page.topic %}
-  <h2>{{ copy.posters_heading }}</h2>
-  <div class="catalog-grid">
-    {% for item in site.data.education.resources %}
-      {% if item.topic == 'birds' or item.topic == 'mammals' %}
-        {% assign lesson = copy[item.key] %}
-        {% for url in item.links limit:2 %}
-          {% assign filename = url | split: '/' | last | replace: '.pdf', '.jpg' %}
-          <a class="catalog-poster" href="{{ url | relative_url }}">
-            <img class="catalog-image" src="{{ '/images/education/posters/' | append: filename | relative_url }}" alt="" loading="lazy">
-            <strong>{% if item.topic == 'birds' %}{{ copy.birds_label }}{% else %}{{ copy.mammals_label }}{% endif %}</strong>
-            <span>{{ lesson.links[forloop.index0] }}</span>
-          </a>
-        {% endfor %}
-      {% endif %}
-    {% endfor %}
-  </div>
-{% endunless %}
+{% unless page.topic %}{% include guide-atlas.html %}{% endunless %}
 </div>
