@@ -149,3 +149,13 @@ Unfortunately, one logistical issue with a template theme like Academic Pages th
 [![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
 [![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
 </div>
+
+## Switching back to an older version
+
+The tag `classic-2026-12-09` marks the site before the Ryukyu restyle and the open-access artwork (December 2026).
+
+- **Style only.** Delete the line `@import "ryukyu";` at the end of `assets/css/main.scss`. The site returns to the classic colours, fonts and decoration and keeps the new content.
+- **Whole site.** Revert the two merge commits: `git revert -m 1 <open-access-art merge>` and `git revert -m 1 <Ryukyu merge>`. Find them with `git log --merges --oneline`.
+- **Look without changing anything.** Run `git checkout classic-2026-12-09`, then build as usual.
+
+The branches `ryukyu-restyle` and `open-access-art` stay on GitHub for reference.
