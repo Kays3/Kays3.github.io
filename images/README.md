@@ -46,4 +46,4 @@ The editorial background at `writing/selected-writing-art.webp` was created with
 
 ## Photographs of people and sensitive material
 
-On 2026-12-09 all photographs of people, the referee contacts and the case-report patient image were removed from this repository and from its git history. They are kept in the private repository `Kays3/private-archive` and shown only on the password-protected page `/private/`, an encrypted file built there (see that repository's README). Do not add photographs of people, patient images or third-party contact details to this repository; add them to the private archive instead.
+On 2026-12-09 all photographs of people, the referee contacts and the case-report patient image were removed from this repository and from its git history. They are kept in the private repository `Kays3/private-archive` and are not published on this site. Do not add photographs of people, patient images or third-party contact details to this repository; add them to the private archive instead.
