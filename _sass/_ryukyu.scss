@@ -1,4 +1,4 @@
-/* Okinawa restyle.
+/* Ryukyu restyle.
    Loaded last from assets/css/main.scss, so it overrides the earlier palette and components.
    Palette: white coral sand, Ryukyu indigo, Kerama deep-sea blue, red roof tile (akagawara),
    fukugi green, bingata yellow and lagoon turquoise. Motifs: the minsa "five-and-four" weave
@@ -7,9 +7,9 @@
 
 /* Minsa "five-and-four" weave (five squares, a gap, four squares, a gap) and a shoreline wave.
    Kept as Sass variables: the Ruby Sass used by GitHub Pages cannot parse url() in custom properties. */
-$ok-minsa: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='8'%3E%3Cg fill='%23000'%3E%3Crect x='1' y='1' width='6' height='6'/%3E%3Crect x='9' y='1' width='6' height='6'/%3E%3Crect x='17' y='1' width='6' height='6'/%3E%3Crect x='25' y='1' width='6' height='6'/%3E%3Crect x='33' y='1' width='6' height='6'/%3E%3Crect x='49' y='1' width='6' height='6'/%3E%3Crect x='57' y='1' width='6' height='6'/%3E%3Crect x='65' y='1' width='6' height='6'/%3E%3Crect x='73' y='1' width='6' height='6'/%3E%3C/g%3E%3C/svg%3E");
-$ok-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='14' viewBox='0 0 120 14'%3E%3Cpath d='M0 0H120V7C105 14 90 14 75 7S45 0 30 7 15 14 0 7Z' fill='%23000'/%3E%3C/svg%3E");
-$ok-wave-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='14' viewBox='0 0 120 14'%3E%3Cpath d='M0 14H120V7C105 0 90 0 75 7S45 14 30 7 15 0 0 7Z' fill='%23000'/%3E%3C/svg%3E");
+$ry-minsa: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='8'%3E%3Cg fill='%23000'%3E%3Crect x='1' y='1' width='6' height='6'/%3E%3Crect x='9' y='1' width='6' height='6'/%3E%3Crect x='17' y='1' width='6' height='6'/%3E%3Crect x='25' y='1' width='6' height='6'/%3E%3Crect x='33' y='1' width='6' height='6'/%3E%3Crect x='49' y='1' width='6' height='6'/%3E%3Crect x='57' y='1' width='6' height='6'/%3E%3Crect x='65' y='1' width='6' height='6'/%3E%3Crect x='73' y='1' width='6' height='6'/%3E%3C/g%3E%3C/svg%3E");
+$ry-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='14' viewBox='0 0 120 14'%3E%3Cpath d='M0 0H120V7C105 14 90 14 75 7S45 0 30 7 15 14 0 7Z' fill='%23000'/%3E%3C/svg%3E");
+$ry-wave-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='14' viewBox='0 0 120 14'%3E%3Cpath d='M0 14H120V7C105 0 90 0 75 7S45 14 30 7 15 0 0 7Z' fill='%23000'/%3E%3C/svg%3E");
 
 :root {
   --kd-paper: #f7f3ea;
@@ -36,15 +36,15 @@ $ok-wave-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' w
   --kd-sans: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
   --kd-serif: "M PLUS Rounded 1c", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
-  --ok-lagoon: #2bb3b1;
-  --ok-yellow: #f2c14e;
-  --ok-tile: #b0381f;
-  --ok-band: var(--kd-nav);
-  --ok-footer: #0f2740;
-  --ok-radius: 16px;
-  --ok-radius-sm: 10px;
+  --ry-lagoon: #2bb3b1;
+  --ry-yellow: #f2c14e;
+  --ry-tile: #b0381f;
+  --ry-band: var(--kd-nav);
+  --ry-footer: #0f2740;
+  --ry-radius: 16px;
+  --ry-radius-sm: 10px;
 
-  --global-footer-bg-color: var(--ok-footer);
+  --global-footer-bg-color: var(--ry-footer);
   --global-footer-text-color: #e6eef2;
   --global-code-background-color: #eef3f2;
 
@@ -70,8 +70,8 @@ html[data-theme="dark"] {
   --kd-family-soft: #16302a;
   --kd-brass: #f0c24b;
   --kd-glow: 0 14px 34px rgba(0, 0, 0, 0.45);
-  --ok-band: #2bb3b1;
-  --ok-footer: #08131f;
+  --ry-band: #2bb3b1;
+  --ry-footer: #08131f;
   --global-code-background-color: #13283b;
 }
 
@@ -107,13 +107,13 @@ h1, h2, h3, h4, .page__title, .author__name,
   content: "";
   display: block;
   height: 8px;
-  background-color: var(--ok-band);
-  -webkit-mask: $ok-minsa 0 0 / 96px 8px repeat-x;
-  mask: $ok-minsa 0 0 / 96px 8px repeat-x;
+  background-color: var(--ry-band);
+  -webkit-mask: $ry-minsa 0 0 / 96px 8px repeat-x;
+  mask: $ry-minsa 0 0 / 96px 8px repeat-x;
 }
 .page__title::after { width: min(18rem, 60%); margin-top: 0.5em; background-color: var(--kd-coral); }
 .eyebrow { color: var(--kd-coral); font-weight: 800; letter-spacing: 0.18em; }
-.eyebrow::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; margin-right: 0.55em; border-radius: 50%; background: var(--ok-lagoon); vertical-align: 0.08em; }
+.eyebrow::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; margin-right: 0.55em; border-radius: 50%; background: var(--ry-lagoon); vertical-align: 0.08em; }
 /* Headings that the earlier styles set in Georgia. */
 .reading-study h3, .current-te-question h3, .island-pair h3, .island-education h3,
 .island-education .island-heading, .education-banner h2, .topic-row--wide h3 {
@@ -125,26 +125,26 @@ h1, h2, h3, h4, .page__title, .author__name,
 
 /* Navigation: Ryukyu indigo bar with a bingata-yellow marker and a woven band beneath. */
 .masthead { background: var(--kd-nav); border-bottom: 0; box-shadow: 0 6px 18px rgba(10, 30, 50, 0.18); position: relative; }
-.masthead::after { content: ""; position: absolute; left: 0; right: 0; bottom: -8px; height: 8px; background-color: var(--ok-tile); -webkit-mask: $ok-minsa 0 0 / 96px 8px repeat-x; mask: $ok-minsa 0 0 / 96px 8px repeat-x; pointer-events: none; }
+.masthead::after { content: ""; position: absolute; left: 0; right: 0; bottom: -8px; height: 8px; background-color: var(--ry-tile); -webkit-mask: $ry-minsa 0 0 / 96px 8px repeat-x; mask: $ry-minsa 0 0 / 96px 8px repeat-x; pointer-events: none; }
 .greedy-nav a { font-family: var(--kd-sans); font-weight: 800; letter-spacing: 0.12em; }
-.greedy-nav .visible-links a::before, .greedy-nav .visible-links a:before { background: var(--ok-yellow); height: 3px; border-radius: 3px; }
-.masthead__menu-item.selected a { border-bottom: 3px solid var(--ok-yellow); }
-.greedy-nav .hidden-links { border-radius: var(--ok-radius-sm); box-shadow: var(--kd-glow); }
+.greedy-nav .visible-links a::before, .greedy-nav .visible-links a:before { background: var(--ry-yellow); height: 3px; border-radius: 3px; }
+.masthead__menu-item.selected a { border-bottom: 3px solid var(--ry-yellow); }
+.greedy-nav .hidden-links { border-radius: var(--ry-radius-sm); box-shadow: var(--kd-glow); }
 .theme-switch { font-family: var(--kd-sans); font-weight: 800; }
 .theme-switch[aria-checked="true"] .theme-switch__track { background: rgba(43, 179, 177, 0.55); }
 
 /* Language switcher: a soft lagoon pill for the current language. */
 .language-switcher { background: var(--kd-surface); }
 .language-switcher a { border-radius: 12px; }
-.language-switcher a[aria-current="page"] { background: rgba(43, 179, 177, 0.18); border-color: var(--ok-lagoon); }
+.language-switcher a[aria-current="page"] { background: rgba(43, 179, 177, 0.18); border-color: var(--ry-lagoon); }
 
 /* Banners: rounded art with a shoreline wave along the bottom edge, and a woven band under the title. */
 .site-banner { border-bottom: 0; }
 .site-banner::after { margin-top: 0.2rem; }
 .site-banner__art, .site-banner__plates {
-  border-radius: var(--ok-radius) var(--ok-radius) 0 0;
-  -webkit-mask: $ok-wave bottom left / 120px 14px repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - 13px) no-repeat;
-  mask: $ok-wave bottom left / 120px 14px repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - 13px) no-repeat;
+  border-radius: var(--ry-radius) var(--ry-radius) 0 0;
+  -webkit-mask: $ry-wave bottom left / 120px 14px repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - 13px) no-repeat;
+  mask: $ry-wave bottom left / 120px 14px repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - 13px) no-repeat;
 }
 .site-banner__title { font-weight: 800; }
 
@@ -153,7 +153,7 @@ h1, h2, h3, h4, .page__title, .author__name,
 .reading-section::before { width: 7.5rem; margin-bottom: 2.4rem; background-color: var(--kd-line); }
 /* Only between consecutive sections; a section that opens a numbered row already has that row's rule. */
 .reading-section:first-child::before { display: none; }
-html[data-theme="dark"] .reading-section::before { background-color: var(--ok-band); opacity: 0.6; }
+html[data-theme="dark"] .reading-section::before { background-color: var(--ry-band); opacity: 0.6; }
 .section-heading, .topic-stack, .section-index { border-color: var(--kd-line); }
 
 /* Cards: white coral, rounded, lifted, with a lagoon edge on top. */
@@ -161,11 +161,11 @@ html[data-theme="dark"] .reading-section::before { background-color: var(--ok-ba
 .about-story__card, .people-card, .education-tile, .lesson-cards > *, .catalog-poster {
   background: var(--kd-surface);
   border: 1px solid var(--kd-line);
-  border-radius: var(--ok-radius);
+  border-radius: var(--ry-radius);
   box-shadow: var(--kd-glow);
 }
 .interest-card, .project-card, .passion-card, .about-focus__card, .reading-next, .people-card {
-  border-top: 4px solid var(--ok-lagoon);
+  border-top: 4px solid var(--ry-lagoon);
 }
 .passion-card--pathology { border-top-color: var(--kd-pathology); }
 .passion-card--family { border-top-color: var(--kd-family); }
@@ -179,10 +179,10 @@ html[data-theme="dark"] .reading-section::before { background-color: var(--ok-ba
 .project-card, .people-card { transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease; }
 .project-card__media img, .research-photo-grid img, .reading-study img, .writing-collage img,
 .reef-art img, .about-story__card img, .education-tile img {
-  border-radius: var(--ok-radius-sm);
+  border-radius: var(--ry-radius-sm);
 }
-.reading-cats .cat-animation { border-radius: var(--ok-radius); box-shadow: var(--kd-glow); }
-.cv-photo { border-color: var(--ok-lagoon); box-shadow: 0 0 0 5px var(--kd-sand); }
+.reading-cats .cat-animation { border-radius: var(--ry-radius); box-shadow: var(--kd-glow); }
+.cv-photo { border-color: var(--ry-lagoon); box-shadow: 0 0 0 5px var(--kd-sand); }
 
 /* Buttons and tags: pill shapes. */
 .page__content .about-button {
@@ -200,14 +200,14 @@ html[data-theme="dark"] .page__content .about-button--primary:hover { color: var
 .reading-paths b { color: var(--kd-coral); }
 
 /* Quotes, tables, rules. */
-.page__content blockquote { border-left: 4px solid var(--ok-lagoon); border-radius: 0 var(--ok-radius-sm) var(--ok-radius-sm) 0; background: var(--kd-surface); }
+.page__content blockquote { border-left: 4px solid var(--ry-lagoon); border-radius: 0 var(--ry-radius-sm) var(--ry-radius-sm) 0; background: var(--kd-surface); }
 .page__content th { background: var(--kd-sand); }
-.page__content hr { border: 0; height: 8px; background-color: var(--kd-line); -webkit-mask: $ok-minsa center / 96px 8px repeat-x; mask: $ok-minsa center / 96px 8px repeat-x; }
+.page__content hr { border: 0; height: 8px; background-color: var(--kd-line); -webkit-mask: $ry-minsa center / 96px 8px repeat-x; mask: $ry-minsa center / 96px 8px repeat-x; }
 .field-quote { color: var(--kd-ocean-deep); font-family: var(--kd-serif); font-weight: 500; }
 
 /* Footer: deep sea under a wave, with a woven band at the shoreline. */
 .page__footer {
-  background: var(--ok-footer);
+  background: var(--ry-footer);
   border-top: 0;
   position: relative;
   margin-top: 4rem;
@@ -215,21 +215,21 @@ html[data-theme="dark"] .page__content .about-button--primary:hover { color: var
 .page__footer::before {
   content: "";
   position: absolute; left: 0; right: 0; top: -13px; height: 14px;
-  background-color: var(--ok-footer);
-  -webkit-mask: $ok-wave-up bottom left / 120px 14px repeat-x;
-  mask: $ok-wave-up bottom left / 120px 14px repeat-x;
+  background-color: var(--ry-footer);
+  -webkit-mask: $ry-wave-up bottom left / 120px 14px repeat-x;
+  mask: $ry-wave-up bottom left / 120px 14px repeat-x;
 }
 .page__footer a { color: #ffd879; }
 .page__footer a:hover { color: #ffffff; }
 
 /* Loader: a bingata sun. */
-.solar__sun { fill: var(--ok-yellow); }
-.solar__planet--2 { fill: var(--ok-lagoon); }
-.solar__planet--3 { fill: var(--ok-tile); }
+.solar__sun { fill: var(--ry-yellow); }
+.solar__planet--2 { fill: var(--ry-lagoon); }
+.solar__planet--3 { fill: var(--ry-tile); }
 
 /* Keyboard focus stays visible. */
 a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--kd-focus); outline-offset: 3px; border-radius: 4px; }
-.masthead a:focus-visible, .page__footer a:focus-visible { outline-color: var(--ok-yellow); }
+.masthead a:focus-visible, .page__footer a:focus-visible { outline-color: var(--ry-yellow); }
 
 @media (prefers-reduced-motion: reduce) {
   .project-card, .people-card, .interest-card { transition: none; }
