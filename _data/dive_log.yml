@@ -26,10 +26,10 @@ photos:
     width: 1400
     height: 1050
     caption:
-      en: "Sea turtle on the reef, Aka Island, Kerama Islands National Park"
-      ja: "サンゴ礁のウミガメ、阿嘉島（慶良間諸島国立公園）"
-      ru: "Морская черепаха на рифе, остров Ака, национальный парк Керама"
-      kk: "Рифтегі теңіз тасбақасы, Ака аралы, Керама ұлттық паркі"
+      en: "Sea turtle on the reef at Seragaki, Onna, by Okashigoten Onna"
+      ja: "サンゴ礁のウミガメ、恩納村瀬良垣（御菓子御殿 恩納店の前の海）"
+      ru: "Морская черепаха на рифе у Сэрагаки, Онна (рядом с Окасиготэн Онна)"
+      kk: "Сэрагакидегі рифте теңіз тасбақасы, Онна (Окасиготэн Онна маңы)"
   - file: research/marine/entacmaea-tomato-clownfish.webp
     width: 1920
     height: 1440
@@ -50,7 +50,7 @@ photos:
     width: 4000
     height: 3000
     caption:
-      en: "Blue sea star on the reef floor"
-      ja: "サンゴ礁の海底のアオヒトデ"
-      ru: "Синяя морская звезда на дне рифа"
-      kk: "Риф түбіндегі көк теңіз жұлдызы"
+      en: "Blue sea star on the reef floor, with a green sea turtle, Nishibama reef, Aka Island"
+      ja: "阿嘉島ニシバマのサンゴ礁の海底のアオヒトデとアオウミガメ"
+      ru: "Синяя морская звезда на дне рифа и зелёная черепаха, риф Нисибама, остров Ака"
+      kk: "Риф түбіндегі көк теңіз жұлдызы мен жасыл тасбақа, Нисибама рифі, Ака аралы"
