@@ -1,0 +1,87 @@
+{% comment %}
+  Printable posters and field guides grouped by place, with an illustrated map.
+  Called from education-banner.html with copy (the language block of _data/education.yml) and hub (the education page URL).
+  Land outlines: _includes/guide-map-land.svg, projected from Natural Earth 1:50m countries (public domain).
+{% endcomment %}
+{% assign atlas = copy.atlas %}
+{% assign birds = site.data.education.resources | where: 'key', 'winter-birds' | first %}
+{% assign mammals = site.data.education.resources | where: 'key', 'winter-mammals' | first %}
+{% capture birds_route %}{{ hub }}birds/{% endcapture %}
+{% capture mammals_route %}{{ hub }}mammals/{% endcapture %}
+{% capture marine_route %}{{ hub }}marine-life/{% endcapture %}
+{% assign birds_guide = site.pages | where: 'url', birds_route | first %}
+{% assign mammals_guide = site.pages | where: 'url', mammals_route | first %}
+{% assign marine_guide = site.pages | where: 'url', marine_route | first %}
+<section class="guide-atlas" aria-labelledby="guide-atlas-heading">
+  <h2 id="guide-atlas-heading">{{ copy.posters_heading }} · {{ atlas.heading }}</h2>
+  <p class="guide-atlas__intro">{{ atlas.intro }}</p>
+  <figure class="guide-map">
+    <svg viewBox="0 0 720 370" role="img" aria-label="{{ atlas.map_label }}">
+      <defs>
+        <pattern id="guide-map-waves" width="28" height="14" patternUnits="userSpaceOnUse">
+          <path d="M0 14a14 14 0 0 1 28 0M7 14a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1"/>
+        </pattern>
+      </defs>
+      <rect class="guide-map__sea" width="720" height="370"/>
+      <rect class="guide-map__waves" width="720" height="370" fill="url(#guide-map-waves)"/>
+      {% include guide-map-land.svg %}
+      <path class="guide-map__route" d="M118 59C330 20 560 60 654 139M654 139C640 220 600 270 549 308"/>
+      {% assign pins = 'astana:118:59:start,sapporo:654:139:end,okinawa:549:308:end' | split: ',' %}
+      {% for pin in pins %}
+        {% assign p = pin | split: ':' %}
+        {% assign pkey = p[0] %}{% assign place = atlas.places[pkey] %}
+        <a class="guide-map__pin" href="#place-{{ p[0] }}">
+          <circle cx="{{ p[1] }}" cy="{{ p[2] }}" r="13"/>
+          <text class="guide-map__num" x="{{ p[1] }}" y="{{ p[2] | plus: 5 }}">{{ forloop.index }}</text>
+          <text class="guide-map__label" x="{% if p[3] == 'end' %}{{ p[1] | minus: 20 }}{% else %}{{ p[1] | plus: 20 }}{% endif %}" y="{{ p[2] | plus: 6 }}" text-anchor="{{ p[3] }}">{{ place.name }}</text>
+        </a>
+      {% endfor %}
+    </svg>
+    <figcaption>{{ atlas.credit }}</figcaption>
+  </figure>
+  <div class="guide-places">
+    {% assign keys = 'astana,sapporo,okinawa' | split: ',' %}
+    {% for key in keys %}
+      {% assign place = atlas.places[key] %}
+      <article class="guide-place" id="place-{{ key }}">
+        <header>
+          <span class="guide-place__num" aria-hidden="true">{{ forloop.index }}</span>
+          <div><h3>{{ place.name }}</h3><p>{{ place.region }} · {{ place.note }}</p></div>
+        </header>
+        {% if key == 'okinawa' %}
+          <div class="guide-place__prints">
+            <a class="guide-place__print" href="{{ birds_route | append: '#okinawa' | relative_url }}">
+              <img src="{{ '/images/education/okinawa-birds-watercolor.webp' | relative_url }}" alt="" loading="lazy">
+              <span>{{ birds_guide.title }}</span>
+            </a>
+            <a class="guide-place__print" href="{{ marine_route | relative_url }}">
+              <img src="{{ '/images/education/reef-fish-print.webp' | relative_url }}" alt="" loading="lazy">
+              <span>{{ marine_guide.title }}</span>
+            </a>
+          </div>
+          <p class="guide-place__note">{{ atlas.no_poster }}</p>
+        {% else %}
+          {% if key == 'astana' %}{% assign i = 0 %}{% else %}{% assign i = 1 %}{% endif %}
+          <p class="guide-place__kicker">{{ atlas.posters }}</p>
+          <div class="guide-place__prints">
+            {% for item in (1..2) %}
+              {% if item == 1 %}{% assign res = birds %}{% assign topic = copy.birds_label %}{% else %}{% assign res = mammals %}{% assign topic = copy.mammals_label %}{% endif %}
+              {% assign url = res.links[i] %}
+              {% assign filename = url | split: '/' | last | replace: '.pdf', '.jpg' %}
+              {% assign lesson = copy[res.key] %}
+              <a class="guide-place__print guide-place__print--poster" href="{{ url | relative_url }}">
+                <img src="{{ '/images/education/posters/' | append: filename | relative_url }}" alt="" loading="lazy">
+                <span><strong>{{ topic }}</strong> {{ lesson.links[i] | split: '·' | last | strip }}</span>
+              </a>
+            {% endfor %}
+          </div>
+          <p class="guide-place__kicker">{{ atlas.guides }}</p>
+          <ul class="guide-place__links">
+            <li><a href="{{ birds_route | append: '#' | append: key | relative_url }}">{{ birds_guide.title }}</a></li>
+            <li><a href="{{ mammals_route | append: '#' | append: key | relative_url }}">{{ mammals_guide.title }}</a></li>
+          </ul>
+        {% endif %}
+      </article>
+    {% endfor %}
+  </div>
+</section>
