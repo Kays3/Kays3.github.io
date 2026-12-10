@@ -60,3 +60,27 @@
 /* Recruitment note for the H. pylori study. */
 .recruit-note { padding: .45rem .75rem; border-left: 4px solid var(--kd-coral); background: var(--kd-surface); border-radius: 0 6px 6px 0; font-size: .92rem; }
 .recruit-note strong { color: var(--kd-coral); }
+
+/* Publications: open-access art on the reading cards (English) and a five-work strip (translations). */
+html .reading-paths > a { display: grid; grid-template-columns: 6.5rem minmax(0, 1fr); column-gap: 1.1rem; align-content: start; }
+html .reading-paths > a > :not(.reading-paths__art):not(b) { grid-column: 2; }
+html .reading-paths__art {
+  grid-column: 1; grid-row: 1 / span 3; width: 6.5rem; height: 8rem; margin: 0;
+  object-fit: cover; border: 1px solid var(--kd-line); border-radius: 6px; background: var(--kd-sand);
+  transition: transform 160ms ease;
+}
+html .reading-paths > a:hover .reading-paths__art { transform: rotate(-1.5deg) scale(1.03); }
+.reading-paths__credit { margin-top: 1rem; font-size: .8rem; color: var(--kd-muted); }
+
+.publication-art { margin: 2rem 0; }
+.publication-art__grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1rem; }
+.publication-art .open-art { margin: 0; max-width: none; display: flex; flex-direction: column; justify-content: flex-start; align-self: start; }
+.publication-art .open-art img { aspect-ratio: 3 / 4; width: 100%; object-fit: cover; border-radius: 6px; border: 1px solid var(--kd-line); }
+.publication-art figcaption { font-size: .78rem; line-height: 1.4; }
+@media (max-width: 64em) { .publication-art__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 40em) {
+  .publication-art__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  html .reading-paths > a { grid-template-columns: 4.5rem minmax(0, 1fr); }
+  html .reading-paths__art { width: 4.5rem; height: 6rem; }
+}
+@media (prefers-reduced-motion: reduce) { html .reading-paths > a:hover .reading-paths__art { transform: none; } }

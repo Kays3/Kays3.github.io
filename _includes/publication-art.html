@@ -1,0 +1,15 @@
+{% comment %} Five open-access works, one for each line of research, for the translated Publications pages. {% endcomment %}
+{% assign pa_lang = page.lang | default: 'en' %}
+{% case pa_lang %}
+  {% when 'ja' %}{% assign pa_heading = '五つの研究と五つの作品' %}
+  {% when 'ru' %}{% assign pa_heading = 'Пять направлений, пять работ' %}
+  {% when 'kk' %}{% assign pa_heading = 'Бес бағыт, бес туынды' %}
+  {% else %}{% assign pa_heading = 'Five lines of research, five works' %}
+{% endcase %}
+<section class="publication-art" aria-label="{{ pa_heading }}">
+  <h2>{{ pa_heading }}</h2>
+  <div class="publication-art__grid">
+    {% assign pa_keys = 'h-pylori-print,fildes-doctor,jomon-dogu,haeckel-actiniae,cajal-retina' | split: ',' %}
+    {% for key in pa_keys %}{% include open-art.html key=key %}{% endfor %}
+  </div>
+</section>

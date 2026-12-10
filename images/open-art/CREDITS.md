@@ -11,6 +11,8 @@ These images replace the AI-generated artwork on the home page and illustrate th
 | `haeckel-discoidea.webp` | Discoidea, *Kunstformen der Natur* | Ernst Haeckel, 1904 | [Commons](https://commons.wikimedia.org/wiki/File:Haeckel_Discoidea.jpg) | Public domain | Resized |
 | `darwin-tree-1837.webp` | "I think" tree, Notebook B | Charles Darwin, 1837 | [Commons](https://commons.wikimedia.org/wiki/File:Darwin_Tree_1837.png) | Public domain | Resized |
 | `flemming-mitosis-plate.webp` | Plate IIIb, *Zellsubstanz, Kern und Zelltheilung* | Walther Flemming, 1882; scan by Wellcome Collection | [Commons](https://commons.wikimedia.org/wiki/File:Zellsubstanz,_Kern_und_Zelltheilung_Wellcome_L0060921.jpg) | CC BY 4.0 (Wellcome Collection) | Right-hand page cropped from the book spread |
+| `fildes-the-doctor.webp` | *The Doctor* | Luke Fildes, 1891; Tate Britain | [Commons](https://commons.wikimedia.org/wiki/File:The_Doctor_Luke_Fildes_crop.jpg) | Public domain (the painter died in 1927) | Resized |
+| `jomon-dogu.webp` | Dogū figurine, Final Jōmon period | Unknown artist, Japan, c. 1000–400 BCE; The Metropolitan Museum of Art, 1975.268.191 | [Commons](https://commons.wikimedia.org/wiki/File:Dog%C5%AB_Figurine_Final_J%C5%8Dmon_Period.jpg) | CC0 | Resized |
 
 ## *H. pylori* stencil print
 
@@ -22,3 +24,7 @@ These images replace the AI-generated artwork on the home page and illustrate th
 The wavy blue lines stand for the mucus layer. The bacteria are drawn far larger than the tissue; the caption says so. New contributions are offered under CC BY 4.0, to the extent that rights exist.
 
 A file on Commons named `Hpylori.jpg` was considered and rejected: its description identifies it as *"Flexispira rappini"*, not *H. pylori*.
+
+## Publications banner
+
+`publications-screen.webp` (2000 × 747) was composed for this site on 10 December 2026 with a Python script (Pillow), without AI image generation. Five works stand side by side like the panels of a folding screen, one for each reading path on the Publications page: the *H. pylori* print (infection), Fildes's *The Doctor* (clinical medicine), the Jōmon dogū (ancient genomes), Haeckel's *Actiniae* (the reef thesis) and Cajal's retina (neuroscience). Each panel is a crop of the file listed above, framed in indigo on a washi-coloured ground. It replaces `papers/publications-journey-banner.jpg`, which stays in the repository. New contributions are offered under CC BY 4.0, to the extent that rights exist.
