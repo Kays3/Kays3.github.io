@@ -9,11 +9,12 @@ en:
   sim_title: "Zebrafish retina simulation from neurodune"
   sim_open: "Open full screen"
   sim_worm: "C. elegans connectome replay"
-  sim_note: "Synthetic wiring and activity; parameters are not yet fitted to recordings. Poster: Cajal, 1901."
+  sim_note: "Synthetic wiring and activity; parameters are not yet fitted to recordings."
   art: "AI-generated project illustration"
   art_alt: "Illustration of H. pylori on the gastric lining."
   place: Kazakhstan and Central Asia
   summary: In Almaty, 86 of 150 patients in the study had a positive culture. Of those 86 isolates, 29 were resistant to clarithromycin.
+  recruit: "Patient recruitment continues in 2026–2027."
   education: Compare the birds of Sapporo, Astana and Okinawa, explore the fox and cat guides, or examine reef fish and sea anemones. The Education collection also includes cell maps and clinical reasoning exercises.
 ja:
   neuro: "神経科学"
@@ -26,11 +27,12 @@ ja:
   sim_title: "neurodune のゼブラフィッシュ網膜シミュレーション"
   sim_open: "全画面で開く"
   sim_worm: "線虫 C. elegans のコネクトーム再生"
-  sim_note: "配線と活動は合成したもので、パラメータはまだ実測データに合わせていません。背景画像：カハール（1901年）。"
+  sim_note: "配線と活動は合成したもので、パラメータはまだ実測データに合わせていません。"
   art: "AIで生成した研究イラスト"
   art_alt: "胃粘膜とピロリ菌のイラスト。"
   place: カザフスタンと中央アジア
   summary: アルマトイの研究では患者150人中86人が培養陽性で、分離した86株のうち29株がクラリスロマイシン耐性を示しました。
+  recruit: "患者募集は2026〜2027年も続いています。"
   education: 札幌・アスタナ・沖縄の鳥を見比べ、キツネや猫、サンゴ礁の魚やイソギンチャクについて学べます。細胞マップや臨床判断の演習もあります。
 ru:
   neuro: "Нейронаука"
@@ -43,11 +45,12 @@ ru:
   sim_title: "Симуляция сетчатки данио-рерио из neurodune"
   sim_open: "Открыть на весь экран"
   sim_worm: "Коннектом C. elegans"
-  sim_note: "Связи и активность синтетические; параметры ещё не подогнаны к записям. Фон: рисунок Кахаля, 1901."
+  sim_note: "Связи и активность синтетические; параметры ещё не подогнаны к записям."
   art: "Иллюстрация проекта создана с помощью ИИ"
   art_alt: "Иллюстрация H. pylori на слизистой желудка."
   place: Казахстан и Центральная Азия
   summary: В алматинском исследовании культура была положительной у 86 из 150 пациентов. Из 86 изолятов 29 оказались устойчивыми к кларитромицину.
+  recruit: "Набор пациентов продолжается в 2026–2027 годах."
   education: Сравните птиц Саппоро, Астаны и Окинавы, познакомьтесь с лисами и кошками или изучите рифовых рыб и актиний. В коллекции также есть клеточные карты и задания по клиническому мышлению.
 kk:
   neuro: "Нейроғылым"
@@ -60,9 +63,10 @@ kk:
   sim_title: "neurodune жобасындағы данио торқабығының симуляциясы"
   sim_open: "Толық экранда ашу"
   sim_worm: "C. elegans коннектомы"
-  sim_note: "Байланыстар мен белсенділік синтетикалық; параметрлер әлі нақты жазбаларға сәйкестендірілмеген. Фон: Кахаль суреті, 1901."
+  sim_note: "Байланыстар мен белсенділік синтетикалық; параметрлер әлі нақты жазбаларға сәйкестендірілмеген."
   art: "Жасанды интеллект жасаған зерттеу суреті"
   art_alt: "Асқазанның шырышты қабатындағы H. pylori бейнесі."
   place: Қазақстан және Орталық Азия
   summary: Алматыдағы зерттеуде 150 науқастың 86-сынан бактерия өсірілді. Бөлінген 86 штамның 29-ы кларитромицинге төзімді болды.
+  recruit: "Науқастарды іріктеу 2026–2027 жылдары жалғасады."
   education: Саппоро, Астана және Окинава құстарын салыстырыңыз. Түлкі мен мысық туралы нұсқаулықтарды немесе риф балықтары мен актинияларға арналған тапсырмаларды қараңыз. Жинақта жасуша карталары мен клиникалық ойлау жаттығулары да бар.

@@ -8,6 +8,7 @@
       {% include open-art.html key="h-pylori-print" class="open-art--card" %}
       <h3><i>H. pylori</i> · {{ study.place }}</h3>
       <p>{{ study.summary }}</p>
+      <p class="recruit-note"><strong>{{ study.recruit }}</strong> <a href="{{ site.baseurl }}{% if lang != 'en' %}/{{ lang }}{% endif %}/contact/">{{ site.data.languages[lang].contact }} →</a></p>
       <div class="island-links"><a href="https://doi.org/10.3389/fmicb.2026.1747006">{{ gallery.paper }} ↗</a><a href="https://github.com/Kays3/H.pylori/tree/main/results/meta-analysis">{{ gallery.figures }} ↗</a></div>
     </article>
     <article id="neurodune">
