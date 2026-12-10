@@ -1,0 +1,31 @@
+/* Open-access artwork (_includes/open-art.html) and the home neuroscience simulation. */
+.open-art { margin: 1.25rem 0 1.75rem; max-width: 46rem; }
+.open-art img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.open-art figcaption { margin-top: .5rem; font-size: .82rem; line-height: 1.45; color: var(--kd-muted); }
+.open-art__title { display: block; color: var(--kd-ink); font-weight: 600; }
+.open-art--side img { max-height: 30rem; width: auto; max-width: 100%; }
+.island-pair .open-art--card { margin: 0; max-width: none; }
+.island-pair .open-art--card img { aspect-ratio: var(--card-art-ratio); object-fit: cover; }
+.island-pair #neurodune .open-art--card img { object-fit: contain; background: #f5e6c4; }
+.home-science-media .open-art { margin: 0; }
+.home-science-media .open-art img { aspect-ratio: 4 / 5; object-fit: contain; background: var(--kd-surface); }
+.reading-section, .topic-row > div { display: flow-root; }
+@media (min-width: 64em) {
+  .open-art--side { float: right; width: 34%; margin: .25rem 0 1.25rem 1.75rem; }
+  .open-art--side img { max-height: none; width: 100%; }
+}
+.site-banner__credit { grid-column: 1 / -1; margin: .4rem 0 0; font-size: .78rem; color: var(--kd-muted); }
+.neuro-sim { margin: 2rem 0 0; }
+.neuro-sim h3 { margin: 0 0 .4rem; }
+.neuro-sim__stage { position: relative; overflow: hidden; border-radius: 10px; border: 1px solid var(--kd-line); background: #f5e6c4; }
+.neuro-sim__stage img { display: block; width: 100%; height: auto; max-height: 26rem; object-fit: contain; opacity: .85; }
+.neuro-sim__run {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  padding: .8rem 1.4rem; border-radius: 999px; background: var(--kd-ocean); color: var(--kd-on-accent) !important;
+  font-weight: 800; text-decoration: none; box-shadow: 0 10px 24px rgba(0, 0, 0, .25); text-align: center;
+}
+.neuro-sim__run:hover, .neuro-sim__run:focus-visible { background: var(--kd-coral); }
+.neuro-sim__stage.is-running { background: #fff; }
+.neuro-sim__stage iframe { display: block; width: 100%; height: min(80vh, 46rem); border: 0; }
+.neuro-sim figcaption { margin-top: .5rem; font-size: .85rem; color: var(--kd-muted); }
+@media print { .neuro-sim__run { display: none; } }

@@ -7,4 +7,31 @@
     <a href="https://pubmed.ncbi.nlm.nih.gov/32066362/">{{ study.stroke }}</a>
     <a href="https://github.com/Kays3/geneformer-vs-brainiac/tree/main/zebrafish-brain-fm">{{ study.retina }}</a>
   </div>
+  <figure class="neuro-sim" id="neuroscience-simulation">
+    <h3>{{ study.sim_heading }}</h3>
+    <p>{{ study.sim_text }}</p>
+    <div class="neuro-sim__stage" data-src="https://kays3.github.io/neurodune/zebrafish/" data-title="{{ study.sim_title | escape }}">
+      <img src="{{ '/images/open-art/cajal-retina.webp' | relative_url }}" alt="" width="960" height="629" loading="lazy" decoding="async">
+      <a class="neuro-sim__run" href="https://kays3.github.io/neurodune/zebrafish/">▶ {{ study.sim_run }}</a>
+    </div>
+    <figcaption><a href="https://kays3.github.io/neurodune/zebrafish/">{{ study.sim_open }} ↗</a> · <a href="https://kays3.github.io/neurodune/celegans/viewer.html">{{ study.sim_worm }} ↗</a> · {{ study.sim_note }}</figcaption>
+  </figure>
+  <script>
+  (function () {
+    var stage = document.querySelector('#neuroscience-simulation .neuro-sim__stage');
+    if (!stage) { return; }
+    stage.querySelector('.neuro-sim__run').addEventListener('click', function (event) {
+      event.preventDefault();
+      var frame = document.createElement('iframe');
+      frame.src = stage.getAttribute('data-src');
+      frame.title = stage.getAttribute('data-title');
+      frame.loading = 'lazy';
+      frame.setAttribute('allow', 'fullscreen');
+      stage.innerHTML = '';
+      stage.appendChild(frame);
+      stage.classList.add('is-running');
+      frame.focus();
+    });
+  }());
+  </script>
 </section>

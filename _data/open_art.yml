@@ -1,0 +1,175 @@
+# Open-access artwork shown on the home and research pages.
+# Every entry is in the public domain, CC0, or CC BY. Sources and processing: images/open-art/CREDITS.md.
+# Rendered by _includes/open-art.html; the banner credit by _includes/section-banner.html.
+
+labels:
+  en: { pd: "Public domain", made: "Made for this site from", scale: "The bacteria are drawn far larger than the tissue." }
+  ja: { pd: "パブリックドメイン", made: "このサイトのために次の素材から制作:", scale: "細菌は組織よりもはるかに大きく描いています。" }
+  ru: { pd: "Общественное достояние", made: "Создано для сайта на основе:", scale: "Бактерии нарисованы намного крупнее ткани." }
+  kk: { pd: "Қоғамдық игілік", made: "Сайт үшін мына материалдардан жасалған:", scale: "Бактериялар тінге қарағанда әлдеқайда үлкен салынған." }
+
+hokusai-ryuto:
+  file: open-art/hokusai-ryuto-banner.webp
+  width: 2000
+  height: 666
+  artist: { en: "Katsushika Hokusai", ja: "葛飾北斎", ru: "Кацусика Хокусай", kk: "Кацусика Хокусай" }
+  date: "c. 1832"
+  title:
+    en: "Pines and Waves at Ryūtō, from Eight Views of the Ryūkyū Islands"
+    ja: "「琉球八景 龍洞松濤」"
+    ru: "«Сосны и волны у Рюто» из серии «Восемь видов островов Рюкю»"
+    kk: "«Рюто маңындағы қарағайлар мен толқындар», «Рюкю аралдарының сегіз көрінісі» сериясынан"
+  alt:
+    en: "Hokusai's woodblock print of pine-covered islets in a turquoise bay of the Ryūkyū Islands."
+    ja: "葛飾北斎の木版画。琉球の青い入り江に松の茂る小島が並びます。"
+    ru: "Гравюра Хокусая: поросшие соснами островки в бирюзовой бухте островов Рюкю."
+    kk: "Хокусайдың ағаш гравюрасы: Рюкю аралдарының көгілдір шығанағындағы қарағайлы шағын аралдар."
+  source: "https://commons.wikimedia.org/wiki/File:%E7%90%89%E7%90%83%E5%85%AB%E6%99%AF_%E9%BE%8D%E6%B4%9E%E6%9D%BE%E6%BF%A4-Pines_and_Waves_at_Ry%C5%ABt%C5%8D_(Ry%C5%ABt%C5%8D_sh%C5%8Dt%C5%8D),_from_the_series_Eight_Views_of_the_Ry%C5%ABky%C5%AB_Islands_(Ry%C5%ABky%C5%AB_hakkei)_MET_DP141128.jpg"
+  holder: "The Metropolitan Museum of Art"
+  license: CC0
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+
+hokusai-choko:
+  file: open-art/hokusai-choko.webp
+  width: 1400
+  height: 931
+  artist: { en: "Katsushika Hokusai", ja: "葛飾北斎", ru: "Кацусика Хокусай", kk: "Кацусика Хокусай" }
+  date: "c. 1832"
+  title:
+    en: "Autumn Sky at Chōkō, from Eight Views of the Ryūkyū Islands"
+    ja: "「琉球八景 長虹秋霽」"
+    ru: "«Осеннее небо над Тёко» из серии «Восемь видов островов Рюкю»"
+    kk: "«Тёко үстіндегі күзгі аспан», «Рюкю аралдарының сегіз көрінісі» сериясынан"
+  alt:
+    en: "Hokusai's woodblock print of a long stone causeway crossing a calm Ryūkyū bay, with a boat and pine-covered islands."
+    ja: "葛飾北斎の木版画。穏やかな琉球の海に長い石の道が延び、舟と松の島が見えます。"
+    ru: "Гравюра Хокусая: длинная каменная дамба пересекает спокойную бухту Рюкю, рядом лодка и острова с соснами."
+    kk: "Хокусайдың ағаш гравюрасы: Рюкюдің тыныш шығанағы арқылы ұзын тас жол өтеді, қайық пен қарағайлы аралдар көрінеді."
+  source: "https://commons.wikimedia.org/wiki/File:%E7%90%89%E7%90%83%E5%85%AB%E6%99%AF_%E9%95%B7%E8%99%B9%E7%A7%8B%E9%9C%BD-Autumn_Sky_at_Ch%C5%8Dk%C5%8D_(Ch%C5%8Dk%C5%8D_sh%C5%ABsei),_from_the_series_Eight_Views_of_the_Ry%C5%ABky%C5%AB_Islands_(Ry%C5%ABky%C5%AB_hakkei)_MET_DP141127.jpg"
+  holder: "The Metropolitan Museum of Art"
+  license: CC0
+  license_url: "https://creativecommons.org/publicdomain/zero/1.0/"
+
+h-pylori-print:
+  file: open-art/h-pylori-stencil-print.webp
+  width: 1500
+  height: 1000
+  made: true
+  scale_note: true
+  title:
+    en: "<i>H. pylori</i> over the stomach lining, a two-colour stencil print"
+    ja: "胃粘膜の上の<i>H. pylori</i>（二色の型染め風版画）"
+    ru: "<i>H. pylori</i> над слизистой желудка, двухцветный трафаретный оттиск"
+    kk: "Асқазанның шырышты қабаты үстіндегі <i>H. pylori</i>, екі түсті трафарет баспа"
+  alt:
+    en: "Two-colour print: indigo H. pylori bacteria with tufts of flagella swim in wavy mucus above vermilion gastric pits and glands."
+    ja: "二色の版画：鞭毛の束をもつ藍色のピロリ菌が、朱色の胃小窩と胃腺の上の粘液を泳いでいます。"
+    ru: "Двухцветный оттиск: синие бактерии H. pylori с пучками жгутиков плывут в волнистой слизи над красными желудочными ямками и железами."
+    kk: "Екі түсті баспа: талшықтар шоғыры бар көк H. pylori бактериялары қызыл асқазан шұңқырлары мен бездері үстіндегі толқынды шырышта жүзеді."
+  sources:
+    - text: "Henry Gray, Anatomy of the Human Body (1918), fig. 1053, stomach mucosa"
+      url: "https://commons.wikimedia.org/wiki/File:Gray1053.png"
+      license: pd
+    - text: "Yutaka Tsutsumi, Fujita Health University, electron micrograph of H. pylori"
+      url: "https://commons.wikimedia.org/wiki/File:EMpylori.jpg"
+      license: "Copyrighted free use"
+  license: "CC BY 4.0"
+  license_url: "https://creativecommons.org/licenses/by/4.0/"
+
+cajal-retina:
+  file: open-art/cajal-retina.webp
+  width: 960
+  height: 629
+  artist: { en: "Santiago Ramón y Cajal", ja: "サンティアゴ・ラモン・イ・カハール", ru: "Сантьяго Рамон-и-Кахаль", kk: "Сантьяго Рамон-и-Кахаль" }
+  date: "1901"
+  title:
+    en: "Structure of the mammalian retina"
+    ja: "哺乳類の網膜の構造"
+    ru: "Строение сетчатки млекопитающих"
+    kk: "Сүтқоректілер торқабығының құрылысы"
+  alt:
+    en: "Cajal's ink drawing of retinal layers: rods and cones at the top, bipolar cells in the middle, and ganglion cells whose axons sweep to the optic nerve."
+    ja: "カハールのペン画。上に桿体と錐体、中ほどに双極細胞、下に神経節細胞があり、その軸索が視神経へ向かいます。"
+    ru: "Рисунок Кахаля: слои сетчатки — палочки и колбочки вверху, биполярные клетки в середине и ганглиозные клетки, аксоны которых уходят к зрительному нерву."
+    kk: "Кахальдың сиямен салған суреті: жоғарыда таяқшалар мен колбочкалар, ортасында биполяр жасушалар, төменде аксондары көру нервіне баратын ганглий жасушалары."
+  source: "https://commons.wikimedia.org/wiki/File:CajalMammalianRetina.tif"
+  holder: "Cajal Institute, CSIC, Madrid"
+  license: pd
+
+haeckel-actiniae:
+  file: open-art/haeckel-actiniae.webp
+  width: 1100
+  height: 1543
+  artist: { en: "Ernst Haeckel", ja: "エルンスト・ヘッケル", ru: "Эрнст Геккель", kk: "Эрнст Геккель" }
+  date: "1904"
+  title:
+    en: "Actiniae (sea anemones), plate 49 of <i>Kunstformen der Natur</i>"
+    ja: "『生物の驚異的な形』図版49「イソギンチャク類」"
+    ru: "Актинии, таблица 49 из «Красоты форм в природе»"
+    kk: "Актиниялар, «Табиғаттағы пішіндер өнері» кітабының 49-кестесі"
+  alt:
+    en: "Haeckel's colour lithograph of sea anemones of many shapes, with spreading tentacles."
+    ja: "ヘッケルの多色石版画。触手を広げたさまざまな形のイソギンチャク。"
+    ru: "Цветная литография Геккеля: актинии разных форм с раскрытыми щупальцами."
+    kk: "Геккельдің түрлі түсті литографиясы: қармалауыштарын жайған әр пішінді актиниялар."
+  source: "https://commons.wikimedia.org/wiki/File:Haeckel_Actiniae.jpg"
+  license: pd
+
+haeckel-discoidea:
+  file: open-art/haeckel-discoidea.webp
+  width: 1100
+  height: 1568
+  artist: { en: "Ernst Haeckel", ja: "エルンスト・ヘッケル", ru: "Эрнст Геккель", kk: "Эрнст Геккель" }
+  date: "1904"
+  title:
+    en: "Discoidea (radiolarians), from <i>Kunstformen der Natur</i>"
+    ja: "『生物の驚異的な形』より「放散虫（円盤型）」"
+    ru: "Дисковидные радиолярии из «Красоты форм в природе»"
+    kk: "Дискі тәрізді радиолариялар, «Табиғаттағы пішіндер өнері» кітабынан"
+  alt:
+    en: "Haeckel's plate of disc-shaped radiolarian skeletons with lattices, spokes and spiral arms."
+    ja: "ヘッケルの図版。格子やスポーク、渦巻きの腕をもつ円盤形の放散虫の骨格。"
+    ru: "Таблица Геккеля: дисковидные скелеты радиолярий с решётками, спицами и спиральными лучами."
+    kk: "Геккель кестесі: торлары, шабақтары және спираль тармақтары бар дискі тәрізді радиолария қаңқалары."
+  source: "https://commons.wikimedia.org/wiki/File:Haeckel_Discoidea.jpg"
+  license: pd
+
+darwin-tree:
+  file: open-art/darwin-tree-1837.webp
+  width: 900
+  height: 1466
+  artist: { en: "Charles Darwin", ja: "チャールズ・ダーウィン", ru: "Чарльз Дарвин", kk: "Чарльз Дарвин" }
+  date: "1837"
+  title:
+    en: "“I think”: the first tree of descent, Notebook B"
+    ja: "「I think」：最初の系統樹（ノートB）"
+    ru: "«I think»: первое древо происхождения, записная книжка B"
+    kk: "«I think»: алғашқы шығу тегі ағашы, B дәптері"
+  alt:
+    en: "A notebook page in Darwin's hand: the words “I think” above a branching tree sketch with lettered tips."
+    ja: "ダーウィンの手書きのノート。「I think」の文字の下に、枝先に記号を付けた分岐図。"
+    ru: "Страница записной книжки Дарвина: слова «I think» над ветвящимся деревом с буквами на концах ветвей."
+    kk: "Дарвин қолжазбасындағы бет: «I think» сөздерінің астында ұштары әріптермен белгіленген тармақталған ағаш."
+  source: "https://commons.wikimedia.org/wiki/File:Darwin_Tree_1837.png"
+  license: pd
+
+flemming-mitosis:
+  file: open-art/flemming-mitosis-plate.webp
+  width: 1000
+  height: 1431
+  artist: { en: "Walther Flemming", ja: "ヴァルター・フレミング", ru: "Вальтер Флемминг", kk: "Вальтер Флемминг" }
+  date: "1882"
+  title:
+    en: "Chromosomes in dividing cells, plate IIIb of <i>Zellsubstanz, Kern und Zelltheilung</i>"
+    ja: "『細胞質・核・細胞分裂』図版IIIb 分裂する細胞の染色体"
+    ru: "Хромосомы в делящихся клетках, таблица IIIb из «Клеточное вещество, ядро и деление клетки»"
+    kk: "Бөлінетін жасушалардағы хромосомалар, «Жасуша заты, ядро және жасушаның бөлінуі» кітабының IIIb кестесі"
+  alt:
+    en: "Flemming's drawings of nuclei and chromosome threads at successive stages of cell division."
+    ja: "フレミングの描いた、細胞分裂の各段階における核と染色体の糸。"
+    ru: "Рисунки Флемминга: ядра и нити хромосом на последовательных стадиях деления клетки."
+    kk: "Флемминг суреттері: жасуша бөлінуінің кезеңдеріндегі ядролар мен хромосома жіпшелері."
+  source: "https://commons.wikimedia.org/wiki/File:Zellsubstanz,_Kern_und_Zelltheilung_Wellcome_L0060921.jpg"
+  holder: "Wellcome Collection"
+  license: "CC BY 4.0"
+  license_url: "https://creativecommons.org/licenses/by/4.0/"

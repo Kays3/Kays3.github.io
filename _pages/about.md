@@ -5,10 +5,11 @@ description: "Kaisar Dauyey is a physician and translational researcher: whole-p
 author_profile: false
 banner_quote: "There is only one corner of the universe you can be certain of improving, and that's your own self."
 banner_quote_source: "https://podcasts.apple.com/ca/podcast/aldous-huxley-there-is-only-one-corner-of-the/id1723882003?i=1000774531837"
-hero: research/about-h-pylori-okinawa-banner.webp
+hero: open-art/hokusai-ryuto-banner.webp
+hero_credit: hokusai-ryuto
 hero_position: "center"
 banner_size: research-art
-banner_title: "From the patient to the tissue, and back."
+hide_banner_title: true
 redirect_from:
   - /about/
   - /about.html

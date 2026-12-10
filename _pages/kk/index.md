@@ -8,7 +8,9 @@ english_url: "/"
 author_profile: false
 redirect_from:
   - /kk/internal-work/
-hero: "research/about-h-pylori-okinawa-banner.webp"
+hero: open-art/hokusai-ryuto-banner.webp
+hero_credit: hokusai-ryuto
+hide_banner_title: true
 hero_position: "center"
 banner_size: "research-art"
 banner_quote: "There is only one corner of the universe you can be certain of improving, and that's your own self."

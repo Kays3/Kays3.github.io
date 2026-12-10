@@ -47,3 +47,7 @@ The editorial background at `writing/selected-writing-art.webp` was created with
 ## Photographs of people and sensitive material
 
 On 2026-12-09 all photographs of people, the referee contacts and the case-report patient image were removed from this repository and from its git history. They are kept in the private repository `Kays3/private-archive` and shown only on the password-protected page `/private/`, an encrypted file built there (see that repository's README). Do not add photographs of people, patient images or third-party contact details to this repository; add them to the private archive instead.
+
+## Open-access artwork
+
+Since 10 December 2026 the home page uses public-domain, CC0 and CC BY artwork instead of AI-generated images: Hokusai's *Eight Views of the Ryūkyū Islands*, Cajal, Haeckel, Darwin and Flemming. The *H. pylori* stencil print was made for this site from Gray's *Anatomy* and a free-use electron micrograph. The same works illustrate the Research page. Sources, licences and processing are in [open-art/CREDITS.md](open-art/CREDITS.md). The earlier AI-generated home images remain in the repository and are still used on other pages.

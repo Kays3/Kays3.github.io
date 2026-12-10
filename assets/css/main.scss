@@ -822,6 +822,7 @@ body { background-image: none; }
 .reading-duo:empty { display: none; }
 .reading-duo .reading-anemone { max-width: none; }
 .reading-isp canvas { background: #1b1848; }
+@import "open-art";
 @media screen and (max-width: 46em) { .reading-duo { grid-template-columns: minmax(0, 22rem); justify-content: center; } }
 
 .education-grid {
