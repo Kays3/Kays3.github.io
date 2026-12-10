@@ -20,7 +20,7 @@
   <img class="site-banner__art{% if page.lesson_key == 'neurodune' %} site-banner__art--specimens{% endif %}" src="{{ '/images/' | append: art | relative_url }}" alt=""{% if page.hero_position %} style="--banner-focus: {{ page.hero_position | escape }}"{% endif %}>
   {% endif %}
   <div class="site-banner__inner">
-    <h1 class="site-banner__title">{{ page.banner_title | default: page.title }}</h1>
+    <h1 class="site-banner__title{% if page.hide_banner_title %} visually-hidden{% endif %}">{% if page.hide_banner_title %}{{ site.title }}{% else %}{{ page.banner_title | default: page.title }}{% endif %}</h1>
     {% if page.banner_quote %}
       <blockquote class="site-banner__quote">
         <p lang="en">“{{ page.banner_quote | escape }}”</p>
@@ -29,5 +29,6 @@
     {% elsif page.education_collage %}
       <p class="site-banner__description">{{ page.description }}</p>
     {% endif %}
+    {% if page.hero_credit %}{% include open-art.html key=page.hero_credit credit_only=true %}{% endif %}
   </div>
 </header>

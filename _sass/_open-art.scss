@@ -1,0 +1,62 @@
+/* Open-access artwork (_includes/open-art.html) and the home neuroscience simulation. */
+.open-art { margin: 1.25rem 0 1.75rem; max-width: 46rem; }
+.open-art img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.open-art figcaption { margin-top: .5rem; font-size: .82rem; line-height: 1.45; color: var(--kd-muted); }
+.open-art__title { display: block; color: var(--kd-ink); font-weight: 600; }
+.open-art--side img { max-height: 30rem; width: auto; max-width: 100%; }
+.island-pair .open-art--card { margin: 0; max-width: none; }
+.island-pair .open-art--card img { aspect-ratio: var(--card-art-ratio); object-fit: cover; }
+.island-pair #neurodune .open-art--card img { object-fit: contain; background: #f5e6c4; }
+.home-science-media .open-art { margin: 0; }
+.home-science-media .open-art img { aspect-ratio: 4 / 5; object-fit: contain; background: var(--kd-surface); }
+.reading-section, .topic-row > div { display: flow-root; }
+@media (min-width: 64em) {
+  .open-art--side { float: right; width: 34%; margin: .25rem 0 1.25rem 1.75rem; }
+  .open-art--side img { max-height: none; width: 100%; }
+}
+.site-banner__credit { grid-column: 1 / -1; margin: .4rem 0 0; font-size: .78rem; color: var(--kd-muted); }
+.neuro-sim { margin: 2rem 0 0; border: 1px solid var(--kd-line); border-radius: 12px; background: var(--kd-surface); }
+.neuro-sim > summary {
+  display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: .3rem 1rem;
+  padding: .9rem 1.1rem; cursor: pointer; list-style: none; font-weight: 800;
+}
+.neuro-sim > summary::-webkit-details-marker { display: none; }
+.neuro-sim > summary::after { content: "▾"; color: var(--kd-ocean); transition: transform 160ms ease; }
+.neuro-sim[open] > summary::after { transform: rotate(180deg); }
+.neuro-sim__label { font-family: var(--kd-serif); font-size: 1.15rem; color: var(--kd-ink); }
+.neuro-sim__hint { margin-left: auto; font-size: .85rem; color: var(--kd-ocean); }
+.neuro-sim > p { margin: 0 1.1rem .8rem; }
+.neuro-sim__viewport {
+  position: relative; margin: 0 1.1rem; height: 34rem; overflow: hidden;
+  border: 1px solid var(--kd-line); border-radius: 8px; background: #ffffff;
+}
+.neuro-sim__viewport iframe { position: absolute; top: 0; left: 0; border: 0; transform-origin: 0 0; }
+.neuro-sim .neuro-sim__links { margin: .7rem 1.1rem 1rem; font-size: .85rem; color: var(--kd-muted); }
+/* Desktop only: the mini view needs a wide screen. Phones use the neurodune link on the card above. */
+@media (max-width: 64em), (hover: none) and (pointer: coarse) { .neuro-sim { display: none; } }
+@media (prefers-reduced-motion: reduce) { .neuro-sim > summary::after { transition: none; } }
+@media print { .neuro-sim { display: none; } }
+
+/* Clinical Practice collage: two rows of equal height; the wide table spans two columns. */
+.clinical-collage { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.clinical-collage > figure { display: flex; flex-direction: column; }
+.clinical-collage > figure img { aspect-ratio: 1 / 1; object-fit: contain; }
+.clinical-collage > figure:nth-child(1) { grid-column: span 2; }
+.clinical-collage > figure:nth-child(1) img { aspect-ratio: 2.03 / 1; }
+@media (max-width: 52em) { .clinical-collage { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 36em) { .clinical-collage { grid-template-columns: minmax(0, 1fr); } .clinical-collage > figure:nth-child(1) { grid-column: auto; } .clinical-collage > figure:nth-child(1) img { aspect-ratio: 4 / 3; } }
+
+/* Research highlight: the neuroscience feature spans the whole project grid. */
+.research-highlight { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 1rem; align-items: center; }
+.research-highlight figcaption { min-height: 0; }
+.research-highlight .eyebrow { margin: 0 0 .3rem; font-size: .72rem; }
+.research-highlight figcaption strong { font-size: 1.25rem !important; font-weight: 800 !important; font-family: var(--kd-serif) !important; }
+.research-highlight figcaption span { font-size: .85rem !important; }
+.research-highlight__panels { display: grid; grid-template-columns: 1fr 1fr 1.3fr; gap: .4rem; align-items: stretch; }
+.research-highlight__panels a { display: block; }
+.research-highlight__panels img { width: 100%; height: 100%; aspect-ratio: auto !important; object-fit: cover; background: #000; border-radius: 6px; }
+@media (max-width: 52em) { .research-highlight { grid-template-columns: minmax(0, 1fr); } .research-highlight__panels { grid-template-columns: 1fr 1fr; } .research-highlight__panels a:last-child { grid-column: 1 / -1; } }
+
+/* Recruitment note for the H. pylori study. */
+.recruit-note { padding: .45rem .75rem; border-left: 4px solid var(--kd-coral); background: var(--kd-surface); border-radius: 0 6px 6px 0; font-size: .92rem; }
+.recruit-note strong { color: var(--kd-coral); }

@@ -7,4 +7,38 @@
     <a href="https://pubmed.ncbi.nlm.nih.gov/32066362/">{{ study.stroke }}</a>
     <a href="https://github.com/Kays3/geneformer-vs-brainiac/tree/main/zebrafish-brain-fm">{{ study.retina }}</a>
   </div>
+  <details class="neuro-sim" id="neuroscience-simulation">
+    <summary><span class="neuro-sim__label">{{ study.sim_heading }}</span> <span class="neuro-sim__hint">{{ study.sim_run }}</span></summary>
+    <p>{{ study.sim_text }}</p>
+    <div class="neuro-sim__viewport" data-src="https://kays3.github.io/neurodune/zebrafish/" data-title="{{ study.sim_title | escape }}" data-width="1280"></div>
+    <p class="neuro-sim__links"><a href="https://kays3.github.io/neurodune/zebrafish/">{{ study.sim_open }} ↗</a> · <a href="https://kays3.github.io/neurodune/celegans/viewer.html">{{ study.sim_worm }} ↗</a> · {{ study.sim_note }}</p>
+  </details>
+  <script>
+  /* Mini view: the full simulation page is rendered at desktop width and scaled to fit, so nothing is cut off.
+     The page loads only when the panel is opened, and only on wide screens (the panel is hidden on mobile). */
+  (function () {
+    var panel = document.getElementById('neuroscience-simulation');
+    if (!panel) { return; }
+    var box = panel.querySelector('.neuro-sim__viewport');
+    var frame;
+    function fit() {
+      if (!frame) { return; }
+      var native = +box.getAttribute('data-width');
+      var scale = box.clientWidth / native;
+      frame.style.width = native + 'px';
+      frame.style.height = (box.clientHeight / scale) + 'px';
+      frame.style.transform = 'scale(' + scale + ')';
+    }
+    panel.addEventListener('toggle', function () {
+      if (!panel.open || frame) { return; }
+      frame = document.createElement('iframe');
+      frame.src = box.getAttribute('data-src');
+      frame.title = box.getAttribute('data-title');
+      frame.setAttribute('allow', 'fullscreen');
+      box.appendChild(frame);
+      fit();
+    });
+    if ('ResizeObserver' in window) { new ResizeObserver(fit).observe(box); } else { window.addEventListener('resize', fit); }
+  }());
+  </script>
 </section>

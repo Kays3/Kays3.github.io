@@ -144,7 +144,7 @@ facebook:
   app_id                 :
   publisher              :
 og_image                 : "kaisar-golden-kamui-inspired.jpg"
-og_description           : "Kaisar Dauyey is a physician and translational researcher: from the patient to the tissue, and back."
+og_description           : "Kaisar Dauyey is a physician and translational researcher."
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:

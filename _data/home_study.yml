@@ -3,38 +3,70 @@ en:
   neuro_text: "How does a brain measurement relate to function? In stroke research, we examined how CT findings relate to language impairment. In the zebrafish retina project, we test how well models identify cell types from gene expression in held-out samples."
   stroke: "Stroke imaging study"
   retina: "Zebrafish retina model"
+  sim_heading: "Neuroscience simulation"
+  sim_text: "Follow a flash of light from the cones to the ganglion cells of a larval zebrafish retina, then disrupt a gene and compare the response. The simulation runs in your browser."
+  sim_run: "Run the zebrafish retina simulation"
+  sim_title: "Zebrafish retina simulation from neurodune"
+  sim_open: "Open full screen"
+  sim_worm: "C. elegans connectome replay"
+  sim_note: "Synthetic wiring and activity; parameters are not yet fitted to recordings."
   art: "AI-generated project illustration"
   art_alt: "Illustration of H. pylori on the gastric lining."
   place: Kazakhstan and Central Asia
   summary: In Almaty, 86 of 150 patients in the study had a positive culture. Of those 86 isolates, 29 were resistant to clarithromycin.
+  recruit: "Patient recruitment continues in 2026–2027."
   education: Compare the birds of Sapporo, Astana and Okinawa, explore the fox and cat guides, or examine reef fish and sea anemones. The Education collection also includes cell maps and clinical reasoning exercises.
 ja:
   neuro: "神経科学"
   neuro_text: "脳を測って何が分かるのでしょうか。脳卒中の研究では、CT所見と言語障害の関係を調べました。ゼブラフィッシュの網膜では、学習に使っていない試料の遺伝子発現から細胞の種類をどこまで識別できるか検証しています。"
   stroke: "脳卒中の画像研究"
   retina: "ゼブラフィッシュ網膜モデル"
+  sim_heading: "神経科学シミュレーション"
+  sim_text: "ゼブラフィッシュ仔魚の網膜で、光の刺激が錐体から神経節細胞へ伝わる様子を追い、遺伝子を乱したときの応答を比べます。ブラウザ上で動きます。"
+  sim_run: "ゼブラフィッシュ網膜シミュレーションを動かす"
+  sim_title: "neurodune のゼブラフィッシュ網膜シミュレーション"
+  sim_open: "全画面で開く"
+  sim_worm: "線虫 C. elegans のコネクトーム再生"
+  sim_note: "配線と活動は合成したもので、パラメータはまだ実測データに合わせていません。"
   art: "AIで生成した研究イラスト"
   art_alt: "胃粘膜とピロリ菌のイラスト。"
   place: カザフスタンと中央アジア
   summary: アルマトイの研究では患者150人中86人が培養陽性で、分離した86株のうち29株がクラリスロマイシン耐性を示しました。
+  recruit: "患者募集は2026〜2027年も続いています。"
   education: 札幌・アスタナ・沖縄の鳥を見比べ、キツネや猫、サンゴ礁の魚やイソギンチャクについて学べます。細胞マップや臨床判断の演習もあります。
 ru:
   neuro: "Нейронаука"
   neuro_text: "Как измерения мозга связаны с его функциями? В исследовании инсульта мы изучали связь КТ-признаков с нарушением речи. В проекте по сетчатке данио-рерио мы проверяем, насколько точно модели определяют тип клетки по экспрессии генов на образцах, исключённых из обучения."
   stroke: "Исследование КТ при инсульте"
   retina: "Модель сетчатки данио-рерио"
+  sim_heading: "Нейронная симуляция"
+  sim_text: "Проследите, как вспышка света проходит от колбочек к ганглиозным клеткам сетчатки личинки данио-рерио, затем нарушьте работу гена и сравните ответ. Симуляция работает прямо в браузере."
+  sim_run: "Запустить симуляцию сетчатки данио-рерио"
+  sim_title: "Симуляция сетчатки данио-рерио из neurodune"
+  sim_open: "Открыть на весь экран"
+  sim_worm: "Коннектом C. elegans"
+  sim_note: "Связи и активность синтетические; параметры ещё не подогнаны к записям."
   art: "Иллюстрация проекта создана с помощью ИИ"
   art_alt: "Иллюстрация H. pylori на слизистой желудка."
   place: Казахстан и Центральная Азия
   summary: В алматинском исследовании культура была положительной у 86 из 150 пациентов. Из 86 изолятов 29 оказались устойчивыми к кларитромицину.
+  recruit: "Набор пациентов продолжается в 2026–2027 годах."
   education: Сравните птиц Саппоро, Астаны и Окинавы, познакомьтесь с лисами и кошками или изучите рифовых рыб и актиний. В коллекции также есть клеточные карты и задания по клиническому мышлению.
 kk:
   neuro: "Нейроғылым"
   neuro_text: "Миды зерттеу нәтижелері оның қызметімен қалай байланысты? Инсультті зерттегенде КТ белгілері мен тіл бұзылысының байланысын қарастырдық. Данио балығының торқабығы жобасында модельдердің ген экспрессиясы арқылы жасуша түрін қаншалықты дәл анықтайтынын оқытуға кірмеген үлгілермен тексереміз."
   stroke: "Инсульт кезіндегі КТ зерттеуі"
   retina: "Данио балығының торқабық моделі"
+  sim_heading: "Нейрондық симуляция"
+  sim_text: "Данио балығы личинкасының торқабығында жарық сигналының колбочкалардан ганглий жасушаларына қалай жететінін бақылаңыз, содан кейін бір генді бұзып, жауапты салыстырыңыз. Симуляция браузерде жұмыс істейді."
+  sim_run: "Данио торқабығының симуляциясын іске қосу"
+  sim_title: "neurodune жобасындағы данио торқабығының симуляциясы"
+  sim_open: "Толық экранда ашу"
+  sim_worm: "C. elegans коннектомы"
+  sim_note: "Байланыстар мен белсенділік синтетикалық; параметрлер әлі нақты жазбаларға сәйкестендірілмеген."
   art: "Жасанды интеллект жасаған зерттеу суреті"
   art_alt: "Асқазанның шырышты қабатындағы H. pylori бейнесі."
   place: Қазақстан және Орталық Азия
   summary: Алматыдағы зерттеуде 150 науқастың 86-сынан бактерия өсірілді. Бөлінген 86 штамның 29-ы кларитромицинге төзімді болды.
+  recruit: "Науқастарды іріктеу 2026–2027 жылдары жалғасады."
   education: Саппоро, Астана және Окинава құстарын салыстырыңыз. Түлкі мен мысық туралы нұсқаулықтарды немесе риф балықтары мен актинияларға арналған тапсырмаларды қараңыз. Жинақта жасуша карталары мен клиникалық ойлау жаттығулары да бар.
