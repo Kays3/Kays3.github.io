@@ -1078,3 +1078,6 @@ details.research-publications[open] > summary { margin-bottom: 0.45rem; }
   figcaption { width: 100%; }
   @media (max-width: 42em) { grid-template-columns: minmax(0,1fr); }
 }
+
+/* Okinawa restyle: loaded last so it overrides the palette and components above. */
+@import "okinawa";

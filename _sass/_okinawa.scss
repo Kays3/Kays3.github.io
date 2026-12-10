@@ -1,0 +1,243 @@
+/* Okinawa restyle.
+   Loaded last from assets/css/main.scss, so it overrides the earlier palette and components.
+   Palette: white coral sand, Ryukyu indigo, Kerama deep-sea blue, red roof tile (akagawara),
+   fukugi green, bingata yellow and lagoon turquoise. Motifs: the minsa "five-and-four" weave
+   band and a shoreline wave. Every text colour pair is at least 4.5:1 in both modes;
+   yellow and turquoise are used only for decoration or on the indigo bars. */
+
+/* Minsa "five-and-four" weave (five squares, a gap, four squares, a gap) and a shoreline wave.
+   Kept as Sass variables: the Ruby Sass used by GitHub Pages cannot parse url() in custom properties. */
+$ok-minsa: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='8'%3E%3Cg fill='%23000'%3E%3Crect x='1' y='1' width='6' height='6'/%3E%3Crect x='9' y='1' width='6' height='6'/%3E%3Crect x='17' y='1' width='6' height='6'/%3E%3Crect x='25' y='1' width='6' height='6'/%3E%3Crect x='33' y='1' width='6' height='6'/%3E%3Crect x='49' y='1' width='6' height='6'/%3E%3Crect x='57' y='1' width='6' height='6'/%3E%3Crect x='65' y='1' width='6' height='6'/%3E%3Crect x='73' y='1' width='6' height='6'/%3E%3C/g%3E%3C/svg%3E");
+$ok-wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='14' viewBox='0 0 120 14'%3E%3Cpath d='M0 0H120V7C105 14 90 14 75 7S45 0 30 7 15 14 0 7Z' fill='%23000'/%3E%3C/svg%3E");
+$ok-wave-up: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='14' viewBox='0 0 120 14'%3E%3Cpath d='M0 14H120V7C105 0 90 0 75 7S45 14 30 7 15 0 0 7Z' fill='%23000'/%3E%3C/svg%3E");
+
+:root {
+  --kd-paper: #f7f3ea;
+  --kd-surface: #fffdf8;
+  --kd-sand: #efe6d3;
+  --kd-line: #d8cdb6;
+  --kd-ink: #1a2a3f;
+  --kd-muted: #4d5868;
+  --kd-ocean: #0c5c87;
+  --kd-ocean-deep: #08415f;
+  --kd-nav: #14304f;
+  --kd-on-accent: #ffffff;
+  --kd-focus: #c2334d;
+  --kd-forest: #2c6646;
+  --kd-coral: #b0381f;
+  --kd-pathology: #8a4a2e;
+  --kd-pathology-soft: #f6e3d7;
+  --kd-family: #2c6646;
+  --kd-family-soft: #e2efe6;
+  --kd-brass: #d9a21b;
+  --kd-paper-grain: transparent;
+  --kd-glow: 0 14px 34px rgba(16, 48, 79, 0.10);
+  --kd-shadow: var(--kd-glow);
+  --kd-sans: "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --kd-serif: "M PLUS Rounded 1c", "Nunito", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --ok-lagoon: #2bb3b1;
+  --ok-yellow: #f2c14e;
+  --ok-tile: #b0381f;
+  --ok-band: var(--kd-nav);
+  --ok-footer: #0f2740;
+  --ok-radius: 16px;
+  --ok-radius-sm: 10px;
+
+  --global-footer-bg-color: var(--ok-footer);
+  --global-footer-text-color: #e6eef2;
+  --global-code-background-color: #eef3f2;
+
+}
+
+html[data-theme="dark"] {
+  --kd-paper: #0c1a28;
+  --kd-surface: #12263a;
+  --kd-sand: #1a3148;
+  --kd-line: #2e4a63;
+  --kd-ink: #e9f1f3;
+  --kd-muted: #b2c3cc;
+  --kd-ocean: #7cd0e0;
+  --kd-ocean-deep: #a9e3ee;
+  --kd-nav: #08131f;
+  --kd-on-accent: #06202c;
+  --kd-focus: #ffcf5c;
+  --kd-forest: #9fd3a9;
+  --kd-coral: #f2a48a;
+  --kd-pathology: #f0b48e;
+  --kd-pathology-soft: #2b2a33;
+  --kd-family: #9fd3a9;
+  --kd-family-soft: #16302a;
+  --kd-brass: #f0c24b;
+  --kd-glow: 0 14px 34px rgba(0, 0, 0, 0.45);
+  --ok-band: #2bb3b1;
+  --ok-footer: #08131f;
+  --global-code-background-color: #13283b;
+}
+
+/* Page: plain coral sand with a faint scatter of sand grains. */
+body {
+  background:
+    radial-gradient(circle at 20% 30%, rgba(176, 140, 80, 0.06) 0 1px, transparent 1.5px) 0 0 / 22px 22px,
+    radial-gradient(circle at 70% 80%, rgba(12, 92, 135, 0.04) 0 1px, transparent 1.5px) 0 0 / 31px 31px,
+    var(--kd-paper);
+  font-family: var(--kd-sans);
+}
+html[data-theme="dark"] body {
+  background:
+    radial-gradient(circle at 20% 30%, rgba(124, 208, 224, 0.05) 0 1px, transparent 1.5px) 0 0 / 22px 22px,
+    var(--kd-paper);
+}
+
+/* Type: rounded headings, open body text. */
+h1, h2, h3, h4, .page__title, .author__name,
+.reading-intro h2, .reading-section h2, .reading-study h3, .reading-next h2,
+.writing-guide h2, .reading-paths strong, .site-banner__title, .site-banner__name,
+.project-card h2, .interest-card h2, .visitor-tracker h2 {
+  font-family: var(--kd-serif);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.reading-intro h2 { font-weight: 800; line-height: 1.15; }
+.reading-section h2, .writing-guide h2, .reading-next h2 { font-weight: 700; }
+.reading-paths strong { font-weight: 500; }
+.site-banner__quote p { font-family: var(--kd-sans); font-style: italic; }
+.page__title { border-bottom: 0; padding-bottom: 0.55em; position: relative; }
+.page__title::after, .site-banner::after, .reading-section::before {
+  content: "";
+  display: block;
+  height: 8px;
+  background-color: var(--ok-band);
+  -webkit-mask: $ok-minsa 0 0 / 96px 8px repeat-x;
+  mask: $ok-minsa 0 0 / 96px 8px repeat-x;
+}
+.page__title::after { width: min(18rem, 60%); margin-top: 0.5em; background-color: var(--kd-coral); }
+.eyebrow { color: var(--kd-coral); font-weight: 800; letter-spacing: 0.18em; }
+.eyebrow::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; margin-right: 0.55em; border-radius: 50%; background: var(--ok-lagoon); vertical-align: 0.08em; }
+/* Headings that the earlier styles set in Georgia. */
+.reading-study h3, .current-te-question h3, .island-pair h3, .island-education h3,
+.island-education .island-heading, .education-banner h2, .topic-row--wide h3 {
+  font-family: var(--kd-serif); font-weight: 700;
+}
+.writing-approach { font-family: var(--kd-serif); font-weight: 500; }
+.writing-number { font-family: var(--kd-serif); font-weight: 800; }
+.topic-row__number, .about-focus__number { font-family: var(--kd-serif); color: var(--kd-coral); font-weight: 800; }
+
+/* Navigation: Ryukyu indigo bar with a bingata-yellow marker and a woven band beneath. */
+.masthead { background: var(--kd-nav); border-bottom: 0; box-shadow: 0 6px 18px rgba(10, 30, 50, 0.18); position: relative; }
+.masthead::after { content: ""; position: absolute; left: 0; right: 0; bottom: -8px; height: 8px; background-color: var(--ok-tile); -webkit-mask: $ok-minsa 0 0 / 96px 8px repeat-x; mask: $ok-minsa 0 0 / 96px 8px repeat-x; pointer-events: none; }
+.greedy-nav a { font-family: var(--kd-sans); font-weight: 800; letter-spacing: 0.12em; }
+.greedy-nav .visible-links a::before, .greedy-nav .visible-links a:before { background: var(--ok-yellow); height: 3px; border-radius: 3px; }
+.masthead__menu-item.selected a { border-bottom: 3px solid var(--ok-yellow); }
+.greedy-nav .hidden-links { border-radius: var(--ok-radius-sm); box-shadow: var(--kd-glow); }
+.theme-switch { font-family: var(--kd-sans); font-weight: 800; }
+.theme-switch[aria-checked="true"] .theme-switch__track { background: rgba(43, 179, 177, 0.55); }
+
+/* Language switcher: a soft lagoon pill for the current language. */
+.language-switcher { background: var(--kd-surface); }
+.language-switcher a { border-radius: 12px; }
+.language-switcher a[aria-current="page"] { background: rgba(43, 179, 177, 0.18); border-color: var(--ok-lagoon); }
+
+/* Banners: rounded art with a shoreline wave along the bottom edge, and a woven band under the title. */
+.site-banner { border-bottom: 0; }
+.site-banner::after { margin-top: 0.2rem; }
+.site-banner__art, .site-banner__plates {
+  border-radius: var(--ok-radius) var(--ok-radius) 0 0;
+  -webkit-mask: $ok-wave bottom left / 120px 14px repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - 13px) no-repeat;
+  mask: $ok-wave bottom left / 120px 14px repeat-x, linear-gradient(#000 0 0) top / 100% calc(100% - 13px) no-repeat;
+}
+.site-banner__title { font-weight: 800; }
+
+/* Sections: a woven band replaces the old double rule. */
+.reading-section, .visitor-tracker { border-top: 0; }
+.reading-section::before { width: 7.5rem; margin-bottom: 2.4rem; background-color: var(--kd-line); }
+/* Only between consecutive sections; a section that opens a numbered row already has that row's rule. */
+.reading-section:first-child::before { display: none; }
+html[data-theme="dark"] .reading-section::before { background-color: var(--ok-band); opacity: 0.6; }
+.section-heading, .topic-stack, .section-index { border-color: var(--kd-line); }
+
+/* Cards: white coral, rounded, lifted, with a lagoon edge on top. */
+.interest-card, .project-card, .passion-card, .about-focus__card, .reading-next, .repo-snippet,
+.about-story__card, .people-card, .education-tile, .lesson-cards > *, .catalog-poster {
+  background: var(--kd-surface);
+  border: 1px solid var(--kd-line);
+  border-radius: var(--ok-radius);
+  box-shadow: var(--kd-glow);
+}
+.interest-card, .project-card, .passion-card, .about-focus__card, .reading-next, .people-card {
+  border-top: 4px solid var(--ok-lagoon);
+}
+.passion-card--pathology { border-top-color: var(--kd-pathology); }
+.passion-card--family { border-top-color: var(--kd-family); }
+.interest-card:has(.text-link):hover, .interest-card:has(.text-link):focus-within,
+.project-card:hover, .people-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--kd-line);
+  border-top-color: var(--kd-coral);
+  box-shadow: 0 18px 40px rgba(16, 48, 79, 0.16);
+}
+.project-card, .people-card { transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease; }
+.project-card__media img, .research-photo-grid img, .reading-study img, .writing-collage img,
+.reef-art img, .about-story__card img, .education-tile img {
+  border-radius: var(--ok-radius-sm);
+}
+.reading-cats .cat-animation { border-radius: var(--ok-radius); box-shadow: var(--kd-glow); }
+.cv-photo { border-color: var(--ok-lagoon); box-shadow: 0 0 0 5px var(--kd-sand); }
+
+/* Buttons and tags: pill shapes. */
+.page__content .about-button {
+  border-radius: 999px;
+  box-shadow: none;
+  font-weight: 800;
+  padding-inline: 1.3rem;
+}
+.page__content .about-button:hover { box-shadow: none; }
+.page__content .about-button--primary { box-shadow: 0 8px 18px rgba(12, 92, 135, 0.25); }
+.page__content .about-button--primary:hover { background: var(--kd-coral); border-color: var(--kd-coral); color: #ffffff; }
+html[data-theme="dark"] .page__content .about-button--primary:hover { color: var(--kd-on-accent); }
+.tag-row span, .tag-cloud span { border-radius: 999px; background: var(--kd-sand); }
+.reading-paths > a { border-bottom-style: dashed; }
+.reading-paths b { color: var(--kd-coral); }
+
+/* Quotes, tables, rules. */
+.page__content blockquote { border-left: 4px solid var(--ok-lagoon); border-radius: 0 var(--ok-radius-sm) var(--ok-radius-sm) 0; background: var(--kd-surface); }
+.page__content th { background: var(--kd-sand); }
+.page__content hr { border: 0; height: 8px; background-color: var(--kd-line); -webkit-mask: $ok-minsa center / 96px 8px repeat-x; mask: $ok-minsa center / 96px 8px repeat-x; }
+.field-quote { color: var(--kd-ocean-deep); font-family: var(--kd-serif); font-weight: 500; }
+
+/* Footer: deep sea under a wave, with a woven band at the shoreline. */
+.page__footer {
+  background: var(--ok-footer);
+  border-top: 0;
+  position: relative;
+  margin-top: 4rem;
+}
+.page__footer::before {
+  content: "";
+  position: absolute; left: 0; right: 0; top: -13px; height: 14px;
+  background-color: var(--ok-footer);
+  -webkit-mask: $ok-wave-up bottom left / 120px 14px repeat-x;
+  mask: $ok-wave-up bottom left / 120px 14px repeat-x;
+}
+.page__footer a { color: #ffd879; }
+.page__footer a:hover { color: #ffffff; }
+
+/* Loader: a bingata sun. */
+.solar__sun { fill: var(--ok-yellow); }
+.solar__planet--2 { fill: var(--ok-lagoon); }
+.solar__planet--3 { fill: var(--ok-tile); }
+
+/* Keyboard focus stays visible. */
+a:focus-visible, button:focus-visible, summary:focus-visible, [tabindex]:focus-visible { outline: 3px solid var(--kd-focus); outline-offset: 3px; border-radius: 4px; }
+.masthead a:focus-visible, .page__footer a:focus-visible { outline-color: var(--ok-yellow); }
+
+@media (prefers-reduced-motion: reduce) {
+  .project-card, .people-card, .interest-card { transition: none; }
+  .project-card:hover, .people-card:hover, .interest-card:hover { transform: none; }
+}
+
+@media print {
+  body { background: #fff; }
+  .masthead::after, .page__title::after, .site-banner::after, .reading-section::before, .page__footer::before { display: none; }
+  .interest-card, .project-card, .passion-card, .reading-next, .repo-snippet, .people-card { box-shadow: none; }
+}
