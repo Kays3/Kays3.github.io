@@ -1,6 +1,6 @@
 # Current Research collage
 
-The Current Research feature uses the same editorial collage approach as Selected Writing. The copy focuses on Geneformer in silico perturbation and CellOracle-style regulatory networks adapted to bulk RNA-seq. TE expression is a related application. Predictions are assessed against measured responses and baseline controls.
+The Current Research feature uses the same editorial collage approach as Selected Writing. The copy focuses on Geneformer in silico perturbation and single-cell RNA-seq from 10x Genomics with CellChat cell–cell communication analysis. TE expression is a related application. Predictions are assessed against measured responses and baseline controls.
 
 ## Assets and sources
 
