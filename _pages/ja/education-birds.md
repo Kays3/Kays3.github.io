@@ -3,7 +3,7 @@ layout: translated
 english_url: /education/birds/
 lang: ja
 title: "鳥類"
-description: "札幌・アスタナ・沖縄の鳥をイラストで見比べましょう。"
+description: "札幌と北海道、アスタナ、沖縄の鳥をイラストで見比べましょう。公園の鳥、カラス、カモ、ハクチョウを紹介します。"
 permalink: /ja/education/birds/
 author_profile: false
 topic: birds
@@ -22,6 +22,32 @@ bird_regions: [札幌, アスタナ, 沖縄]
 枝に止まったカラスの横顔を見てみましょう。ハシブトガラス（*Corvus macrorhynchos*）はくちばしが太く、額が盛り上がっています。ハシボソガラス（*Corvus corone*）はくちばしが細く、額の傾斜が緩やかです。輪郭を描くと違いを捉えやすくなります。 [西岡公園の野鳥図鑑](https://www.sapporo-park.or.jp/nishioka/?page_id=602)
 
 ワタリガラス（*Corvus corax*）には札幌での歴史的な記録もあります。北海道大学の標本目録には、1891年1月18日付で石狩国札幌郡の個体が記載されています。現在の市内でどのくらい見られるかは、この記録だけでは分かりません。 [北海道大学の標本目録（PDF）](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/39602/BBG9_003.pdf#page=64)
+
+## 札幌の公園の鳥は冬に何を食べる？
+{:#sapporo-park}
+
+{% include wildlife-visual.html subject="sapporo-park" %}
+<p class="wildlife-art-caption">左から、ナナカマドの実をついばむヒヨドリ、ヌルデの実にとまるシジュウカラ、幹にとまるアカゲラ。ガイド「冬の野鳥は何を食べる？」のイラストです。</p>
+
+冬の札幌の公園にも、鳥の食べものは残っています。ヒヨドリ（*Hypsipetes amaurotis*）はナナカマドの実を、シジュウカラ（*Parus minor*）はヌルデの小さな実を食べます。アカゲラ（*Dendrocopos major*）は樹皮の下にいる虫の幼虫を掘り出します。冬が進むにつれて、三つのうちどの食べものが最初になくなると思いますか。札幌市は野鳥に餌を与えないよう呼びかけています。餌は持たずに、少し離れて観察しましょう。 [印刷用ガイド（PDF）](/files/education/sapporo-what-birds-eat.pdf) · [札幌市の餌付けに関するお願い](https://www.city.sapporo.jp/s075/174789.html)
+
+## 凍らない川のカモ
+{:#hokkaido-ducks}
+
+{% include wildlife-visual.html subject="hokkaido-ducks" %}
+<p class="wildlife-art-caption">冬羽のオス。上段左がマガモ、右がホオジロガモ。下段がカワアイサです。</p>
+
+札幌の豊平川のように冬も凍らない川では、三通りの食べ方を見比べられます。マガモ（*Anas platyrhynchos*）は水面採食ガモです。逆立ちするように体を傾け、平たく幅の広いくちばしで水面近くの食べものをこし取ります。ホオジロガモ（*Bucephala clangula*）は潜って川底の小さな生きものを食べます。オスは黄色い目の前に丸い白斑があります。カワアイサ（*Mergus merganser*）も潜りますが、細長い赤いくちばしの先が鉤状に曲がり、滑りやすい魚をしっかりくわえます。1羽を1分間見てみましょう。逆立ちしますか、それとも水中に消えますか。メスは茶色や灰色なので、くちばしの形も比べてください。三種とも、環境省による北海道の越冬地調査で記録されています。 [環境省の調査結果（PDF）](https://www.env.go.jp/content/900488955.pdf)
+
+## オオハクチョウとコハクチョウ
+{:#hokkaido-swans}
+
+{% include wildlife-visual.html subject="hokkaido-swans" %}
+<p class="wildlife-art-caption">左はオオハクチョウ。右は比較のためのコハクチョウの頭部です。</p>
+
+北海道では2種類のハクチョウが冬を過ごします。2026年1月の全国一斉調査では、北海道でオオハクチョウ（*Cygnus cygnus*）2,558羽、コハクチョウ（*Cygnus columbianus*）181羽が記録されました。見分けるときはくちばしを見ましょう。オオハクチョウの黄色は長いくさび形で、鼻の穴より先までとがって伸びます。コハクチョウの黄色は顔の近くの小さな丸い部分だけです。屈斜路湖の砂湯では温泉の熱で湖岸が凍らず、オオハクチョウが冬のあいだ羽を休めます。 [2026年1月のガンカモ類調査（PDF）](https://www.env.go.jp/content/000402307.pdf) · [屈斜路湖・砂湯](https://www.visit-hokkaido.jp/spa/spot/detail_12084.html)
+
+ハクチョウやカモは鳥インフルエンザのウイルスを持っていることがあります。北海道は、道民や来道者に野鳥へ餌を与えないよう呼びかけています。死んだ野鳥には素手で触れないでください。 [北海道の鳥インフルエンザ啓発チラシ（PDF）](https://www.city.tomakomai.hokkaido.jp/files/00052200/00052268/20220413093212.pdf)
 
 ## アスタナの公園で探したい冬鳥
 {:#astana}

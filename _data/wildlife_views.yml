@@ -30,3 +30,15 @@ anemone:
   print: education/anemone-print.webp
   original: research/marine/entacmaea-symbiosis-illustration.webp
   photos: [bubble-tip-anemone]
+sapporo-park:
+  print: education/sapporo-park-birds-print.webp
+  original: education/sapporo-park-birds.webp
+  photos: [great-spotted-woodpecker]
+hokkaido-ducks:
+  print: education/hokkaido-ducks-print.webp
+  original: education/hokkaido-ducks.webp
+  photos: []
+hokkaido-swans:
+  print: education/hokkaido-swans-print.webp
+  original: education/hokkaido-swans.webp
+  photos: []
