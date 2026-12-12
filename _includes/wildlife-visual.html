@@ -2,10 +2,32 @@
 {% assign wl = site.data.wildlife_labels[page.lang] %}
 <div class="wildlife-visual wildlife-visual--{{ visual.style }}">
 {% if visual.artwork %}
+<div class="waterfowl-gallery">
 <figure class="woodblock-plate">
   <a href="{{ '/images/' | append: visual.artwork | relative_url }}"><img loading="lazy" src="{{ '/images/' | append: visual.artwork | relative_url }}" alt="{{ wl[include.subject] }}"></a>
   <figcaption>{{ wl[include.subject] }} · {{ visual.artist }} · <a href="{{ visual.source }}">{{ visual.collection }}</a> · {{ wl.rights }}</figcaption>
 </figure>
+{% if visual.companions == 'ducks' %}
+  {% assign companions = site.data.field_activities.birds.plates %}
+  {% assign record_base = 'https://historical-bird-plates.wells.ee/havell/' %}
+  {% assign artist = 'J. J. Audubon / R. Havell' %}
+  {% assign scan_credit = 'Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing.' %}
+{% else %}
+  {% assign companions = visual.plates %}
+  {% assign record_base = 'https://historical-bird-plates.wells.ee/gould-britain/v-' %}
+  {% assign artist = 'J. Wolf / H. C. Richter' %}
+  {% assign scan_credit = 'Smithsonian Libraries and Archives · Biodiversity Heritage Library' %}
+{% endif %}
+{% for plate in companions %}
+  {% assign asset = '/images/education/field-lesson/' | append: plate.file | relative_url %}
+  {% assign species_label = site.data.bird_notes[plate.species][page.lang][0] %}
+  <figure>
+    <a href="{{ asset }}"><img src="{{ asset }}" alt="{{ species_label }}" loading="lazy" decoding="async"></a>
+    <figcaption><strong>{{ species_label }}</strong> · {{ artist }} · <a href="{{ record_base }}{{ plate.number }}/">№ {{ plate.number }}</a> · {{ wl.rights }}</figcaption>
+  </figure>
+{% endfor %}
+</div>
+<small class="waterfowl-credit">{{ scan_credit }}</small>
 {% else %}
   <img src="{{ '/images/' | append: visual.image | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy" decoding="async">
 {% endif %}

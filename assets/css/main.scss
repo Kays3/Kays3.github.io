@@ -1131,3 +1131,19 @@ details.research-publications[open] > summary { margin-bottom: 0.45rem; }
 @media (min-width: 48em) {
   #observe-birds .field-plates { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
+
+/* Pair each tall woodblock with two landscape plates without cropping the birds. */
+.wildlife-visual .waterfowl-gallery {
+  display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.5fr);
+  gap: .5rem .8rem; align-items: start; max-width: 48rem; margin: 0 auto;
+  figure { display: block; min-width: 0; margin: 0; padding: 0; background: transparent; }
+  .woodblock-plate { grid-row: span 2; text-align: left; }
+  figure a { display: block; }
+  figcaption a { display: inline; }
+  figure img { display: block; width: 100%; max-height: none; height: auto; aspect-ratio: auto; margin: 0; }
+  figcaption { display: block; width: 100%; margin: .2rem 0 0; font-size: .82rem; line-height: 1.3; }
+}
+.waterfowl-credit { display: block; max-width: 48rem; margin: .5rem auto 0; font-size: .72rem; }
+@media (max-width: 36em) {
+  .wildlife-visual .waterfowl-gallery { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: .45rem; }
+}

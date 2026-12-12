@@ -26,12 +26,17 @@ sapporo-park:
   image: education/sapporo-park-birds.webp
   style: hokkaido
 hokkaido-ducks:
+  companions: ducks
   artwork: education/hiroshige-mallard.webp
   style: hokkaido
   artist: Utagawa Hiroshige
   source: https://www.metmuseum.org/art/collection/search/56920
   collection: The Metropolitan Museum of Art · JP2497
 hokkaido-swans:
+  companions: swans
+  plates:
+    - {species: Cygnus cygnus, file: whooper-v9.webp, number: 9}
+    - {species: Cygnus columbianus, file: bewicks-v10.webp, number: 10}
   artwork: education/koson-swans.webp
   style: hokkaido
   artist: Ohara Koson
