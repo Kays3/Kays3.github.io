@@ -1,0 +1,70 @@
+{% assign islands = site.data.okinawa[page.lang] %}
+<details id="okinawa-coast" class="coast" {% if page.topic == 'marine-life' %}open{% endif %}>
+  <summary><strong>{{ islands.heading }}</strong> <span>{{ islands.places }}</span></summary>
+  <p>{{ islands.intro }}</p>
+  <div class="coast-grid">
+    {% for area in site.data.okinawa.areas %}
+      <fieldset>
+        <legend>{{ islands[area.id] }}</legend>
+        <div class="coast-picker">
+          <svg viewBox="0 0 480 300" aria-hidden="true" focusable="false">
+            <rect width="480" height="300" fill="url(#guide-map-waves)" opacity=".22"/>
+            {% if area.id == 'onna' %}{% include coast-onna.svg %}{% else %}{% include coast-aka.svg %}{% endif %}
+            <path class="coast-scale" d="M19 55V48h{{ area.scale }}v7"/>
+            <text x="18" y="39">{{ area.distance }} km</text>
+            <path class="coast-north" d="M443 42l8 -24 8 24 -8 -6Z"/>
+            <text x="451" y="63" text-anchor="middle">N</text>
+            {% for stop in area.stops %}
+              <path class="coast-line" d="M{{ stop.point | join: ' ' }}L{{ stop.badge | join: ' ' }}"/>
+              <circle cx="{{ stop.point[0] }}" cy="{{ stop.point[1] }}" r="6"/>
+            {% endfor %}
+          </svg>
+          {% for stop in area.stops %}
+            {% assign info = islands[stop.id] %}
+            <label class="coast-option">
+              <input type="radio" name="coast-{{ area.id }}" value="{{ stop.id }}" aria-describedby="note-{{ stop.id }}" {% if stop.record %}checked{% endif %}>
+              <span class="coast-pin" aria-hidden="true" style="left:{{ stop.badge[0] | divided_by: 4.8 }}%;margin-top:{{ stop.badge[1] | divided_by: 4.8 }}%">{{ stop.number }}</span>
+              <span class="coast-name">{{ stop.number }} · {{ info[0] }}</span>
+            </label>
+          {% endfor %}
+          <div class="coast-notes" aria-live="polite" aria-atomic="true">
+            {% for stop in area.stops %}
+              {% assign info = islands[stop.id] %}
+              {% assign coords = stop.latlon | split: ',' %}
+              <div class="coast-note">
+                {% if stop.record %}
+                  {% assign record = site.data.dive_log.photos | where: 'file', area.photo | first %}
+                  <a class="coast-photo" href="{{ '/images/' | append: area.photo | relative_url }}">
+                    <img src="{{ '/images/' | append: area.photo | relative_url }}" width="{{ record.width }}" height="{{ record.height }}" loading="lazy" alt="{{ record.caption[page.lang] | escape }}">
+                  </a>
+                {% endif %}
+                <p id="note-{{ stop.id }}"><strong>{{ info[1] }}</strong> {{ info[2] }}</p>
+                {% if stop.record %}<small>{{ site.data.dive_log.labels[page.lang].credit }}</small>{% endif %}
+                <div class="coast-links">
+                  <a href="https://www.google.com/maps/search/?api=1&amp;query={{ stop.latlon }}" aria-label="{{ islands.open }} · {{ info[0] }}">{{ islands.open }} ↗</a>
+                  <a href="https://www.inaturalist.org/observations?lat={{ coords[0] }}&amp;lng={{ coords[1] }}&amp;radius=2&amp;iconic_taxa=Animalia,Actinopterygii,Aves,Mammalia,Reptilia&amp;photos=true" aria-label="iNaturalist · {{ info[0] }}">iNaturalist ↗</a>
+                  {% if stop.source %}<a href="{{ stop.source }}">{{ islands.source }} ↗</a>{% endif %}
+                </div>
+              </div>
+            {% endfor %}
+          </div>
+        </div>
+      </fieldset>
+    {% endfor %}
+  </div>
+  <p><a href="{{ map_home | relative_url }}#place-okinawa">{{ atlas.places.okinawa.name }} · {{ atlas.guides }} →</a></p>
+  <small>{{ islands.credit }} · <a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html">MLIT N03 · 2024</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
+</details>
+<script>
+  (function () {
+    const coast = document.getElementById('okinawa-coast');
+    function showCoast() {
+      if (location.hash === '#okinawa-coast') coast.open = true;
+    }
+    showCoast();
+    window.addEventListener('hashchange', showCoast);
+    document.addEventListener('click', event => {
+      if (event.target.closest('a[href="#okinawa-coast"]')) coast.open = true;
+    });
+  })();
+</script>

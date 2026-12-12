@@ -1,0 +1,110 @@
+# Local north-up maps, 480 × 300. "point" is the approximate public landmark.
+# "badge" is a separate, spaced-out touch target connected by a leader line.
+areas:
+  - id: onna
+    scale: 58
+    distance: 2
+    photo: aka-island-reef.webp
+    stops:
+      - id: maeda
+        number: 1
+        point: [86, 250]
+        badge: [94, 163]
+        latlon: "26.446,127.7714"
+        source: https://visitokinawajapan.com/travel-inspiration/okinawa-snorkeling-guide/
+      - id: manzamo
+        number: 2
+        point: [315, 59]
+        badge: [222, 56]
+        latlon: "26.505,127.8503"
+        source: https://simsimbirding.kimamanalife.jp/okinawa-wildbird/
+      - id: seragaki
+        number: 3
+        point: [397, 55]
+        badge: [402, 155]
+        latlon: "26.5062,127.8783"
+        record: true
+  - id: aka
+    scale: 87
+    distance: 1
+    photo: contact-reef-turtle.webp
+    stops:
+      - id: nishibama
+        number: 4
+        point: [321, 137]
+        badge: [386, 91]
+        latlon: "26.20143,127.28773"
+        record: true
+      - id: port
+        number: 5
+        point: [305, 219]
+        badge: [181, 226]
+        latlon: "26.193,127.286"
+        source: https://visitokinawajapan.com/destinations/kerama-islands/aka-island/
+      - id: bridge
+        number: 6
+        point: [301, 265]
+        badge: [407, 243]
+        latlon: "26.1883,127.2855"
+        source: https://www.env.go.jp/nature/nationalparks/list/kerama-shoto/course/02/
+
+en:
+  heading: "Okinawa wildlife map"
+  places: "Onna · Seragaki · Aka Island"
+  intro: "Choose a number or a place name. The dots mark nearby landmarks. Watch from a distance and leave animals undisturbed."
+  onna: "Onna · Okinawa main island"
+  aka: "Aka Island · Kerama Islands"
+  open: "Open map"
+  source: "Field reference"
+  credit: "Coastlines adapted from Japan’s national land data"
+  maeda: ["Cape Maeda", "Reef fish", "Look for the large eyes of soldierfish in the shaded water around the Blue Cave. Ryukyu sweepers also gather here."]
+  manzamo: ["Cape Manzamo", "Blue rock thrush", "Scan the cliff edges from the viewing path. A male’s blue back and rusty belly stand out against the limestone."]
+  seragaki: ["Seragaki", "Sea turtle", "This turtle was photographed on the reef off Okashigoten Onna. Can you distinguish the edge of the shell from the coral?"]
+  nishibama: ["Nishibama", "Blue sea star and green turtle", "Find the blue sea star on the reef floor, then look for the green turtle in the same photograph."]
+  port: ["Aka Port", "Kerama deer", "On the walk from the ferry terminal toward the statue of Shiro, look along the edge of the vegetation for small deer."]
+  bridge: ["Aka Bridge", "Sea turtles", "Look down into the channel between Aka and Geruma. Watch for a moving oval and the slow strokes of the front flippers."]
+ja:
+  heading: "沖縄の生きものマップ"
+  places: "恩納村・瀬良垣・阿嘉島"
+  intro: "番号か地名を選んでください。点は近くの目印です。野生動物には近づかず、静かに観察しましょう。"
+  onna: "沖縄本島・恩納村"
+  aka: "慶良間諸島・阿嘉島"
+  open: "地図を開く"
+  source: "観察資料"
+  credit: "国土数値情報（行政区域データ）を加工して作成"
+  maeda: ["真栄田岬", "サンゴ礁の魚", "青の洞窟周辺の薄暗い水中では、目の大きなアカマツカサの仲間を探してみましょう。リュウキュウハタンポも群れています。"]
+  manzamo: ["万座毛", "イソヒヨドリ", "遊歩道から崖の縁を見てみましょう。雄の青い背中と赤褐色の腹が石灰岩によく映えます。"]
+  seragaki: ["瀬良垣", "ウミガメ", "御菓子御殿の恩納店沖で撮影したウミガメです。サンゴの中に甲羅の輪郭が見えますか。"]
+  nishibama: ["北浜（ニシバマ）", "アオヒトデとアオウミガメ", "海底のアオヒトデを見つけたら、同じ写真に写っているアオウミガメも探してみましょう。"]
+  port: ["阿嘉港", "ケラマジカ", "港のターミナルからシロの像へ向かう途中、草むらの縁に小さなシカがいないか見てみましょう。"]
+  bridge: ["阿嘉大橋", "ウミガメ", "阿嘉島と慶留間島の間の海を見下ろしてみましょう。楕円形の甲羅とゆっくり動く前びれが目印です。"]
+ru:
+  heading: "Карта животных Окинавы"
+  places: "Онна · Сэрагаки · остров Ака"
+  intro: "Выберите номер или название места. Точки отмечают ближайшие ориентиры. Наблюдайте издалека и не тревожьте животных."
+  onna: "Онна · остров Окинава"
+  aka: "Остров Ака · острова Кэрама"
+  open: "Открыть карту"
+  source: "Источник"
+  credit: "Береговые линии по данным Японии с упрощением контуров"
+  maeda: ["Мыс Маэда", "Рифовые рыбы", "В полумраке у Голубой пещеры обратите внимание на большие глаза рыб-солдат. Здесь также собираются стайки пемферовых."]
+  manzamo: ["Мыс Мандзамо", "Синий каменный дрозд", "Осмотрите край скалы со смотровой тропы. На фоне известняка заметны синяя спина и рыжеватое брюшко самца."]
+  seragaki: ["Сэрагаки", "Морская черепаха", "Эту черепаху сфотографировали на рифе у Окасиготэн Онна. Видите очертания панциря среди кораллов?"]
+  nishibama: ["Нисибама", "Синяя морская звезда и зелёная черепаха", "Найдите на дне синюю морскую звезду, а затем поищите на том же снимке зелёную черепаху."]
+  port: ["Порт Ака", "Олени Кэрама", "По пути от паромного терминала к статуе Сиро присмотритесь к краю зарослей. Здесь можно увидеть небольших оленей."]
+  bridge: ["Мост Ака", "Морские черепахи", "Посмотрите на пролив между Ака и Гэрума. Ищите движущийся овал панциря и медленные взмахи передних ласт."]
+kk:
+  heading: "Окинава жануарларының картасы"
+  places: "Онна · Сэрагаки · Ака аралы"
+  intro: "Нөмірді немесе жер атауын таңдаңыз. Нүктелер жақын маңдағы бағдарларды көрсетеді. Жануарларды мазаламай, алыстан бақылаңыз."
+  onna: "Онна · Окинава аралы"
+  aka: "Ака аралы · Кэрама аралдары"
+  open: "Картаны ашу"
+  source: "Дереккөз"
+  credit: "Жағалау сызығы Жапонияның географиялық деректері негізінде ықшамдалған"
+  maeda: ["Маэда мүйісі", "Риф балықтары", "Көк үңгір маңындағы көлеңкелі суда сарбаз балықтардың үлкен көздеріне назар аударыңыз. Мұнда пемфер балықтары да үйірімен жүреді."]
+  manzamo: ["Мандзамо мүйісі", "Көк тас сайрауығы", "Соқпақтан жардың шетіне қараңыз. Әктастың фонында аталығының көк арқасы мен жирен құрсағы жақсы көрінеді."]
+  seragaki: ["Сэрагаки", "Теңіз тасбақасы", "Бұл тасбақа Окасиготэн Онна маңындағы рифте түсірілген. Маржандардың арасынан тасбақаның сауытын ажырата аласыз ба?"]
+  nishibama: ["Нисибама", "Көк теңіз жұлдызы мен жасыл тасбақа", "Риф түбіндегі көк теңіз жұлдызын табыңыз. Содан кейін сол суреттен жасыл тасбақаны іздеңіз."]
+  port: ["Ака порты", "Кэрама бұғысы", "Паром терминалынан Сиро мүсініне қарай жүргенде бұталардың шетіне назар аударыңыз. Ол жерден шағын бұғыларды көруге болады."]
+  bridge: ["Ака көпірі", "Теңіз тасбақалары", "Ака мен Гэрума аралдарының арасындағы бұғазға қараңыз. Сопақша сауыт пен баяу қозғалатын алдыңғы жүзбеаяқтарды іздеңіз."]

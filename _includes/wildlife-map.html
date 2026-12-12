@@ -25,7 +25,7 @@
       {% for pin in pins %}
         {% assign p = pin | split: ':' %}
         {% assign pkey = p[0] %}{% assign place = atlas.places[pkey] %}
-        <a class="guide-map__pin" aria-label="{{ forloop.index }} · {{ place.name | escape }}" href="{{ map_home | relative_url }}#place-{{ p[0] }}">
+        <a class="guide-map__pin" aria-label="{{ forloop.index }} · {{ place.name | escape }}" href="{% if p[0] == 'okinawa' %}#okinawa-coast{% else %}{{ map_home | relative_url }}#place-{{ p[0] }}{% endif %}">
           <circle cx="{{ p[1] }}" cy="{{ p[2] }}" r="13"/>
           <text class="guide-map__num" x="{{ p[1] }}" y="{{ p[2] | plus: 5 }}">{{ forloop.index }}</text>
           <text class="guide-map__label" x="{% if p[3] == 'end' %}{{ p[1] | minus: 20 }}{% else %}{{ p[1] | plus: 20 }}{% endif %}" y="{{ p[2] | plus: 6 }}" text-anchor="{{ p[3] }}">{{ place.name }}</text>
@@ -58,7 +58,7 @@
       <div class="guide-map__key">
         {% for pin in pins %}
           {% assign key = pin | split: ':' | first %}
-          <a href="{{ map_home | relative_url }}#place-{{ key }}"><span>{{ forloop.index }}</span>{{ atlas.places[key].name }}</a>
+          <a href="{% if key == 'okinawa' %}#okinawa-coast{% else %}{{ map_home | relative_url }}#place-{{ key }}{% endif %}"><span>{{ forloop.index }}</span>{{ atlas.places[key].name }}</a>
         {% endfor %}
         {% for spot in spots %}
           {% assign q = spot | split: ':' %}
@@ -69,4 +69,5 @@
       {{ atlas.credit }}
     </figcaption>
   </figure>
+  {% include okinawa-map.html %}
 </section>
