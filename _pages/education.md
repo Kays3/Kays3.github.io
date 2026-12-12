@@ -1,7 +1,7 @@
 ---
 lang: en
 title: "Education"
-description: "Choose a field guide or try an interactive lesson in neuroscience, cell biology or clinical reasoning."
+description: "Try an interactive lesson, explore a field guide, or open an illustrated poster to print."
 permalink: /education/
 author_profile: false
 education_collage: true

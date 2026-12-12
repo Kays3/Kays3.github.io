@@ -3,7 +3,7 @@ layout: translated
 english_url: /education/
 lang: ru
 title: "Образование"
-description: "Выберите полевой определитель или попробуйте интерактивное занятие по нейронауке, биологии клетки или клиническому мышлению."
+description: "Пройдите интерактивное занятие, откройте полевой определитель или выберите иллюстрированный плакат для печати."
 permalink: /ru/education/
 author_profile: false
 education_collage: true

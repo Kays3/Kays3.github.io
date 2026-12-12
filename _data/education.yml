@@ -49,6 +49,12 @@ resources:
       - https://www.aozora.gr.jp/cards/000148/files/799_14972.html
       - https://www.aozora.gr.jp/cards/000258/files/42927_15424.html
 en:
+  browse:
+    label: "On this page"
+    lessons: "Try a lesson"
+    guides: "Browse field guides"
+    print: "Find a printable guide"
+    activity: "Start the activity"
   birds_label: "Birds"
   mammals_label: "Foxes and cats"
   posters_heading: "Printable A4 posters"
@@ -176,6 +182,12 @@ en:
     answer: A shift between distributions helps assess the filtering step. Overlap leaves individual transcripts ambiguous. Assigning their origin requires additional evidence such as sequence similarity.
     links: [Compare the three plots, Browse the figures]
 ja:
+  browse:
+    label: "このページの案内"
+    lessons: "課題に挑戦する"
+    guides: "観察ガイドを読む"
+    print: "印刷用ガイドを探す"
+    activity: "観察課題を始める"
   birds_label: "鳥"
   mammals_label: "キツネと猫"
   posters_heading: "印刷用A4ポスター"
@@ -303,6 +315,12 @@ ja:
     answer: 分布の変化はフィルタリングを評価する手がかりです。重なる部分では個々の転写産物の由来が曖昧なため、配列の類似性など別の証拠も必要です。
     links: [三つの分布を比較する, 研究図を見る]
 ru:
+  browse:
+    label: "Разделы страницы"
+    lessons: "Пройти занятие"
+    guides: "Открыть определители"
+    print: "Найти материал для печати"
+    activity: "Начать задание"
   birds_label: "Птицы"
   mammals_label: "Лисы и кошки"
   posters_heading: "Плакаты для печати на A4"
@@ -430,6 +448,12 @@ ru:
     answer: Сдвиг распределений помогает оценить фильтрацию. В области перекрытия происхождение отдельных транскриптов остаётся неопределённым. Для уточнения нужны дополнительные данные, например сходство последовательностей.
     links: [Сравнить три графика, Посмотреть рисунки]
 kk:
+  browse:
+    label: "Бет бөлімдері"
+    lessons: "Сабақты бастау"
+    guides: "Далалық анықтамалықтар"
+    print: "Басып шығаратын материалдар"
+    activity: "Тапсырманы бастау"
   birds_label: "Құстар"
   mammals_label: "Түлкілер мен мысықтар"
   posters_heading: "Басып шығаруға арналған A4 постерлері"

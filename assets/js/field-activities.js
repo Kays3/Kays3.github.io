@@ -11,5 +11,8 @@ document.querySelectorAll(".field-activity").forEach(activity => {
       fieldProgress.querySelector("span").textContent = document.querySelectorAll(".field-activity[data-solved]").length;
     }
     feedback.textContent = correct ? exercise.dataset.right + " " + explanation : exercise.dataset.retry;
+    if (feedback.animate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      feedback.animate([{ opacity: 0.4, transform: "translateY(3px)" }, { opacity: 1, transform: "none" }], { duration: 180 });
+    }
   });
 });

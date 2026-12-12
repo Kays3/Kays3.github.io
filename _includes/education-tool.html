@@ -6,7 +6,7 @@
   {% assign education_prefix = "" %}{% unless education_lang == "en" %}{% assign education_prefix = "/" | append: education_lang %}{% endunless %}
   {% if include.wildlife %}
     <p>{{ site.data.home_study[education_lang].education }}</p>
-    {% include wildlife-controls.html %}
+
     <div class="education-grid island-guide-preview">
       {% assign topics = 'birds,mammals,marine-life' | split: ',' %}
       {% for topic in topics %}

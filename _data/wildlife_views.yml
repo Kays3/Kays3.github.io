@@ -1,48 +1,39 @@
 sapporo:
-  print: education/sapporo-crows-print.webp
-  original: education/sapporo-crows.webp
-  photos: [large-billed-crow, carrion-crow]
+  image: education/sapporo-crows.webp
+  style: hokkaido
 astana:
-  print: education/astana-park-birds-print.webp
-  original: education/astana-park-birds.webp
-  photos: [great-spotted-woodpecker, fieldfare, eurasian-blue-tit]
+  image: education/astana-park-birds.webp
+  style: steppe
 okinawa:
-  print: education/okinawa-birds.webp
-  original: education/okinawa-birds-watercolor.webp
-  photos: [okinawa-rail, okinawa-woodpecker, ruddy-kingfisher, japanese-white-eye, black-winged-stilt, black-naped-tern]
+  image: education/okinawa-birds.webp
+  style: okinawa
 winter-birds:
-  print: education/winter-birds-print.webp
-  original: education/winter-birds-collage.webp
-  photos: [common-raven, great-spotted-woodpecker, fieldfare, eurasian-blue-tit, long-tailed-tit]
+  image: education/winter-birds-collage.webp
+  style: winter
 mammals:
-  print: education/fox-and-cat-print.webp
-  original: education/fox-and-cat.webp
-  photos: [red-fox, cat]
+  image: education/fox-and-cat.webp
+  style: winter
 winter-mammals:
-  print: education/fox-and-cat-print.webp
-  original: education/winter-mammals-collage.webp
-  photos: [red-fox, cat]
+  image: education/winter-mammals-collage.webp
+  style: winter
 ocean:
-  print: education/reef-fish-print.webp
-  original: research/reef-fish-transposable-elements-art.webp
-  photos: [spiny-chromis, ocellaris-clownfish]
+  image: education/reef-fish-print.webp
+  style: okinawa
 anemone:
-  print: education/anemone-print.webp
-  original: research/marine/entacmaea-symbiosis-illustration.webp
-  photos: [bubble-tip-anemone]
+  image: research/marine/entacmaea-symbiosis-illustration.webp
+  style: marine
 sapporo-park:
-  print: education/sapporo-park-birds-print.webp
-  original: education/sapporo-park-birds.webp
-  photos: [great-spotted-woodpecker]
+  image: education/sapporo-park-birds.webp
+  style: hokkaido
 hokkaido-ducks:
   artwork: education/hiroshige-mallard.webp
-  photos: [mallard]
+  style: hokkaido
   artist: Utagawa Hiroshige
   source: https://www.metmuseum.org/art/collection/search/56920
   collection: The Metropolitan Museum of Art · JP2497
 hokkaido-swans:
   artwork: education/koson-swans.webp
-  photos: [whooper-swan]
+  style: hokkaido
   artist: Ohara Koson
   source: https://commons.wikimedia.org/wiki/File:Koson-Shoson_Schw%C3%A4ne.jpg
   collection: Wikimedia Commons

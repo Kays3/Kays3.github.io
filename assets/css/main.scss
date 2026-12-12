@@ -894,7 +894,6 @@ body { background-image: none; }
 .education-tile {
   min-width: 0;
   .wildlife-visual img { width: 100%; height: auto; aspect-ratio: var(--card-art-ratio); object-fit: contain; }
-  .wildlife-photos figure img { object-fit: cover; }
   p { margin: .3rem 0; font-size: .92rem; }
 }
 .education-tile__link { display: inline-block; margin-top: .4rem; font-weight: 650; }
@@ -917,33 +916,12 @@ body { background-image: none; }
     p { grid-column: 2; align-self: start; }
   }
 }
-.wildlife-controls {
-  max-width: 72rem; margin: 1rem auto; padding: .6rem 1rem; border: 1px solid var(--kd-line);
-  label { display: inline-block; margin: .2rem 1rem .2rem 0; cursor: pointer; }
-  input { display: inline; width: auto; margin: 0; }
-  small { display: block; margin-top: .35rem; }
-}
 .wildlife-visual { min-width: 0; }
 .wildlife-visual img { display: block; width: 100%; height: auto; object-fit: contain; }
 /* A single field-guide lesson can span both columns. Keep the complete plate readable. */
 .education-lesson .wildlife-visual > img {
   width: 100%; height: clamp(10rem, 28vw, 19rem); object-fit: contain; background: var(--kd-surface);
 }
-.wildlife-photos { grid-template-columns: repeat(auto-fit, minmax(min(100%, 13rem), 1fr)); gap: 1rem; }
-.wildlife-photos figure { display: block; margin: 0; min-width: 0; }
-.wildlife-photos figure img { height: 12rem; object-fit: contain; }
-.wildlife-photos figcaption { width: 100%; font-size: .85rem; overflow-wrap: anywhere; }
-.wildlife-visual .wildlife-original-img, .wildlife-photos, .wildlife-controls .wildlife-photo-note { display: none; }
-body:has(#wildlife-original:checked) {
-  .wildlife-print-img { display: none; }
-  .wildlife-original-img { display: block; }
-}
-body:has(#wildlife-photos:checked) {
-  .woodblock-plate, .wildlife-print-img, .wildlife-art-caption, .wildlife-art-credit, .snow-layer, .snow-toggle { display: none; }
-  .wildlife-photos { display: grid; }
-  .wildlife-photo-note { display: block; }
-}
-
 /* Research plates and field guides share the proportions of a naturalist print. */
 .island-pair, .island-education .education-grid, .island-guide-preview {
   display: grid;
@@ -1096,17 +1074,11 @@ details.research-publications[open] > summary { margin-bottom: 0.45rem; }
   article + article { border-top: 1px solid #bbc9c5; }
   article p { margin: .4rem 0 .75rem; }
 }
-body:has(#wildlife-hokkaido:checked) {
-  .wildlife-print-img, .wildlife-art-credit { display: none; }
-  .wildlife-visual .wildlife-original-img { display: block; }
-  .wildlife-visual, .woodblock-plate, .guide-place, .wildlife-controls, .bird-notes {
-    background-color: #edf3f2; border: 1px solid #abc2bc; border-top: 4px solid #385d54;
-    border-radius: 3px; padding: clamp(.4rem, 1.6vw, 1rem);
-  }
-  .woodblock-plate, .wildlife-visual { background-image: repeating-linear-gradient(0deg, transparent 0 23px, #dce6e3 23px 24px); }
-  .education-tile__link, .guide-place h3 { color: #27483f; }
+.wildlife-visual--hokkaido, #place-sapporo, #observe-birds .field-plates {
+  background: #edf3f2; border: 1px solid #abc2bc; border-top: 4px solid #385d54;
+  border-radius: 3px; padding: clamp(.4rem, 1.6vw, 1rem);
 }
-
+.wildlife-visual--hokkaido { background-image: repeating-linear-gradient(0deg, transparent 0 23px, #dce6e3 23px 24px); }
 .field-nav, .field-activity fieldset { display: flex; flex-wrap: wrap; gap: .6rem 1rem; }
 .field-nav a, .field-activity label { display: block; padding: .5rem .75rem; border: 1px solid #869d91; border-radius: .3rem; }
 .field-activity {
@@ -1121,16 +1093,37 @@ body:has(#wildlife-hokkaido:checked) {
   .field-feedback:empty { display: none; }
 }
 .field-plates {
-  display: grid; grid-template-columns: 1.15fr 1fr 1fr; gap: .7rem; padding: .8rem; background: #f4f0e6; color: #263c35;
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; padding: .8rem; background: #f4f0e6; color: #263c35;
   figure { display: flex; flex-direction: column; align-items: stretch; margin: 0; min-width: 0; }
   figure > a { display: grid; place-items: center; height: clamp(8rem, 20vw, 15rem); background: #e5e3d8; }
   img { width: 100%; height: 100%; object-fit: contain; margin: 0; min-height: 0; }
   figcaption { width: 100%; margin: .4rem 0 0; font-size: .78rem; color: inherit; overflow-wrap: anywhere; }
   strong { display: block; } a { color: #295145; }
 }
-body:has(#wildlife-hokkaido:checked) .field-plates { background: #e5efec; border-top: 4px solid #385d54; }
 @media (max-width: 42em) {
-  .field-plates { grid-template-columns: 1fr 1fr; }
+  .field-plates { grid-template-columns: 1fr; }
   .field-art { grid-column: 1 / -1; }
   .field-plates .field-art > a { height: 12rem; }
+}
+
+.education-jumps { display: flex; flex-wrap: wrap; gap: .45rem .65rem; margin-top: 1rem; }
+.education-jumps a, .education-start {
+  display: inline-flex; align-items: center; min-height: 2.65rem; padding: .35rem .8rem;
+  border: 1px solid var(--kd-line); border-radius: .4rem; background: var(--kd-surface);
+  color: var(--kd-ink); text-underline-offset: .2em;
+}
+.education-start { margin: 0 0 1rem; }
+.education-catalog :is(#lessons, #field-guides, #guide-atlas-heading) { scroll-margin-top: 5.5rem; }
+@media (min-width: 70em) {
+  html .education-catalog .lesson-cards { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  html:has(.education-banner, .field-activity) { scroll-behavior: smooth; }
+  .education-jumps a, .education-start { transition: background-color 150ms ease, transform 150ms ease; }
+  .education-jumps a:is(:hover, :focus-visible), .education-start:is(:hover, :focus-visible) {
+    background: var(--kd-sand); transform: translateY(-2px);
+  }
+  :is(.field-activity, .bird-notes, .interactive-lesson) details[open] > p,
+  .bird-notes[open] > article { animation: education-reveal 180ms ease-out; }
+  @keyframes education-reveal { from { opacity: .45; transform: translateY(3px); } to { opacity: 1; transform: none; } }
 }

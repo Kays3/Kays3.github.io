@@ -1,6 +1,6 @@
 ---
 lang: kk
-title: "Гравюралар мен фотолардағы жануарлар"
+title: "Жануарларды суреттен тану"
 permalink: /kk/education/lessons/wildlife/
 english_url: /education/lessons/wildlife/
 author_profile: false

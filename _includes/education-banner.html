@@ -5,12 +5,22 @@
   {% unless page.topic %}
   <header class="catalog-grid catalog-heading">
     <img src="{{ '/images/education/mountain-study.webp' | relative_url }}" alt="">
-    <div><h1>{{ page.title }}</h1><p>{{ page.description }}</p></div>
+    <div><h1>{{ page.title }}</h1><p>{{ page.description }}</p>
+      <nav class="education-jumps" aria-label="{{ copy.browse.label }}">
+        <a href="#lessons">{{ copy.browse.lessons }}</a>
+        <a href="#field-guides">{{ copy.browse.guides }}</a>
+        <a href="#guide-atlas-heading">{{ copy.browse.print }}</a>
+      </nav>
+    </div>
   </header>
   {% endunless %}
   {% unless page.topic %}{% include lesson-directory.html %}{% endunless %}
-  {% include wildlife-controls.html %}
-  {% unless page.topic %}<h2>{{ copy.gallery.guides }}</h2>{% endunless %}
+
+  {% if page.topic %}
+    <a class="education-start" href="#observe-{{ page.topic }}">{{ copy.browse.activity }} →</a>
+  {% else %}
+    <h2 id="field-guides">{{ copy.gallery.guides }}</h2>
+  {% endif %}
   {% case page.topic %}
     {% when 'birds' %}{% assign subjects = 'sapporo,astana,okinawa' | split: ',' %}
     {% when 'mammals' %}{% assign subjects = 'fox,cat' | split: ',' %}
@@ -21,7 +31,6 @@
     {% for subject in subjects %}
       {% assign visual = subject %}
       {% assign description = '' %}
-      {% assign photo_index = 0 %}
       {% assign panel_id = '' %}
       {% case page.topic %}
         {% when 'birds' %}
@@ -29,7 +38,6 @@
           {% assign target = '#' | append: subject %}
         {% when 'mammals' %}
           {% assign visual = 'mammals' %}
-          {% assign photo_index = forloop.index0 %}
           {% assign city = copy.mammal_guides[forloop.index0] %}
           {% assign label = city.city %}
           {% assign target = '#' | append: city.anchor %}
@@ -47,7 +55,7 @@
           {% if subject == 'birds' %}{% assign visual = 'okinawa' %}{% elsif subject == 'marine-life' %}{% assign visual = 'ocean' %}{% endif %}
       {% endcase %}
       <div class="education-tile education-tile--{{ subject }}"{% if panel_id != '' %} id="{{ panel_id }}"{% endif %}>
-        {% include wildlife-visual.html subject=visual alt=label preview=true photo_index=photo_index %}
+        {% include wildlife-visual.html subject=visual alt=label preview=true %}
         <a class="education-tile__link" href="{{ target }}">{{ label }}</a>
         {% if description != '' %}<p{% if subject == 'marine-life' %} id="anemone"{% endif %}>{{ description }}</p>{% endif %}
       </div>

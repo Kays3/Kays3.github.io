@@ -1,12 +1,12 @@
 birds:
   art: [education/hiroshige-mallard.webp, Utagawa Hiroshige, The Met · JP2497, 'https://www.metmuseum.org/art/collection/search/56920', CC0]
-  photos: [mallard, field-goldeneye]
+  illustration: education/hokkaido-ducks.webp
   answer: 1
 mammals:
   art: [education/field-lesson/fox-art.webp, Ohara Koson, Wikimedia Commons, 'https://commons.wikimedia.org/wiki/File:Ohara_Koson_Dancing_Fox_with_Lotus-leaf_Hat.jpg', CC0]
-  photos: [field-fox, cat]
+  illustration: education/fox-and-cat.webp
   answer: 0
 marine-life:
   art: [education/field-lesson/shrimp-art.webp, Utagawa Hiroshige, The Met · JP3597, 'https://www.metmuseum.org/art/collection/search/55903', CC0]
-  photos: [field-lobster, ocellaris-clownfish]
+  illustration: education/reef-fish-print.webp
   answer: 2

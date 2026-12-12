@@ -6,14 +6,14 @@
   {% case page.topic %}
     {% when 'birds' %}{% assign art = 'education/okinawa-birds-watercolor.webp' %}
     {% when 'mammals' %}{% assign art = 'education/fox-and-cat.webp' %}
-    {% when 'marine-life' %}{% assign art = 'research/marine/aka-jima-ocellaris-2.webp' %}
+    {% when 'marine-life' %}{% assign art = 'education/reef-fish-print.webp' %}
     {% else %}{% assign art = 'education/mountain-study.webp' %}
   {% endcase %}
 {% endif %}
 <header class="site-banner">
   {% if page.topic == 'birds' %}
     <div class="site-banner__art site-banner__plates" aria-hidden="true">
-      <img src="{{ '/images/education/astana-park-birds-print.webp' | relative_url }}" alt="">
+      <img src="{{ '/images/education/astana-park-birds.webp' | relative_url }}" alt="">
       <img src="{{ '/images/' | append: art | relative_url }}" alt="">
     </div>
   {% else %}
