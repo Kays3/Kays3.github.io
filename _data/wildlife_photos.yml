@@ -158,3 +158,27 @@ whooper-swan:
   license: CC0
   license_url: https://creativecommons.org/publicdomain/zero/1.0/
   source: https://www.inaturalist.org/observations/419736751
+field-goldeneye:
+  species: "Bucephala clangula"
+  file: field-goldeneye.webp
+  title: "iNaturalist observation 419189440"
+  credit: "animalia333"
+  license: "CC0"
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  source: https://www.inaturalist.org/observations/419189440
+field-fox:
+  species: "Vulpes vulpes"
+  file: field-fox.webp
+  title: "iNaturalist observation 419649603"
+  credit: "birder_will"
+  license: "CC0"
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  source: https://www.inaturalist.org/observations/419649603
+field-lobster:
+  species: "Panulirus japonicus"
+  file: field-lobster.webp
+  title: "iNaturalist observation 374821711"
+  credit: "Saryu Mae 前 朝琉"
+  license: "CC BY 4.0"
+  license_url: https://creativecommons.org/licenses/by/4.0/
+  source: https://www.inaturalist.org/observations/374821711

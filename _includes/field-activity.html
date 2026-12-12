@@ -1,0 +1,31 @@
+{% assign station = site.data.field_activities[include.topic] %}
+{% assign words = site.data.field_lesson[page.lang] %}
+{% assign card = words[include.topic] %}
+<section class="field-activity" id="observe-{{ include.topic }}">
+  <h2>{{ card[0] }}</h2>
+  <div class="field-plates">
+    <figure class="field-art">
+      <a href="{{ '/images/' | append: station.art[0] | relative_url }}"><img src="{{ '/images/' | append: station.art[0] | relative_url }}" alt="{{ card[1] | escape }}" decoding="async"></a>
+      <figcaption><strong>{{ card[1] }}</strong> {{ station.art[1] }} · <a href="{{ station.art[3] }}">{{ station.art[2] }}</a> · {{ station.art[4] }}</figcaption>
+    </figure>
+    {% for id in station.photos %}
+      {% assign photo = site.data.wildlife_photos[id] %}
+      {% assign label_index = forloop.index | plus: 1 %}
+      {% assign url = '/images/education/photos/' | append: photo.file | relative_url %}
+      <figure>
+        <a href="{{ url }}"><img src="{{ url }}" alt="{{ card[label_index] | escape }}" loading="lazy" decoding="async"></a>
+        <figcaption><strong>{{ card[label_index] }}</strong> <a href="{{ photo.source }}">{{ photo.credit }}</a> · <a href="{{ photo.license_url }}">{{ photo.license }}</a></figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+  <fieldset data-answer="{{ station.answer }}" data-right="{{ words.right }}" data-retry="{{ words.retry }} {{ words.hints[include.topic] }}">
+    <legend>{{ card[4] }}</legend>
+    {% for index in (5..7) %}
+      <label><input type="radio" name="answer-{{ include.topic }}" value="{{ forloop.index0 }}"> {{ card[index] }}</label>
+    {% endfor %}
+    <p aria-live="polite" class="field-feedback"></p>
+  </fieldset>
+  <details><summary>{{ words.reveal }}</summary><p>{{ card[8] }}</p></details>
+  {% if page.topic %}<a href="{{ education_url | append: 'lessons/wildlife/' | relative_url }}">{{ words.all }} →</a>
+  {% else %}<a href="{{ education_url | append: include.topic | append: '/' | relative_url }}">{{ words.guide }} →</a>{% endif %}
+</section>

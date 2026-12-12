@@ -1,6 +1,10 @@
 <nav class="lesson-directory" id="lessons" aria-labelledby="lessons-title">
   <h2 id="lessons-title">{{ copy.gallery.lessons }}</h2>
   <div class="lesson-cards">
+    <a id="wildlife" href="{{ hub | append: 'lessons/wildlife/' | relative_url }}">
+      <img src="{{ '/images/education/field-lesson/fox-art.webp' | relative_url }}" width="96" height="76" alt="">
+      <strong>{{ site.data.field_lesson[page.lang].title }}</strong><span aria-hidden="true">→</span>
+    </a>
     {% for lesson in site.data.education.resources %}{% unless lesson.topic %}
       <a id="{{ lesson.key }}" href="{{ hub | append: 'lessons/' | append: lesson.key | append: '/' | relative_url }}{% if lesson.key == 'medicine' %}#roc{% endif %}">
         <img src="{{ '/images/' | append: lesson.image | relative_url }}" width="96" height="76" alt="">

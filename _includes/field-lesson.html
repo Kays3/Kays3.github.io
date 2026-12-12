@@ -1,0 +1,9 @@
+{% assign words = site.data.field_lesson[page.lang] %}
+{% assign education_url = page.url | split: '/lessons/' | first | append: '/' %}
+<p><a href="{{ education_url | relative_url }}#lessons">← {{ site.data.education[page.lang].title }}</a></p>
+<p>{{ words.intro }}</p>
+{% assign stations = 'birds,mammals,marine-life' | split: ',' %}
+<nav class="field-nav" aria-label="{{ words.title }}">{% for key in stations %}<a href="#observe-{{ key }}">{{ words[key][0] }}</a>{% endfor %}</nav>
+<p id="field-progress" aria-live="polite" hidden>{{ words.progress }} <span>0</span> / {{ stations.size }}</p>
+{% for key in stations %}{% include field-activity.html topic=key %}{% endfor %}
+<script defer src="{{ '/assets/js/field-activities.js' | relative_url }}"></script>

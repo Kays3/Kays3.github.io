@@ -1,0 +1,64 @@
+en:
+  progress: Activities solved
+  hints:
+    birds: Compare the cheek just below the eye.
+    mammals: Trace the outline from forehead to nose.
+    marine-life: Look where the abdomen bends.
+  title: Wildlife through prints and photographs
+  intro: Compare a Japanese woodblock print with two wildlife photographs. Open any image to inspect a detail, then choose the feature that answers the question.
+  guide: Explore the field guide
+  all: All three activities
+  right: Correct.
+  retry: Look again.
+  reveal: Show the explanation
+  birds: [Ducks on winter water, Mallard and snow-covered reeds, Mallard, Common goldeneye, Which field mark distinguishes the male goldeneye in the photograph?, A yellow bill, A round white spot beside the bill, A green head alone, The goldeneye has a white spot between its eye and bill. The mallard has a yellow bill and lacks this spot.]
+  mammals: [A fox in art and in the field, Dancing fox with a lotus-leaf hat, Red fox, Domestic cat, Which detail in the photograph also helps you recognise the fox in the print?, A long pointed muzzle, A leaf worn as a hat, Standing on two legs, Follow the outline from forehead to nose. The long muzzle appears in both foxes. The hat and dancing pose belong to the artist’s story.]
+  marine-life: [Read the shape of a tail, Spiny lobster and shrimp, Japanese spiny lobster tail, Clownfish, Which detail of the photographed lobster tail can you also find in Hiroshige’s print?, A single flexible fin, White stripes across the body, Overlapping shell segments, Trace the bands of shell along the abdomen to the tail fan. The clownfish has a tail fin supported by rays.]
+ja:
+  progress: 正解した課題
+  hints:
+    birds: 目のすぐ下の頬を見比べましょう。
+    mammals: 額から鼻先までの輪郭をたどりましょう。
+    marine-life: 腹部が曲がるところを見てみましょう。
+  title: 版画と写真で学ぶ野生動物
+  intro: 日本の木版画と2枚の写真を見比べましょう。画像を開いて細部を観察し、問いに合う特徴を選んでください。
+  guide: フィールドガイドを読む
+  all: 3つの観察課題
+  right: 正解です。
+  retry: もう一度観察しましょう。
+  reveal: 解説を読む
+  birds: [冬の水辺のカモ, 雪の葦とマガモ, マガモ, ホオジロガモ, 写真のホオジロガモの雄を見分ける手がかりは？, 黄色いくちばし, くちばしの横の丸い白斑, 頭が緑色であることだけ, ホオジロガモには目とくちばしの間に丸い白斑があります。マガモの雄は黄色いくちばしを持ち、この白斑はありません。]
+  mammals: [版画と写真のキツネ, 蓮の葉をかぶって踊るキツネ, アカギツネ, イエネコ, 写真と版画の両方でキツネを見分ける手がかりは？, 細長く尖った口先, 頭にかぶった葉, 後ろ脚だけで立つ姿, 額から鼻先までの輪郭をたどると、どちらのキツネも口先が長く尖っています。葉と踊る姿は画家の物語の一部です。]
+  marine-life: [尾の形を読み取る, 伊勢海老と芝蝦, イセエビの尾, カクレクマノミ, 写真のイセエビの尾と広重の版画に共通する特徴は？, しなやかな1枚のひれ, 体を横切る白い縞, 重なり合う殻の節, 腹部の殻の節をたどると、扇状の尾に続きます。クマノミの尾びれは細い軟条に支えられています。]
+ru:
+  progress: Решено заданий
+  hints:
+    birds: Сравните щёки птиц чуть ниже глаз.
+    mammals: Проследите контур от лба до носа.
+    marine-life: Посмотрите на место сгиба брюшка.
+  title: Животные на гравюрах и фотографиях
+  intro: Сравните японскую гравюру с двумя фотографиями. Откройте изображение, рассмотрите детали и выберите признак, который отвечает на вопрос.
+  guide: Открыть полевой определитель
+  all: Все три задания
+  right: Верно.
+  retry: Присмотритесь ещё раз.
+  reveal: Показать объяснение
+  birds: [Утки на зимнем водоёме, Кряква у заснеженного тростника, Кряква, Обыкновенный гоголь, Как узнать самца гоголя на фотографии?, Жёлтый клюв, Круглое белое пятно у клюва, Только по зелёной голове, У гоголя между глазом и клювом есть круглое белое пятно. У селезня кряквы клюв жёлтый и такого пятна нет.]
+  mammals: [Лисица на гравюре и в природе, Танцующая лисица в шляпе из листа лотоса, Обыкновенная лисица, Домашняя кошка, Какая деталь на фотографии помогает узнать лисицу и на гравюре?, Длинная заострённая морда, Лист на голове, Стойка на задних лапах, Проследите линию от лба до носа. На обоих изображениях у лисицы вытянутая морда. Шляпа и танец относятся к сюжету гравюры.]
+  marine-life: [Рассмотрите хвост, Лангуст и креветка, Хвост японского лангуста, Рыба-клоун, Какую деталь хвоста лангуста на фотографии можно найти и на гравюре Хиросигэ?, Один гибкий плавник, Белые полосы поперёк тела, Налегающие друг на друга сегменты панциря, Проследите сегменты брюшка до хвостового веера. У рыбы-клоуна хвостовой плавник поддерживают лучи.]
+kk:
+  progress: Орындалған тапсырмалар
+  hints:
+    birds: Құстардың көзінің астындағы ұртын салыстырыңыз.
+    mammals: Маңдайдан мұрын ұшына дейінгі сызыққа қараңыз.
+    marine-life: Құрсақтың иілген тұсына қараңыз.
+  title: Гравюралар мен фотолардағы жануарлар
+  intro: Жапон гравюрасын екі фотосуретпен салыстырыңыз. Суретті ашып, ұсақ бөлшектерін қараңыз да, сұраққа сәйкес белгіні таңдаңыз.
+  guide: Далалық анықтамалықты ашу
+  all: Үш тапсырманы да көру
+  right: Дұрыс.
+  retry: Қайта қарап көріңіз.
+  reveal: Түсіндірмесін көру
+  birds: [Қысқы су айдынындағы үйректер, Қар басқан қамыс жанындағы барылдауық үйрек, Барылдауық үйрек, Кәдімгі сусылдақ, Фотодағы аталық сусылдақты қай белгісінен тануға болады?, Сары тұмсығынан, Тұмсық жанындағы дөңгелек ақ дағынан, Тек басының жасыл түсінен, Сусылдақтың көзі мен тұмсығының арасында дөңгелек ақ дақ бар. Аталық барылдауық үйректің тұмсығы сары әрі онда мұндай дақ жоқ.]
+  mammals: [Гравюрадағы және табиғаттағы түлкі, Басына лотос жапырағын киіп билеген түлкі, Қызыл түлкі, Үй мысығы, Фотодағы қандай белгі гравюрадағы түлкіні де тануға көмектеседі?, Ұзын әрі сүйір тұмсығы, Басына киген жапырағы, Артқы аяқтарымен тұруы, Маңдайынан мұрнына дейінгі сызыққа қараңыз. Екі суретте де түлкінің тұмсығы ұзын. Жапырақ пен би қимылы суретшінің қиялынан туған.]
+  marine-life: [Құйрықтың пішінін зерттеу, Лангуст пен асшаян, Жапон лангустының құйрығы, Сайқымазақ балық, Лангуст құйрығының фотосындағы қай белгі Хиросигэ гравюрасында да көрінеді?, Бір иілгіш жүзбеқанат, Денесіндегі ақ жолақтар, Бірін-бірі жауып тұрған сауыт бунақтары, Құрсақтағы сауыт бунақтарын желпуіш тәрізді құйрығына дейін қадағалаңыз. Сайқымазақ балықтың құйрық жүзбеқанатын сәулелер ұстап тұрады.]

@@ -5,6 +5,10 @@
 {% if page.topic %}
   <p><a href="{{ education_url | relative_url }}">← {{ copy.title }}</a></p>
 
+<p>{{ site.data.field_lesson[page.lang].intro }}</p>
+{% include field-activity.html topic=page.topic %}
+<script defer src="{{ '/assets/js/field-activities.js' | relative_url }}"></script>
+
 <div class="education-grid">
   {% for item in site.data.education.resources %}
     {% unless item.topic == page.topic %}{% continue %}{% endunless %}
