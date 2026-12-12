@@ -2,10 +2,10 @@
 {% assign current_language = page.lang | default: 'en' %}
 {% assign navigation_text = site.data.languages[current_language] %}
 {% assign language_prefix = '' %}{% unless current_language == 'en' %}{% assign language_prefix = '/' | append: current_language %}{% endunless %}
-<div class="masthead">
+<header class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
+      <nav aria-label="{{ navigation_text.navigation }}" id="site-nav" class="greedy-nav">
         <button type="button" aria-label="{{ navigation_text.menu }}" data-open="{{ navigation_text.menu }}" data-close="{{ navigation_text.close_menu }}" aria-controls="site-nav-links" aria-expanded="false"><span class="navicon" aria-hidden="true"></span></button>
         <ul class="visible-links">
           <li class="masthead__menu-item masthead__menu-item--lg persist {% if page.url == '/' or page.url == '/index.html' %}selected{% endif %}">
@@ -19,7 +19,7 @@
             {% endif %}
             <li class="masthead__menu-item {% if page.url contains link.url and link.url != '/' %}selected{% endif %}">
               {% assign navigation_key = link.url | remove: '/' %}{% if navigation_key == '' %}{% assign navigation_key = 'home' %}{% endif %}
-              <a href="{{ domain }}{{ link.url }}">{{ navigation_text[navigation_key] | default: link.title }}</a>
+              <a href="{{ domain }}{{ link.url }}"{% if page.url == link.url or page.english_url == link.url %} aria-current="page"{% endif %}>{{ navigation_text[navigation_key] | default: link.title }}</a>
             </li>
           {% endfor %}
         </ul>
@@ -37,4 +37,4 @@
       })();
     </script>
   </div>
-</div>
+</header>

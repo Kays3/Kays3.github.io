@@ -56,7 +56,7 @@
           {% if subject == 'birds' %}{% assign visual = 'okinawa' %}{% elsif subject == 'marine-life' %}{% assign visual = 'ocean' %}{% endif %}
       {% endcase %}
       <div class="education-tile education-tile--{{ subject }}"{% if panel_id != '' %} id="{{ panel_id }}"{% endif %}>
-        {% include wildlife-visual.html subject=visual alt=label preview=true %}
+        {% include wildlife-visual.html subject=visual alt="" preview=true %}
         <a class="education-tile__link" href="{{ target }}">{{ label }}</a>
         {% if description != '' %}<p{% if subject == 'marine-life' %} id="anemone"{% endif %}>{{ description }}</p>{% endif %}
       </div>

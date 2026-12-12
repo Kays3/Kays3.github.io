@@ -2,6 +2,6 @@
 layout: single
 ---
 {{ content }}
-<nav class="reading-related" aria-label="{{ site.data.languages[page.lang].switch }}">
-  <a href="{{ page.english_url | relative_url }}" lang="en">{{ site.data.languages[page.lang].original }}</a>
+<nav class="reading-related" aria-label="{{ site.data.languages[page.lang].original }}">
+  <a href="{{ page.english_url | relative_url }}" hreflang="en">{{ site.data.languages[page.lang].original }}</a>
 </nav>

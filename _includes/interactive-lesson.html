@@ -26,7 +26,7 @@
         <span>{{ nav.fpr }}</span>
       </div>
       <div>
-      <label for="lesson-cutoff">{{ nav.cutoff }} <output id="cutoff-value" for="lesson-cutoff">5</output></label>
+      <label for="lesson-cutoff">{{ nav.cutoff }}</label> <span id="cutoff-value">5</span>
       <div class="cutoff-control" hidden>
         <button type="button" id="cutoff-minus" aria-label="{{ nav.lower_cut }}">−</button>
         <input id="lesson-cutoff" type="range" min="0" max="10" value="5" step="1">
@@ -40,8 +40,10 @@
           <tr><th scope="row">{{ nav.negative }}</th><td id="cutoff-fn">{{ initial.fn }}</td><td id="cutoff-tn">{{ initial.tn }}</td></tr>
         </tbody>
       </table>
+      <div aria-live="polite" aria-atomic="true">
       <p class="roc-rates" hidden>{{ nav.sensitivity }} <b id="roc-sensitivity"></b> · {{ nav.specificity }} <b id="roc-specificity"></b></p>
-      <output id="cutoff-summary" aria-live="polite" data-fp="{{ nav.fp }}" data-fn="{{ nav.fn }}">{{ nav.fp }}: {{ initial.fp }} · {{ nav.fn }}: {{ initial.fn }}</output>
+      <span id="cutoff-summary" data-fp="{{ nav.fp }}" data-fn="{{ nav.fn }}">{{ nav.fp }}: {{ initial.fp }} · {{ nav.fn }}: {{ initial.fn }}</span>
+      </div>
       </div></div>
     </fieldset>
     <section class="roc-practice"><h2>{{ nav.step3 }}</h2><p>{{ nav.challenge }}</p>
@@ -67,8 +69,10 @@
       <img src="{{ '/images/education/geneformer/umap-300.png' | relative_url }}" alt="{{ nav.map_alt }}"><span class="cell-marker" aria-hidden="true"></span></div>
       <figcaption><a href="{{ '/images/education/geneformer/umap-300.png' | relative_url }}">{{ nav.zoom }} ↗</a> · <a href="https://github.com/Kays3/geneformer-petadimension-starter/blob/feb8cb2a38022c1a5e19d6c7cac0bd50e2756064/quickstart/img/umap_300_cells.png">Geneformer</a></figcaption>
     </figure>
+    <div aria-live="polite" aria-atomic="true">
     <p class="cell-note-lower">{{ nav.lower_note }}</p>
     <p class="cell-note-right">{{ nav.right_note }}</p>
+    </div>
     </div>
   {% else %}
     <p>{{ lesson.body }}</p>
@@ -80,6 +84,7 @@
   <ul>{% for url in item.links %}<li><a href="{{ url }}">{{ lesson.links[forloop.index0] }}</a></li>{% endfor %}</ul>
   <nav class="lesson-siblings" aria-label="{{ copy.gallery.lessons }}">
     <a href="{{ hub | relative_url }}#lessons">← {{ nav.all }}</a>
+    <a href="{{ hub | append: 'lessons/wildlife/' | relative_url }}">{{ site.data.field_lesson[page.lang].title }} →</a>
     {% for other in site.data.education.resources %}
       {% unless other.topic or other.key == item.key %}
         <a href="{{ hub | append: 'lessons/' | append: other.key | append: '/' | relative_url }}">{{ nav[other.key] }} →</a>

@@ -13,7 +13,9 @@ layout: compress
 
   <body>
     {% assign language_code = page.lang | default: 'en' %}
-    <a class="skip-link" href="#main">{{ site.data.languages[language_code].skip }}</a>
+    {% assign skip_target = 'main' %}
+    {% if page.url contains '/education/' %}{% assign skip_target = 'education-content' %}{% endif %}
+    <a class="skip-link" href="#{{ skip_target }}">{{ site.data.languages[language_code].skip }}</a>
 
     <div id="page-loader" class="page-loader" role="status" aria-label="{{ site.data.languages[language_code].loading }}">
       <svg class="solar" viewBox="0 0 200 200" aria-hidden="true" focusable="false">
@@ -30,6 +32,7 @@ layout: compress
     {% include browser-upgrade.html %}
     {% include language-switcher.html %}
     {% include masthead.html %}
+    {% if page.url contains '/education/' %}<main id="education-content" tabindex="-1">{% endif %}
     {% if page.hero or page.education_collage or page.lesson_key %}
       {% unless page.education_collage and page.topic == nil %}{% include section-banner.html %}{% endunless %}
     {% endif %}
@@ -40,6 +43,7 @@ layout: compress
       {% unless page.url == edu_home %}
         <p class="education-return"><a class="education-start" href="{{ edu_home | relative_url }}">← {{ site.data.education[language_code].browse.home }}</a></p>
       {% endunless %}
+    </main>
     {% endif %}
 
     <div class="page__footer">

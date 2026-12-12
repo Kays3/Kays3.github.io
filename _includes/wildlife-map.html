@@ -3,7 +3,11 @@
 {% if page.lang == 'en' %}{% assign map_home = '/education/' %}{% else %}{% assign map_home = '/' | append: page.lang | append: '/education/' %}{% endif %}
 {% assign birds_route = map_home | append: 'birds/' %}
 <section class="guide-atlas" aria-labelledby="wildlife-map">
-  <h2 id="wildlife-map">{{ atlas.heading }}</h2>
+  {% if page.education_collage and page.topic == nil %}
+    <h3 id="wildlife-map">{{ atlas.heading }}</h3>
+  {% else %}
+    <h2 id="wildlife-map">{{ atlas.heading }}</h2>
+  {% endif %}
   <p class="guide-atlas__intro">{{ atlas.intro }}</p>
   <figure class="guide-map">
     <svg viewBox="0 0 980 370" role="group" aria-label="{{ atlas.map_label }}">
@@ -21,7 +25,7 @@
       {% for pin in pins %}
         {% assign p = pin | split: ':' %}
         {% assign pkey = p[0] %}{% assign place = atlas.places[pkey] %}
-        <a class="guide-map__pin" href="{{ map_home | relative_url }}#place-{{ p[0] }}">
+        <a class="guide-map__pin" aria-label="{{ forloop.index }} · {{ place.name | escape }}" href="{{ map_home | relative_url }}#place-{{ p[0] }}">
           <circle cx="{{ p[1] }}" cy="{{ p[2] }}" r="13"/>
           <text class="guide-map__num" x="{{ p[1] }}" y="{{ p[2] | plus: 5 }}">{{ forloop.index }}</text>
           <text class="guide-map__label" x="{% if p[3] == 'end' %}{{ p[1] | minus: 20 }}{% else %}{{ p[1] | plus: 20 }}{% endif %}" y="{{ p[2] | plus: 6 }}" text-anchor="{{ p[3] }}">{{ place.name }}</text>
@@ -42,7 +46,7 @@
         {% for spot in spots %}
           {% assign q = spot | split: ':' %}
           {% assign lkey = q[5] %}
-          <a class="guide-map__pin guide-map__pin--site" href="{{ birds_route | append: '#' | append: q[3] | relative_url }}">
+          <a class="guide-map__pin guide-map__pin--site" aria-label="{{ q[0] }} · {{ hk[lkey] | escape }} · {{ hk.title | escape }}" href="{{ birds_route | append: '#' | append: q[3] | relative_url }}">
             <circle cx="{{ q[1] }}" cy="{{ q[2] }}" r="9"/>
             <text class="guide-map__num" x="{{ q[1] }}" y="{{ q[2] | plus: 4.5 }}">{{ q[0] }}</text>
             <text class="guide-map__label" x="{{ q[1] }}" y="{{ q[2] | plus: q[4] }}" text-anchor="middle">{{ hk[lkey] }}</text>
@@ -50,6 +54,19 @@
         {% endfor %}
       </g>
     </svg>
-    <figcaption>{{ atlas.credit }}</figcaption>
+    <figcaption>
+      <div class="guide-map__key">
+        {% for pin in pins %}
+          {% assign key = pin | split: ':' | first %}
+          <a href="{{ map_home | relative_url }}#place-{{ key }}"><span>{{ forloop.index }}</span>{{ atlas.places[key].name }}</a>
+        {% endfor %}
+        {% for spot in spots %}
+          {% assign q = spot | split: ':' %}
+          {% assign lkey = q[5] %}
+          <a href="{{ birds_route | append: '#' | append: q[3] | relative_url }}"><span>{{ q[0] }}</span>{% if lkey == 'sapporo' %}{{ hk.sites.first.place }}{% else %}{{ hk[lkey] }}{% endif %}</a>
+        {% endfor %}
+      </div>
+      {{ atlas.credit }}
+    </figcaption>
   </figure>
 </section>

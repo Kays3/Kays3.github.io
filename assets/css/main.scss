@@ -210,7 +210,8 @@ figcaption { font-family: var(--kd-sans); }
 .masthead { background: var(--kd-nav); border: 0; box-shadow: none; position: static; }
 .masthead__inner-wrap { align-items: center; display: flex; gap: 0.6rem; padding-block: .35rem; }
 .masthead__menu { flex: 1 1 auto; min-width: 0; }
-.greedy-nav { background: transparent; }
+.greedy-nav { background: transparent; min-width: 0; }
+.greedy-nav > button:not(.hidden) + .visible-links { margin-inline: 0 auto; }
 .greedy-nav .visible-links { margin: 0 auto; }
 .greedy-nav a { color: #fff; font-family: var(--kd-sans); font-size: 0.76rem; font-weight: 600; letter-spacing: 0.08em; margin: 0 0.7rem; padding: 0.85rem 0; text-transform: uppercase; white-space: nowrap; }
 .greedy-nav a:hover { color: #fff; }
@@ -222,6 +223,7 @@ figcaption { font-family: var(--kd-sans); }
 .greedy-nav button .navicon, .greedy-nav button .navicon::before, .greedy-nav button .navicon::after { background: #fff; }
 .greedy-nav .hidden-links { background: var(--kd-surface); border-color: var(--kd-line); z-index: 40; }
 .greedy-nav .hidden-links a { color: var(--kd-ink); }
+.masthead .hidden-links a:focus-visible { outline-color: var(--kd-focus); outline-offset: -3px; }
 .greedy-nav .hidden-links a:hover { background: var(--kd-pathology-soft); color: var(--kd-ocean); }
 .greedy-nav .hidden-links::before { border-color: var(--kd-line) transparent; }
 .greedy-nav .hidden-links::after { border-color: var(--kd-surface) transparent; }
@@ -477,7 +479,7 @@ figcaption { font-family: var(--kd-sans); }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; }
-  .solar__planet { animation: none !important; }
+  .solar__planet, .masthead, #main, .page__footer { animation: none !important; }
 }
 
 /* About page — privacy-conscious scientific visual redesign */
@@ -997,7 +999,7 @@ body { background-image: none; }
 .cutoff-table td,.cutoff-table th { text-align:center; overflow-wrap:anywhere; }
 .cutoff-table caption { font-weight:650; text-align:left; }
 
-.roc-title { scroll-margin-top: 1rem; }
+.roc-title { scroll-margin-top: 6rem; }
 .roc-workbench { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; align-items: center; }
 .roc-plot svg { display: block; width: 100%; height: auto; }
 .roc-plot strong, .roc-plot span { display: block; font-size: .85rem; }
@@ -1078,6 +1080,11 @@ details.research-publications[open] > summary { margin-bottom: 0.45rem; }
   background: #edf3f2; border: 1px solid #abc2bc; border-top: 4px solid #385d54;
   border-radius: 3px; padding: clamp(.4rem, 1.6vw, 1rem);
 }
+html[data-theme="dark"] {
+  .wildlife-visual--hokkaido, #place-sapporo, .wildlife-visual .woodblock-plate {
+    background: var(--kd-surface); border-color: #709b92;
+  }
+}
 .wildlife-visual--hokkaido { background-image: repeating-linear-gradient(0deg, transparent 0 23px, #dce6e3 23px 24px); }
 .field-nav, .field-activity fieldset { display: flex; flex-wrap: wrap; gap: .6rem 1rem; }
 .field-nav a, .field-activity label { display: block; padding: .5rem .75rem; border: 1px solid #869d91; border-radius: .3rem; }
@@ -1090,7 +1097,7 @@ details.research-publications[open] > summary { margin-bottom: 0.45rem; }
   input { display: inline; width: auto; margin: 0; }
   details { margin-bottom: .75rem; }
   .field-feedback { flex-basis: 100%; margin: 0; }
-  .field-feedback:empty { display: none; }
+  .field-feedback:empty { height: 0; }
 }
 .field-plates {
   display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; padding: .8rem; background: #f4f0e6; color: #263c35;
@@ -1104,6 +1111,22 @@ details.research-publications[open] > summary { margin-bottom: 0.45rem; }
   .field-plates { grid-template-columns: 1fr; }
   .field-art { grid-column: 1 / -1; }
   .field-plates .field-art > a { height: 12rem; }
+}
+
+#education-content {
+  overflow-wrap: anywhere;
+  :is(a, button, summary, input, iframe):focus-visible { scroll-margin-block: 6rem 1rem; }
+  :is(.field-activity, .cell-inspector) label:has(input:focus-visible) {
+    outline: 3px solid var(--kd-focus); outline-offset: 3px;
+  }
+  :is(.bird-notes, .lesson-answer, .field-activity) summary {
+    min-height: 44px; padding-block: .55rem; cursor: pointer;
+  }
+  .education-tile { position: relative; }
+  .education-tile__link::after { content: ""; position: absolute; inset: 0; }
+  .education-tile:has(a:focus-visible) { outline: 3px solid var(--kd-focus); outline-offset: 3px; }
+  .education-tile:hover .education-tile__link { text-decoration-thickness: 2px; }
+  .cutoff-exercise, .cell-inspector fieldset { min-width: 0; }
 }
 
 .education-jumps { display: flex; flex-wrap: wrap; gap: .45rem .65rem; margin-top: 1rem; }

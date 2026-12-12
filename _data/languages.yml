@@ -8,6 +8,7 @@ en:
   publications: Publications
   cv: CV
   contact: Contact
+  navigation: Main
   menu: Open navigation menu
   close_menu: Close navigation menu
   skip: Skip to content
@@ -37,6 +38,7 @@ ja:
   publications: 論文
   cv: 経歴
   contact: お問い合わせ
+  navigation: メイン
   menu: ナビゲーションを開く
   close_menu: ナビゲーションを閉じる
   skip: 本文へ移動
@@ -66,6 +68,7 @@ ru:
   publications: Публикации
   cv: Резюме
   contact: Контакты
+  navigation: Главное меню
   menu: Открыть меню
   close_menu: Закрыть меню
   skip: Перейти к содержанию
@@ -95,6 +98,7 @@ kk:
   publications: Жарияланымдар
   cv: Түйіндеме
   contact: Байланыс
+  navigation: Негізгі мәзір
   menu: Мәзірді ашу
   close_menu: Мәзірді жабу
   skip: Мазмұнға өту
