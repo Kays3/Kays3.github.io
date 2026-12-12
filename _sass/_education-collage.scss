@@ -66,6 +66,21 @@ html .guide-atlas {
   .guide-map__pin:focus-visible { outline: none; }
   .guide-map__pin:focus-visible .guide-map__label { fill: var(--kd-coral); text-decoration: underline; }
   .guide-map figcaption { font-size: .8rem; color: var(--kd-muted); margin-top: .35rem; }
+  .guide-map__zoom { fill: none; stroke: var(--kd-ink); stroke-width: 1.6; stroke-dasharray: 4 3; }
+  .guide-map__zoom-line { fill: none; stroke: var(--kd-ink); stroke-width: 1; stroke-dasharray: 4 3; opacity: .55; }
+  .guide-map__panel { fill: var(--kd-surface); }
+  .guide-map__panel-edge { fill: none; stroke: var(--kd-ink); stroke-width: 1.6; }
+  .guide-map__river { fill: none; stroke: var(--ry-sky); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+  .guide-map__pin--site circle { stroke-width: 2.5; }
+  .guide-map__pin--site:hover circle, .guide-map__pin--site:focus-visible circle { r: 14; }
+
+  .guide-hokkaido { margin: -.5rem 0 1.5rem; }
+  .guide-hokkaido h3 { margin: 0 0 .4rem; font-size: 1.05rem; }
+  .guide-hokkaido ul { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; font-size: .92rem; }
+  .guide-hokkaido__pin {
+    display: inline-grid; place-items: center; width: 1.45rem; height: 1.45rem; margin-right: .25rem; border-radius: 50%;
+    background: var(--ry-vermilion); color: var(--kd-on-accent); font-size: .8rem; font-weight: 700; vertical-align: .05em;
+  }
 
   .guide-places { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
   .guide-place {

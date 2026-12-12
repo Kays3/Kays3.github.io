@@ -2,8 +2,11 @@
   Printable posters and field guides grouped by place, with an illustrated map.
   Called from education-banner.html with copy (the language block of _data/education.yml) and hub (the education page URL).
   Land outlines: _includes/guide-map-land.svg, projected from Natural Earth 1:50m countries (public domain).
+  The panel on the right enlarges Hokkaido (_includes/guide-map-hokkaido.svg, Natural Earth 1:10m) and marks the
+  bird-watching places of the birds guide; its pins and the list under the map link to those sections.
 {% endcomment %}
 {% assign atlas = copy.atlas %}
+{% assign hk = atlas.hokkaido %}
 {% assign birds = site.data.education.resources | where: 'key', 'winter-birds' | first %}
 {% assign mammals = site.data.education.resources | where: 'key', 'winter-mammals' | first %}
 {% capture birds_route %}{{ hub }}birds/{% endcapture %}
@@ -16,14 +19,15 @@
   <h2 id="guide-atlas-heading">{{ copy.posters_heading }} · {{ atlas.heading }}</h2>
   <p class="guide-atlas__intro">{{ atlas.intro }}</p>
   <figure class="guide-map">
-    <svg viewBox="0 0 720 370" role="img" aria-label="{{ atlas.map_label }}">
+    <svg viewBox="0 0 980 370" role="img" aria-label="{{ atlas.map_label }}">
       <defs>
         <pattern id="guide-map-waves" width="28" height="14" patternUnits="userSpaceOnUse">
           <path d="M0 14a14 14 0 0 1 28 0M7 14a7 7 0 0 1 14 0" fill="none" stroke="currentColor" stroke-width="1"/>
         </pattern>
+        <clipPath id="guide-map-hokkaido-clip"><rect x="738" y="16" width="228" height="338" rx="10"/></clipPath>
       </defs>
-      <rect class="guide-map__sea" width="720" height="370"/>
-      <rect class="guide-map__waves" width="720" height="370" fill="url(#guide-map-waves)"/>
+      <rect class="guide-map__sea" width="980" height="370"/>
+      <rect class="guide-map__waves" width="980" height="370" fill="url(#guide-map-waves)"/>
       {% include guide-map-land.svg %}
       <path class="guide-map__route" d="M118 59C330 20 560 60 654 139M654 139C640 220 600 270 549 308"/>
       {% assign pins = 'astana:118:59:start,sapporo:654:139:end,okinawa:549:308:end' | split: ',' %}
@@ -36,9 +40,38 @@
           <text class="guide-map__label" x="{% if p[3] == 'end' %}{{ p[1] | minus: 20 }}{% else %}{{ p[1] | plus: 20 }}{% endif %}" y="{{ p[2] | plus: 6 }}" text-anchor="{{ p[3] }}">{{ place.name }}</text>
         </a>
       {% endfor %}
+      <rect class="guide-map__zoom" x="636" y="112" width="55" height="46" rx="4"/>
+      <path class="guide-map__zoom-line" d="M691 112L738 16M691 158L738 354"/>
+      <g class="guide-map__inset">
+        <rect class="guide-map__panel" x="738" y="16" width="228" height="338" rx="10"/>
+        <g clip-path="url(#guide-map-hokkaido-clip)">
+          <rect class="guide-map__sea" x="738" y="16" width="228" height="338"/>
+          {% include guide-map-hokkaido.svg %}
+        </g>
+        <rect class="guide-map__panel-edge" x="738" y="16" width="228" height="338" rx="10"/>
+        <text class="guide-map__label" x="754" y="52">{{ hk.title }}</text>
+        {% assign spots = 'A:811.8:199.7:sapporo-park:end:sapporo,B:904.7:177.2:hokkaido-swans:end:kussharo' | split: ',' %}
+        {% for spot in spots %}
+          {% assign q = spot | split: ':' %}
+          {% assign lkey = q[5] %}
+          <a class="guide-map__pin guide-map__pin--site" href="{{ birds_route | append: '#' | append: q[3] | relative_url }}">
+            <circle cx="{{ q[1] }}" cy="{{ q[2] }}" r="11"/>
+            <text class="guide-map__num" x="{{ q[1] }}" y="{{ q[2] | plus: 5 }}">{{ q[0] }}</text>
+            <text class="guide-map__label" x="{{ q[1] }}" y="{{ q[2] | plus: 40 }}" text-anchor="middle">{{ hk[lkey] }}</text>
+          </a>
+        {% endfor %}
+      </g>
     </svg>
     <figcaption>{{ atlas.credit }}</figcaption>
   </figure>
+  <div class="guide-hokkaido" id="place-hokkaido-birds">
+    <h3>{{ hk.heading }}</h3>
+    <ul>
+      {% for site in hk.sites %}
+        <li><span class="guide-hokkaido__pin" aria-hidden="true">{{ site.pin }}</span> <a href="{{ birds_route | append: '#' | append: site.anchor | relative_url }}">{{ site.guide }}</a> · {{ site.place }}</li>
+      {% endfor %}
+    </ul>
+  </div>
   <div class="guide-places">
     {% assign keys = 'astana,sapporo,okinawa' | split: ',' %}
     {% for key in keys %}
