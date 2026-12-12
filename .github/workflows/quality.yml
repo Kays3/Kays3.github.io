@@ -53,10 +53,8 @@ jobs:
           node --check assets/js/home-anemone.js
           node --check assets/js/plugins/jquery.greedy-navigation.js
 
+      - name: Test link check rules
+        run: node --test scripts/check_links.test.mjs
+
       - name: Check generated links
-        run: >-
-          npx --yes linkinator _site --recurse --silent
-          --retry --retry-errors --retry-errors-count 3
-          --skip 'oita-glocal\.jp'
-          --skip 'github.com/Kays3/H\.pylori'
-          --skip 'github.com/Kays3/TE_Anemonefish_Symbiosis'
+        run: node scripts/check_links.mjs _site

@@ -13,6 +13,23 @@ bundle exec jekyll serve
 
 Then open `http://localhost:4000`.
 
+## Site quality
+
+Run the same checks as GitHub Actions with Node.js 22 or newer and the Ruby setup above.
+
+```bash
+npm ci
+bundle exec jekyll build --config _config.yml,_config_docker.yml
+python3 scripts/check_languages.py _site
+node --test scripts/check_links.test.mjs
+node scripts/check_links.mjs _site
+```
+
+The link check fails on broken local targets and definitive external errors such as 404 and 410.
+External timeouts, rate limits, server errors and recognized bot challenges produce warnings.
+Expand each affected host in the Actions log to see the URLs and referring pages. Recheck
+persistent warnings in a browser. Each run tries the destinations again.
+
 ## Content
 
 - Site settings and profile links: `_config.yml`
