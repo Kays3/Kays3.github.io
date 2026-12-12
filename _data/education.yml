@@ -50,6 +50,7 @@ resources:
       - https://www.aozora.gr.jp/cards/000258/files/42927_15424.html
 en:
   browse:
+    home: "Back to Education"
     label: "On this page"
     lessons: "Try a lesson"
     guides: "Browse field guides"
@@ -183,6 +184,7 @@ en:
     links: [Compare the three plots, Browse the figures]
 ja:
   browse:
+    home: "学習教材のトップへ戻る"
     label: "このページの案内"
     lessons: "課題に挑戦する"
     guides: "観察ガイドを読む"
@@ -316,6 +318,7 @@ ja:
     links: [三つの分布を比較する, 研究図を見る]
 ru:
   browse:
+    home: "Вернуться на главную страницу раздела «Образование»"
     label: "Разделы страницы"
     lessons: "Пройти занятие"
     guides: "Открыть определители"
@@ -449,6 +452,7 @@ ru:
     links: [Сравнить три графика, Посмотреть рисунки]
 kk:
   browse:
+    home: "Білім беру бөлімінің басты бетіне оралу"
     label: "Бет бөлімдері"
     lessons: "Сабақты бастау"
     guides: "Далалық анықтамалықтар"

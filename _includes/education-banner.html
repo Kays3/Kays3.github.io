@@ -3,7 +3,7 @@
 {% assign hub = page.url %}
 <div class="education-banner{% unless page.topic %} education-catalog{% endunless %}">
   {% unless page.topic %}
-  <header class="catalog-grid catalog-heading">
+  <header class="catalog-grid catalog-heading" id="education-start">
     <img src="{{ '/images/education/mountain-study.webp' | relative_url }}" alt="">
     <div><h1>{{ page.title }}</h1><p>{{ page.description }}</p>
       <nav class="education-jumps" aria-label="{{ copy.browse.label }}">
@@ -61,5 +61,7 @@
       </div>
     {% endfor %}
   </div>
-{% unless page.topic %}{% include guide-atlas.html %}{% endunless %}
+{% unless page.topic %}{% include guide-atlas.html %}
+  <p><a class="education-start" href="#education-start">↑ {{ copy.browse.home }}</a></p>
+{% endunless %}
 </div>

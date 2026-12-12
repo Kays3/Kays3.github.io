@@ -1,6 +1,12 @@
 birds:
   art: [education/hiroshige-mallard.webp, Utagawa Hiroshige, The Met · JP2497, 'https://www.metmuseum.org/art/collection/search/56920', CC0]
-  illustration: education/hokkaido-ducks.webp
+  plates:
+    - species: Bucephala clangula
+      file: goldeneye-342.webp
+      number: 342
+    - species: Mergus merganser
+      file: goosander-331.webp
+      number: 331
   answer: 1
 mammals:
   art: [education/field-lesson/fox-art.webp, Ohara Koson, Wikimedia Commons, 'https://commons.wikimedia.org/wiki/File:Ohara_Koson_Dancing_Fox_with_Lotus-leaf_Hat.jpg', CC0]

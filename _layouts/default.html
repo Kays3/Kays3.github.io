@@ -35,6 +35,12 @@ layout: compress
     {% endif %}
     {% if page.education_collage %}{% include education-banner.html %}{% endif %}
     {{ content }}
+    {% if page.url contains '/education/' %}
+      {% if language_code == 'en' %}{% assign edu_home = '/education/' %}{% else %}{% assign edu_home = '/' | append: language_code | append: '/education/' %}{% endif %}
+      {% unless page.url == edu_home %}
+        <p class="education-return"><a class="education-start" href="{{ edu_home | relative_url }}">← {{ site.data.education[language_code].browse.home }}</a></p>
+      {% endunless %}
+    {% endif %}
 
     <div class="page__footer">
       <footer>

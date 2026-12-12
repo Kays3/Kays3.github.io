@@ -8,12 +8,24 @@
       <a href="{{ '/images/' | append: station.art[0] | relative_url }}"><img src="{{ '/images/' | append: station.art[0] | relative_url }}" alt="{{ card[1] | escape }}" decoding="async"></a>
       <figcaption><strong>{{ card[1] }}</strong> {{ station.art[1] }} · <a href="{{ station.art[3] }}">{{ station.art[2] }}</a> · {{ station.art[4] }}</figcaption>
     </figure>
+    {% if station.plates %}
+    {% for plate in station.plates %}
+      {% assign name = site.data.bird_notes[plate.species][page.lang][0] %}
+      {% assign asset = '/images/education/field-lesson/' | append: plate.file | relative_url %}
+      <figure>
+        <a href="{{ asset }}"><img src="{{ asset }}" alt="{{ name | escape }}" loading="lazy" decoding="async"></a>
+        <figcaption><strong>{{ name }}</strong><i>{{ plate.species }}</i> · J. J. Audubon / R. Havell · <a href="https://historical-bird-plates.wells.ee/havell/{{ plate.number }}/">№ {{ plate.number }}</a> · {{ site.data.wildlife_labels[page.lang].rights }}</figcaption>
+      </figure>
+    {% endfor %}
+    {% else %}
     {% assign url = '/images/' | append: station.illustration | relative_url %}
     <figure>
       <a href="{{ url }}"><img src="{{ url }}" alt="{{ card[2] | escape }}" loading="lazy" decoding="async"></a>
       <figcaption><strong>{{ card[2] }}</strong> {{ words.plate }}</figcaption>
     </figure>
+    {% endif %}
   </div>
+  {% if station.plates %}<p class="field-scan-credit"><small>Courtesy of the John James Audubon Center at Mill Grove, Montgomery County Audubon Collection, and Zebra Publishing.</small></p>{% endif %}
   <fieldset data-answer="{{ station.answer }}" data-right="{{ words.right }}" data-retry="{{ words.retry }} {{ words.hints[include.topic] }}">
     <legend>{{ card[3] }}</legend>
     {% for index in (4..6) %}
