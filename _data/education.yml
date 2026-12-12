@@ -55,7 +55,7 @@ en:
   atlas:
     heading: "Where the guides come from"
     intro: "Each guide is written for one place. Choose a city on the map to see its posters and field guides."
-    map_label: "Map from Kazakhstan to Japan with Astana, Sapporo and Okinawa marked, and an enlarged Hokkaido showing bird-watching places in Sapporo and at Lake Kussharo"
+    map_label: "Map from Kazakhstan to Japan with Astana, Sapporo and Okinawa marked, and an enlarged Hokkaido showing bird-watching places in Sapporo, Tomakomai and at Lake Kussharo"
     credit: "Map outlines: Natural Earth (public domain)"
     posters: "A4 posters (PDF)"
     guides: "Online field guides"
@@ -69,10 +69,12 @@ en:
       heading: "Where to watch the birds of the Hokkaido sections"
       sapporo: "Sapporo"
       kussharo: "Kussharo"
+      tomakomai: "Tomakomai"
       sites:
         - { pin: "A", place: "parks in Sapporo", guide: "What Sapporo’s park birds eat in winter", anchor: "sapporo-park" }
         - { pin: "A", place: "Toyohira River, Sapporo", guide: "Ducks on Hokkaido’s open rivers", anchor: "hokkaido-ducks" }
         - { pin: "B", place: "Sunayu, Lake Kussharo", guide: "Whooper and tundra swans", anchor: "hokkaido-swans" }
+        - { pin: "C", place: "Lake Utonai, Tomakomai", guide: "Whooper and tundra swans", anchor: "hokkaido-swans" }
   lesson_nav:
     roc: "Interactive ROC curve"
     sensitivity: "Sensitivity"
@@ -180,7 +182,7 @@ ja:
   atlas:
     heading: "ガイドの舞台"
     intro: "どのガイドも一つの土地のために作りました。地図の都市を選ぶと、その土地のポスターとフィールドガイドが見られます。"
-    map_label: "カザフスタンから日本までの地図。アスタナ、札幌、沖縄に印。北海道の拡大図に札幌と屈斜路湖の鳥の観察地"
+    map_label: "カザフスタンから日本までの地図。アスタナ、札幌、沖縄に印。北海道の拡大図に札幌・苫小牧・屈斜路湖の鳥の観察地"
     credit: "地図の輪郭：Natural Earth（パブリックドメイン）"
     posters: "A4ポスター（PDF）"
     guides: "オンラインのフィールドガイド"
@@ -194,10 +196,12 @@ ja:
       heading: "北海道の鳥の観察地"
       sapporo: "札幌"
       kussharo: "屈斜路湖"
+      tomakomai: "苫小牧"
       sites:
         - { pin: "A", place: "札幌の公園", guide: "札幌の公園の鳥は冬に何を食べる？", anchor: "sapporo-park" }
         - { pin: "A", place: "札幌・豊平川", guide: "凍らない川のカモ", anchor: "hokkaido-ducks" }
         - { pin: "B", place: "屈斜路湖・砂湯", guide: "オオハクチョウとコハクチョウ", anchor: "hokkaido-swans" }
+        - { pin: "C", place: "苫小牧・ウトナイ湖", guide: "オオハクチョウとコハクチョウ", anchor: "hokkaido-swans" }
   lesson_nav:
     roc: "ROC曲線を操作する"
     sensitivity: "感度"
@@ -305,7 +309,7 @@ ru:
   atlas:
     heading: "Откуда эти путеводители"
     intro: "Каждый путеводитель написан для одного места. Выберите город на карте, чтобы увидеть его плакаты и путеводители."
-    map_label: "Карта от Казахстана до Японии с отметками Астаны, Саппоро и Окинавы и увеличенным Хоккайдо, где отмечены места наблюдения птиц в Саппоро и на озере Куссяро"
+    map_label: "Карта от Казахстана до Японии с отметками Астаны, Саппоро и Окинавы и увеличенным Хоккайдо, где отмечены места наблюдения птиц в Саппоро, Томакомае и на озере Куссяро"
     credit: "Контуры карты: Natural Earth (общественное достояние)"
     posters: "Плакаты A4 (PDF)"
     guides: "Онлайн-путеводители"
@@ -319,10 +323,12 @@ ru:
       heading: "Где наблюдать птиц из разделов о Хоккайдо"
       sapporo: "Саппоро"
       kussharo: "Куссяро"
+      tomakomai: "Томакомай"
       sites:
         - { pin: "A", place: "парки Саппоро", guide: "Чем зимой питаются птицы парков Саппоро", anchor: "sapporo-park" }
         - { pin: "A", place: "река Тоёхира, Саппоро", guide: "Утки на незамерзающих реках Хоккайдо", anchor: "hokkaido-ducks" }
         - { pin: "B", place: "Сунаю, озеро Куссяро", guide: "Лебедь-кликун и малый лебедь", anchor: "hokkaido-swans" }
+        - { pin: "C", place: "озеро Утонай, Томакомай", guide: "Лебедь-кликун и малый лебедь", anchor: "hokkaido-swans" }
   lesson_nav:
     roc: "Интерактивная ROC-кривая"
     sensitivity: "Чувствительность"
@@ -430,7 +436,7 @@ kk:
   atlas:
     heading: "Нұсқаулықтар қай жерден"
     intro: "Әр нұсқаулық бір жерге арналған. Сол жердің постерлері мен нұсқаулықтарын көру үшін картадан қаланы таңдаңыз."
-    map_label: "Қазақстаннан Жапонияға дейінгі карта, Астана, Саппоро және Окинава белгіленген; Хоккайдоның үлкейтілген картасында Саппоро мен Куссяро көліндегі құс бақылайтын жерлер көрсетілген"
+    map_label: "Қазақстаннан Жапонияға дейінгі карта, Астана, Саппоро және Окинава белгіленген; Хоккайдоның үлкейтілген картасында Саппоро, Томакомай және Куссяро көліндегі құс бақылайтын жерлер көрсетілген"
     credit: "Карта контурлары: Natural Earth (қоғамдық игілік)"
     posters: "A4 постерлері (PDF)"
     guides: "Онлайн далалық нұсқаулықтар"
@@ -444,10 +450,12 @@ kk:
       heading: "Хоккайдо бөлімдеріндегі құстарды қайдан бақылауға болады"
       sapporo: "Саппоро"
       kussharo: "Куссяро"
+      tomakomai: "Томакомай"
       sites:
         - { pin: "A", place: "Саппоро саябақтары", guide: "Саппоро саябақтарындағы құстар қыста немен қоректенеді", anchor: "sapporo-park" }
         - { pin: "A", place: "Тоёхира өзені, Саппоро", guide: "Хоккайдоның қатпайтын өзендеріндегі үйректер", anchor: "hokkaido-ducks" }
         - { pin: "B", place: "Сунаю, Куссяро көлі", guide: "Сұңқылдақ аққу мен кіші аққу", anchor: "hokkaido-swans" }
+        - { pin: "C", place: "Утонай көлі, Томакомай", guide: "Сұңқылдақ аққу мен кіші аққу", anchor: "hokkaido-swans" }
   lesson_nav:
     roc: "Интерактивті ROC қисығы"
     sensitivity: "Сезімталдық"

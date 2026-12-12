@@ -50,14 +50,15 @@
         </g>
         <rect class="guide-map__panel-edge" x="738" y="16" width="228" height="338" rx="10"/>
         <text class="guide-map__label" x="754" y="52">{{ hk.title }}</text>
-        {% assign spots = 'A:811.8:199.7:sapporo-park:end:sapporo,B:904.7:177.2:hokkaido-swans:end:kussharo' | split: ',' %}
+        {% comment %} letter:x:y:section:label offset:label key {% endcomment %}
+        {% assign spots = 'A:811.8:199.7:sapporo-park:-18:sapporo,B:904.7:177.2:hokkaido-swans:40:kussharo,C:822.5:214.3:hokkaido-swans:42:tomakomai' | split: ',' %}
         {% for spot in spots %}
           {% assign q = spot | split: ':' %}
           {% assign lkey = q[5] %}
           <a class="guide-map__pin guide-map__pin--site" href="{{ birds_route | append: '#' | append: q[3] | relative_url }}">
-            <circle cx="{{ q[1] }}" cy="{{ q[2] }}" r="11"/>
-            <text class="guide-map__num" x="{{ q[1] }}" y="{{ q[2] | plus: 5 }}">{{ q[0] }}</text>
-            <text class="guide-map__label" x="{{ q[1] }}" y="{{ q[2] | plus: 40 }}" text-anchor="middle">{{ hk[lkey] }}</text>
+            <circle cx="{{ q[1] }}" cy="{{ q[2] }}" r="9"/>
+            <text class="guide-map__num" x="{{ q[1] }}" y="{{ q[2] | plus: 4.5 }}">{{ q[0] }}</text>
+            <text class="guide-map__label" x="{{ q[1] }}" y="{{ q[2] | plus: q[4] }}" text-anchor="middle">{{ hk[lkey] }}</text>
           </a>
         {% endfor %}
       </g>
