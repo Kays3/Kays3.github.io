@@ -35,10 +35,14 @@ sapporo-park:
   original: education/sapporo-park-birds.webp
   photos: [great-spotted-woodpecker]
 hokkaido-ducks:
-  print: education/hokkaido-ducks-print.webp
-  original: education/hokkaido-ducks.webp
-  photos: []
+  artwork: education/hiroshige-mallard.webp
+  photos: [mallard]
+  artist: Utagawa Hiroshige
+  source: https://www.metmuseum.org/art/collection/search/56920
+  collection: The Metropolitan Museum of Art · JP2497
 hokkaido-swans:
-  print: education/hokkaido-swans-print.webp
-  original: education/hokkaido-swans.webp
-  photos: []
+  artwork: education/koson-swans.webp
+  photos: [whooper-swan]
+  artist: Ohara Koson
+  source: https://commons.wikimedia.org/wiki/File:Koson-Shoson_Schw%C3%A4ne.jpg
+  collection: Wikimedia Commons

@@ -1,0 +1,13 @@
+{% assign labels = site.data.wildlife_labels[page.lang] %}
+<details class="bird-notes">
+  <summary>{{ labels.identify }}</summary>
+  {% for species in site.data.bird_groups[include.group] %}
+    {% assign record = site.data.bird_notes[species] %}
+    {% assign translation = record[page.lang] %}
+    <article>
+      <h4>{{ translation[0] }} · <i lang="la">{{ species }}</i></h4>
+      <p>{{ translation[1] }}</p>
+      <p>iNaturalist · <a href="https://www.inaturalist.org/observations?taxon_id={{ record.taxon }}&amp;photos=true">{{ labels.observations }}</a> · <a href="https://www.inaturalist.org/taxa/{{ record.taxon }}">{{ labels.profile }}</a></p>
+    </article>
+  {% endfor %}
+</details>

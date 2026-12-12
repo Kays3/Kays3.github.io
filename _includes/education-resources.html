@@ -19,16 +19,17 @@
       {% endif %}
       <h2>{{ lesson.title }}</h2>
       <p>{{ lesson.body }}</p>
+      {% if item.key == 'winter-birds' %}{% include bird-notes.html group="winter-birds" %}{% endif %}
       {% if item.key == 'winter-mammals' %}
         {% for city in copy.mammal_guides %}
           <h3 id="{{ city.anchor }}">{{ city.city }}</h3>
           <p>{{ city.text }}</p>
-          <p><a href="{{ item.links[forloop.index0] | relative_url }}">{{ lesson.links[forloop.index0] }}</a></p>
+          <p><a href="{{ item.links[forloop.index0] | relative_url }}">{{ lesson.links[forloop.index0] }}</a> · <a href="{{ item.links[forloop.index0] | replace: '/files/education/', '/images/education/posters/' | replace: '.pdf', '.jpg' | relative_url }}">{{ site.data.wildlife_labels[language].image }}</a></p>
         {% endfor %}
       {% else %}
       <ul>
         {% for url in item.links %}
-          <li><a href="{{ url }}">{{ lesson.links[forloop.index0] }}</a></li>
+          <li><a href="{{ url }}">{{ lesson.links[forloop.index0] }}</a>{% if url contains '/files/education/' %} · <a href="{{ url | replace: '/files/education/', '/images/education/posters/' | replace: '.pdf', '.jpg' | relative_url }}">{{ site.data.wildlife_labels[language].image }}</a>{% endif %}</li>
         {% endfor %}
       </ul>
       {% endif %}

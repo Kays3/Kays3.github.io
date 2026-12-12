@@ -84,14 +84,14 @@
         </header>
         {% if key == 'okinawa' %}
           <div class="guide-place__prints">
-            <a class="guide-place__print" href="{{ birds_route | append: '#okinawa' | relative_url }}">
-              <img src="{{ '/images/education/okinawa-birds-watercolor.webp' | relative_url }}" alt="" loading="lazy">
-              <span>{{ birds_guide.title }}</span>
-            </a>
-            <a class="guide-place__print" href="{{ marine_route | relative_url }}">
-              <img src="{{ '/images/education/reef-fish-print.webp' | relative_url }}" alt="" loading="lazy">
-              <span>{{ marine_guide.title }}</span>
-            </a>
+            <div class="guide-place__print">
+              {% include wildlife-visual.html subject="okinawa" alt=birds_guide.title preview=true %}
+              <a href="{{ birds_route | append: '#okinawa' | relative_url }}">{{ birds_guide.title }}</a>
+            </div>
+            <div class="guide-place__print">
+              {% include wildlife-visual.html subject="ocean" alt=marine_guide.title preview=true %}
+              <a href="{{ marine_route | relative_url }}">{{ marine_guide.title }}</a>
+            </div>
           </div>
           <p class="guide-place__note">{{ atlas.no_poster }}</p>
         {% else %}
@@ -103,11 +103,18 @@
               {% assign url = res.links[i] %}
               {% assign filename = url | split: '/' | last | replace: '.pdf', '.jpg' %}
               {% assign lesson = copy[res.key] %}
-              <a class="guide-place__print guide-place__print--poster" href="{{ url | relative_url }}">
+              <div><a class="guide-place__print guide-place__print--poster" href="{{ '/images/education/posters/' | append: filename | relative_url }}">
                 <img src="{{ '/images/education/posters/' | append: filename | relative_url }}" alt="" loading="lazy">
                 <span><strong>{{ topic }}</strong> {{ lesson.links[i] | split: '·' | last | strip }}</span>
               </a>
+              <a href="{{ url | relative_url }}">PDF</a></div>
             {% endfor %}
+            {% if key == 'sapporo' %}
+            <div><a class="guide-place__print guide-place__print--poster" href="{{ '/images/education/posters/sapporo-what-birds-eat.jpg' | relative_url }}">
+              <img src="{{ '/images/education/posters/sapporo-what-birds-eat.jpg' | relative_url }}" alt="" loading="lazy">
+              <span>{{ site.data.wildlife_labels[language].food }}</span></a>
+              <a href="{{ '/files/education/sapporo-what-birds-eat.pdf' | relative_url }}">PDF</a></div>
+            {% endif %}
           </div>
           <p class="guide-place__kicker">{{ atlas.guides }}</p>
           <ul class="guide-place__links">

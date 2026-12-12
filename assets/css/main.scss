@@ -939,7 +939,7 @@ body:has(#wildlife-original:checked) {
   .wildlife-original-img { display: block; }
 }
 body:has(#wildlife-photos:checked) {
-  .wildlife-print-img, .wildlife-art-caption, .wildlife-art-credit, .snow-layer, .snow-toggle { display: none; }
+  .woodblock-plate, .wildlife-print-img, .wildlife-art-caption, .wildlife-art-credit, .snow-layer, .snow-toggle { display: none; }
   .wildlife-photos { display: grid; }
   .wildlife-photo-note { display: block; }
 }
@@ -1084,3 +1084,25 @@ details.research-publications[open] > summary { margin-bottom: 0.45rem; }
 
 /* Ryukyu restyle: loaded last so it overrides the palette and components above. */
 @import "ryukyu";
+
+.wildlife-visual .woodblock-plate {
+  margin: 1rem 0; padding: 1rem; text-align: center; background: #f6f2e8;
+  img { display: block; width: auto; max-width: 100%; height: auto; max-height: 32rem; margin: auto; }
+  figcaption { display: block; width: 100%; margin: .65rem auto 0; font-size: .9rem; }
+}
+.bird-notes {
+  margin: .75rem 0; padding: .55rem .9rem; border-inline-start: 3px solid #6e8781;
+  summary { cursor: pointer; font-weight: 600; }
+  article + article { border-top: 1px solid #bbc9c5; }
+  article p { margin: .4rem 0 .75rem; }
+}
+body:has(#wildlife-hokkaido:checked) {
+  .wildlife-print-img, .wildlife-art-credit { display: none; }
+  .wildlife-visual .wildlife-original-img { display: block; }
+  .wildlife-visual, .woodblock-plate, .guide-place, .wildlife-controls, .bird-notes {
+    background-color: #edf3f2; border: 1px solid #abc2bc; border-top: 4px solid #385d54;
+    border-radius: 3px; padding: clamp(.4rem, 1.6vw, 1rem);
+  }
+  .woodblock-plate, .wildlife-visual { background-image: repeating-linear-gradient(0deg, transparent 0 23px, #dce6e3 23px 24px); }
+  .education-tile__link, .guide-place h3 { color: #27483f; }
+}

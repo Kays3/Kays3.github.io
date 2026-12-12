@@ -142,3 +142,19 @@ japanese-white-eye:
   license: "CC BY-SA 4.0"
   license_url: "https://creativecommons.org/licenses/by-sa/4.0"
   source: "https://commons.wikimedia.org/wiki/File:Japanese_white-eye_at_Tenn%C5%8Dji_Park_in_Osaka,_January_2016_II.jpg"
+mallard:
+  species: "Anas platyrhynchos"
+  file: "mallard.jpg"
+  title: "iNaturalist · 773632423"
+  credit: iNaturalist
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  source: https://www.inaturalist.org/observations/419754679
+whooper-swan:
+  species: "Cygnus cygnus"
+  file: "whooper-swan.jpg"
+  title: "iNaturalist · 773596811"
+  credit: iNaturalist
+  license: CC0
+  license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  source: https://www.inaturalist.org/observations/419736751

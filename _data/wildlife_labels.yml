@@ -1,19 +1,55 @@
 en:
+  hokkaido: "Hokkaido field notebook"
+  image: "View full-size image"
+  food: "What do birds eat in winter?"
+  rights: "Public domain"
+  hokkaido-ducks: "Mallard beside snow-covered reeds"
+  hokkaido-swans: "Two swans among reeds"
+  identify: "Bird identification"
+  observations: "Photos and observations"
+  profile: "Species profile"
   legend: Wildlife images
   modes: [Okinawan style, Original illustration, Open-license photos]
   art: Illustrations generated with OpenAI. Print reference
   photos: Species reference photographs. Locations and original files are documented on the linked photo pages. Images are resized for display.
 ja:
+  hokkaido: "北海道の野外観察ノート"
+  image: "画像を大きく見る"
+  food: "冬の野鳥は何を食べる？"
+  rights: "パブリックドメイン"
+  hokkaido-ducks: "雪をかぶった葦とマガモ"
+  hokkaido-swans: "葦の間を泳ぐ二羽の白鳥"
+  identify: "鳥の見分け方"
+  observations: "写真と観察記録"
+  profile: "種の解説"
   legend: 生き物の画像
   modes: [紅型風, 元のイラスト, オープンライセンスの写真]
   art: イラストはOpenAIで生成。紅型の参考作品
   photos: 種を見分けるための参考写真です。撮影地や元の画像は各写真のリンク先で確認できます。掲載用にサイズを調整しています。
 ru:
+  hokkaido: "Полевой дневник Хоккайдо"
+  image: "Открыть изображение целиком"
+  food: "Что едят птицы зимой?"
+  rights: "Общественное достояние"
+  hokkaido-ducks: "Кряква у заснеженного тростника"
+  hokkaido-swans: "Два лебедя среди тростника"
+  identify: "Как узнать птицу"
+  observations: "Фото и наблюдения"
+  profile: "О виде"
   legend: Изображения животных
   modes: [В стиле Окинавы, Исходная иллюстрация, Фото с открытой лицензией]
   art: Иллюстрации созданы с помощью OpenAI. Источник вдохновения
   photos: Фотографии для определения видов. Места съёмки и оригиналы указаны по ссылкам. Размер изображений адаптирован для сайта.
 kk:
+  hokkaido: "Хоккайдоның далалық дәптері"
+  image: "Суретті толық көлемде көру"
+  food: "Құстар қыста не жейді?"
+  rights: "Қоғамдық игілік"
+  hokkaido-ducks: "Қар басқан қамыс жанындағы барылдауық үйрек"
+  hokkaido-swans: "Қамыс арасындағы екі аққу"
+  identify: "Құсты қалай тануға болады"
+  observations: "Фотолар мен бақылаулар"
+  profile: "Түр туралы"
   legend: Жануарлардың суреттері
   modes: [Окинава нақышы, Бастапқы иллюстрация, Ашық лицензиялы фотолар]
   art: Иллюстрациялар OpenAI көмегімен жасалды. Көркемдік үлгі

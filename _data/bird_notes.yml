@@ -1,0 +1,120 @@
+Corvus macrorhynchos:
+  taxon: 8026
+  en: ["Large-billed crow", "Look for a deep, arched bill and a steep forehead."]
+  ja: ["ハシブトガラス", "太く湾曲したくちばしと、段差のある額に注目。"]
+  ru: ["Большеклювая ворона", "Обратите внимание на массивный изогнутый клюв и крутой лоб."]
+  kk: ["Үлкен тұмсықты қарға", "Жуан, иілген тұмсығы мен тік маңдайына қараңыз."]
+Corvus corone:
+  taxon: 204496
+  en: ["Carrion crow", "Seen from the side, the slimmer bill slopes gently into the forehead."]
+  ja: ["ハシボソガラス", "横から見ると、細めのくちばしから額までがなだらかです。"]
+  ru: ["Чёрная ворона", "В профиль тонкий клюв плавно переходит в линию лба."]
+  kk: ["Қара қарға", "Қырынан қарағанда жіңішке тұмсығы маңдайына біртіндеп ұласады."]
+Corvus corax:
+  taxon: 8010
+  en: ["Common raven", "Watch the tail in flight. Its central feathers form a wedge."]
+  ja: ["ワタリガラス", "飛ぶ姿を下から見ると、尾の中央がくさび形に突き出ます。"]
+  ru: ["Ворон", "В полёте удлинённые средние перья придают хвосту форму клина."]
+  kk: ["Құзғын", "Ұшқанда ұзын ортаңғы қауырсындары құйрығына сына пішінін береді."]
+Hypsipetes amaurotis:
+  taxon: 144910
+  en: ["Brown-eared bulbul", "Look for a brown cheek patch on a grey bird feeding on berries."]
+  ja: ["ヒヨドリ", "木の実を食べる灰色の鳥。頬の茶色い斑が目印です。"]
+  ru: ["Буроухий бюльбюль", "У серой птицы, кормящейся ягодами, заметно коричневое пятно на щеке."]
+  kk: ["Қоңырқұлақ бүлбүл", "Жидек шоқып отырған сұр құстың бетіндегі қоңыр даққа қараңыз."]
+Parus minor:
+  taxon: 1583985
+  en: ["Japanese tit", "Look for white cheeks and a dark stripe running down the breast."]
+  ja: ["シジュウカラ", "白い頬と胸の中央を縦に走る黒い線が目印です。"]
+  ru: ["Восточная синица", "Ищите белые щёки и тёмную продольную полосу на груди."]
+  kk: ["Жапон сарышымшығы", "Ақ ұрты мен кеудесіндегі тік қара жолақты іздеңіз."]
+Dendrocopos major:
+  taxon: 17871
+  en: ["Great spotted woodpecker", "Watch for white shoulder patches as it climbs a trunk."]
+  ja: ["アカゲラ", "幹を登る姿では、肩の大きな白い斑がよく見えます。"]
+  ru: ["Большой пёстрый дятел", "Когда дятел поднимается по стволу, видны крупные белые пятна на плечах."]
+  kk: ["Үлкен шұбар тоқылдақ", "Діңге өрмелегенде иығындағы ірі ақ дақтар көрінеді."]
+Anas platyrhynchos:
+  taxon: 6930
+  en: ["Mallard", "Watch it tip forward to feed, leaving its tail above the water."]
+  ja: ["マガモ", "水面に尾を出し、逆立ちするように餌を探します。"]
+  ru: ["Кряква", "Во время кормёжки опускает голову под воду, оставляя хвост над поверхностью."]
+  kk: ["Барылдауық үйрек", "Жем іздегенде басын суға сүңгітіп, құйрығын судан шығарады."]
+Bucephala clangula:
+  taxon: 6990
+  en: ["Common goldeneye", "The adult drake has a round white patch near the bill. Watch it dive."]
+  ja: ["ホオジロガモ", "成鳥の雄はくちばしの付け根に丸い白斑があります。潜る姿も観察しましょう。"]
+  ru: ["Обыкновенный гоголь", "У взрослого самца круглое белое пятно у основания клюва. Понаблюдайте, как он ныряет."]
+  kk: ["Кәдімгі сусылдақ", "Аталығының тұмсық түбінде дөңгелек ақ дақ бар. Оның сүңгуін бақылаңыз."]
+Mergus merganser:
+  taxon: 7004
+  en: ["Goosander", "Its long, narrow bill ends in a hook that helps hold fish."]
+  ja: ["カワアイサ", "細長いくちばしの先がかぎ形で、魚を捕らえるのに役立ちます。"]
+  ru: ["Большой крохаль", "Узкий длинный клюв заканчивается крючком, который помогает удерживать рыбу."]
+  kk: ["Үлкен бейнарық", "Ұзын әрі жіңішке тұмсығының имек ұшы балықты ұстап қалуға көмектеседі."]
+Cygnus cygnus:
+  taxon: 6916
+  en: ["Whooper swan", "On the adult bill, a pointed yellow wedge extends past the nostril."]
+  ja: ["オオハクチョウ", "成鳥ではくちばしの黄色い部分が鼻孔より先まで尖って伸びます。"]
+  ru: ["Лебедь-кликун", "На клюве взрослой птицы жёлтый клин заходит за ноздрю."]
+  kk: ["Сұңқылдақ аққу", "Ересек құстың тұмсығындағы сары сына тәрізді дақ танаудан әрі созылады."]
+Cygnus columbianus:
+  taxon: 6917
+  en: ["Tundra swan", "In Hokkaido, compare the smaller yellow patch at the bill base with the whooper’s longer wedge."]
+  ja: ["コハクチョウ", "北海道では、くちばしの付け根の黄色い部分をオオハクチョウの長い黄斑と比べましょう。"]
+  ru: ["Малый лебедь", "На Хоккайдо сравните небольшое жёлтое пятно у основания клюва с длинным клином у кликуна."]
+  kk: ["Кіші аққу", "Хоккайдода тұмсық түбіндегі шағын сары дақты сұңқылдақ аққудың ұзын сары дағымен салыстырыңыз."]
+Turdus pilaris:
+  taxon: 12707
+  en: ["Fieldfare", "Scan fruiting trees for a grey head and a spotted breast."]
+  ja: ["ノハラツグミ", "実のなる木で、灰色の頭と斑点のある胸を探しましょう。"]
+  ru: ["Рябинник", "На деревьях с ягодами ищите дрозда с серой головой и пёстрой грудью."]
+  kk: ["Шетен сайрағы", "Жемісті ағаштардан басы сұр, кеудесі теңбіл сайрақты іздеңіз."]
+Cyanistes caeruleus:
+  taxon: 144849
+  en: ["Eurasian blue tit", "Look for a blue cap above white cheeks."]
+  ja: ["アオガラ", "白い頬の上にある青い頭頂が目印です。"]
+  ru: ["Обыкновенная лазоревка", "Над белыми щеками заметна голубая шапочка."]
+  kk: ["Көк шымшық", "Ақ ұртының үстіндегі көк төбесіне қараңыз."]
+Hypotaenidia okinawae:
+  taxon: 433
+  en: ["Okinawa rail", "This flightless rail walks through the forest undergrowth on strong red legs."]
+  ja: ["ヤンバルクイナ", "飛べない鳥で、丈夫な赤い脚で林の下草を歩きます。"]
+  ru: ["Окинавский пастушок", "Эта нелетающая птица ходит по подлеску на крепких красных ногах."]
+  kk: ["Окинава тартары", "Бұл ұшпайтын құс орман арасында мықты қызыл аяғымен жүреді."]
+Dendrocopos noguchii:
+  taxon: 18479
+  en: ["Okinawa woodpecker", "Look for a dark woodpecker with pale spots on the wings."]
+  ja: ["ノグチゲラ", "暗色の体と翼の淡い斑点に注目しましょう。"]
+  ru: ["Окинавский дятел", "Ищите тёмного дятла со светлыми пятнами на крыльях."]
+  kk: ["Окинава тоқылдағы", "Қанатында ашық дақтары бар қоңырқай тоқылдақты іздеңіз."]
+Halcyon coromanda:
+  taxon: 2317
+  en: ["Ruddy kingfisher", "The thick red bill stands out against the rusty plumage."]
+  ja: ["アカショウビン", "赤褐色の羽に対して、太い赤いくちばしが目立ちます。"]
+  ru: ["Огненный зимородок", "На фоне рыжего оперения выделяется массивный красный клюв."]
+  kk: ["Жирен зымыран", "Жирен қауырсындарының арасынан жуан қызыл тұмсығы көзге түседі."]
+Zosterops japonicus:
+  taxon: 980262
+  en: ["Warbling white-eye", "A bright white eye-ring contrasts with the olive-green head."]
+  ja: ["メジロ", "黄緑色の頭に白いアイリングがよく目立ちます。"]
+  ru: ["Японская белоглазка", "На оливково-зелёной голове заметно белое кольцо вокруг глаза."]
+  kk: ["Жапон ақкөз құсы", "Зәйтүн түсті жасыл басында көзін айнала қоршаған ақ сақина байқалады."]
+Himantopus himantopus:
+  taxon: 4835
+  en: ["Black-winged stilt", "Its long pink legs carry the slender black-and-white bird through shallow water."]
+  ja: ["セイタカシギ", "浅瀬を歩く白黒の体と細長いピンクの脚に注目。"]
+  ru: ["Ходулочник", "Стройная чёрно-белая птица шагает по мелководью на длинных розовых ногах."]
+  kk: ["Ұзынсирақ балшықшы", "Ақ-қара құс таяз суда ұзын қызғылт аяқтарымен жүреді."]
+Sterna sumatrana:
+  taxon: 4453
+  en: ["Black-naped tern", "Look for a narrow black band behind the eyes on an otherwise pale head."]
+  ja: ["エリグロアジサシ", "淡い色の頭で、目から後頭部へ続く細い黒帯を探しましょう。"]
+  ru: ["Чернозатылочная крачка", "На светлой голове видна узкая чёрная полоса от глаз к затылку."]
+  kk: ["Қара желкелі қарқылдақ", "Ашық түсті басынан көздің артынан желкеге созылған жіңішке қара жолақты іздеңіз."]
+Aegithalos caudatus:
+  taxon: 7278
+  en: ["Long-tailed tit", "Compare the long slender tail with the tiny, round body."]
+  ja: ["エナガ", "丸く小さな体と細長い尾を見比べましょう。"]
+  ru: ["Длиннохвостая синица", "Сравните длинный узкий хвост с маленьким округлым телом."]
+  kk: ["Ұзынқұйрық шымшық", "Ұзын жіңішке құйрығын кішкентай домалақ денесімен салыстырыңыз."]

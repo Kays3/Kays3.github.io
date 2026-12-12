@@ -1,9 +1,17 @@
 {% assign visual = site.data.wildlife_views[include.subject] %}
+{% assign wl = site.data.wildlife_labels[page.lang] %}
 <div class="wildlife-visual">
+{% if visual.artwork %}
+<figure class="woodblock-plate">
+  <a href="{{ '/images/' | append: visual.artwork | relative_url }}"><img loading="lazy" src="{{ '/images/' | append: visual.artwork | relative_url }}" alt="{{ wl[include.subject] }}"></a>
+  <figcaption>{{ wl[include.subject] }} · {{ visual.artist }} · <a href="{{ visual.source }}">{{ visual.collection }}</a> · {{ wl.rights }}</figcaption>
+</figure>
+{% else %}
   {% for style in (0..1) %}
     {% if style == 0 %}{% assign variant = 'print' %}{% else %}{% assign variant = 'original' %}{% endif %}
     <img class="wildlife-{{ variant }}-img" src="{{ '/images/' | append: visual[variant] | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy" decoding="async">
   {% endfor %}
+{% endif %}
   <div class="wildlife-photos">
     {% assign start = include.photo_index | default: 0 %}
     {% for key in visual.photos offset:start %}
