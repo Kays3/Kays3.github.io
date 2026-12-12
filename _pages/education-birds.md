@@ -6,12 +6,15 @@ permalink: /education/birds/
 author_profile: false
 topic: birds
 education_collage: true
-bird_regions: [Sapporo, Astana, Okinawa]
+bird_regions: [Hokkaido, Astana, Okinawa]
 ---
 
 {% include education-resources.html %}
 
-## Sapporo’s crows and ravens
+## Hokkaido
+{:#hokkaido}
+
+### Sapporo’s crows and ravens
 {:#sapporo}
 
 {% include wildlife-visual.html subject="sapporo" %}
@@ -23,7 +26,7 @@ Watch a perched crow from the side. The large-billed crow (*Corvus macrorhynchos
 
 Common raven (*Corvus corax*) also appears in Sapporo’s historical record. A museum catalogue lists a specimen from Sapporo District dated 18 January 1891. That record tells us where one bird occurred, but not how often ravens visit the city today. [Hokkaido University specimen catalogue (PDF)](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/39602/BBG9_003.pdf#page=64)
 
-## What Sapporo’s park birds eat in winter
+### What Sapporo’s park birds eat in winter
 {:#sapporo-park}
 
 {% include wildlife-visual.html subject="sapporo-park" %}
@@ -33,7 +36,7 @@ Common raven (*Corvus corax*) also appears in Sapporo’s historical record. A m
 
 Sapporo’s parks still hold food in winter. The brown-eared bulbul (*Hypsipetes amaurotis*) picks rowan berries. The Japanese tit (*Parus minor*) takes the small fruits of Chinese sumac (*nurude*). The great spotted woodpecker (*Dendrocopos major*) chisels insect larvae from under the bark. Which of these three foods do you think runs out first as the winter goes on? Sapporo City asks people not to feed wild birds, so watch from a distance and leave food at home. [Printable guide (PDF)](/files/education/sapporo-what-birds-eat.pdf) · [View full-size image](/images/education/posters/sapporo-what-birds-eat.jpg) · [Sapporo City feeding guidance](https://www.city.sapporo.jp/s075/174789.html)
 
-## Ducks on Hokkaido’s open rivers
+### Ducks on Hokkaido’s open rivers
 {:#hokkaido-ducks}
 
 {% include wildlife-visual.html subject="hokkaido-ducks" %}
@@ -42,7 +45,7 @@ Sapporo’s parks still hold food in winter. The brown-eared bulbul (*Hypsipetes
 
 Where rivers stay open in winter, such as the Toyohira River in Sapporo, look for three ways of feeding. The mallard (*Anas platyrhynchos*) is a dabbling duck. It tips forward and sieves food near the surface with a broad, flat bill. The common goldeneye (*Bucephala clangula*) dives for small animals on the riverbed. The drake has a round white spot in front of its yellow eye. The goosander (*Mergus merganser*) also dives, but its long, narrow red bill is hooked at the tip and holds slippery fish. Watch one duck for a minute. Does it tip up or vanish underwater? Females are brown and grey, so compare bill shapes as well. All three appear in the Ministry of the Environment’s winter surveys of Hokkaido wetlands. [Ministry of the Environment survey (PDF, Japanese)](https://www.env.go.jp/content/900488955.pdf)
 
-## Whooper and tundra swans
+### Whooper and tundra swans
 {:#hokkaido-swans}
 
 {% include wildlife-visual.html subject="hokkaido-swans" %}

@@ -16,10 +16,10 @@
   {% endunless %}
   {% unless page.topic %}{% include lesson-directory.html %}{% endunless %}
 
+  {% unless page.topic %}<h2 id="field-guides">{{ copy.gallery.guides }}</h2>{% endunless %}
+  {% include wildlife-map.html %}
   {% if page.topic %}
     <a class="education-start" href="#observe-{{ page.topic }}">{{ copy.browse.activity }} →</a>
-  {% else %}
-    <h2 id="field-guides">{{ copy.gallery.guides }}</h2>
   {% endif %}
   {% case page.topic %}
     {% when 'birds' %}{% assign subjects = 'sapporo,astana,okinawa' | split: ',' %}
@@ -36,6 +36,7 @@
         {% when 'birds' %}
           {% assign label = page.bird_regions[forloop.index0] %}
           {% assign target = '#' | append: subject %}
+          {% if subject == 'sapporo' %}{% assign target = '#hokkaido' %}{% endif %}
         {% when 'mammals' %}
           {% assign visual = 'mammals' %}
           {% assign city = copy.mammal_guides[forloop.index0] %}

@@ -8,12 +8,15 @@ permalink: /ja/education/birds/
 author_profile: false
 topic: birds
 education_collage: true
-bird_regions: [札幌, アスタナ, 沖縄]
+bird_regions: [北海道, アスタナ, 沖縄]
 ---
 
 {% include education-resources.html %}
 
-## 札幌のカラスとワタリガラス
+## 北海道
+{:#hokkaido}
+
+### 札幌のカラスとワタリガラス
 {:#sapporo}
 
 {% include wildlife-visual.html subject="sapporo" %}
@@ -25,7 +28,7 @@ bird_regions: [札幌, アスタナ, 沖縄]
 
 ワタリガラス（*Corvus corax*）には札幌での歴史的な記録もあります。北海道大学の標本目録には、1891年1月18日付で石狩国札幌郡の個体が記載されています。現在の市内でどのくらい見られるかは、この記録だけでは分かりません。 [北海道大学の標本目録（PDF）](https://eprints.lib.hokudai.ac.jp/repo/huscap/all/39602/BBG9_003.pdf#page=64)
 
-## 札幌の公園の鳥は冬に何を食べる？
+### 札幌の公園の鳥は冬に何を食べる？
 {:#sapporo-park}
 
 {% include wildlife-visual.html subject="sapporo-park" %}
@@ -35,7 +38,7 @@ bird_regions: [札幌, アスタナ, 沖縄]
 
 冬の札幌の公園にも、鳥の食べものは残っています。ヒヨドリ（*Hypsipetes amaurotis*）はナナカマドの実を、シジュウカラ（*Parus minor*）はヌルデの小さな実を食べます。アカゲラ（*Dendrocopos major*）は樹皮の下にいる虫の幼虫を掘り出します。冬が進むにつれて、三つのうちどの食べものが最初になくなると思いますか。札幌市は野鳥に餌を与えないよう呼びかけています。餌は持たずに、少し離れて観察しましょう。 [印刷用ガイド（PDF）](/files/education/sapporo-what-birds-eat.pdf) · [画像を大きく見る](/images/education/posters/sapporo-what-birds-eat.jpg) · [札幌市の餌付けに関するお願い](https://www.city.sapporo.jp/s075/174789.html)
 
-## 凍らない川のカモ
+### 凍らない川のカモ
 {:#hokkaido-ducks}
 
 {% include wildlife-visual.html subject="hokkaido-ducks" %}
@@ -44,7 +47,7 @@ bird_regions: [札幌, アスタナ, 沖縄]
 
 札幌の豊平川のように冬も凍らない川では、三通りの食べ方を見比べられます。マガモ（*Anas platyrhynchos*）は水面採食ガモです。逆立ちするように体を傾け、平たく幅の広いくちばしで水面近くの食べものをこし取ります。ホオジロガモ（*Bucephala clangula*）は潜って川底の小さな生きものを食べます。オスは黄色い目の前に丸い白斑があります。カワアイサ（*Mergus merganser*）も潜りますが、細長い赤いくちばしの先が鉤状に曲がり、滑りやすい魚をしっかりくわえます。1羽を1分間見てみましょう。逆立ちしますか、それとも水中に消えますか。メスは茶色や灰色なので、くちばしの形も比べてください。三種とも、環境省による北海道の越冬地調査で記録されています。 [環境省の調査結果（PDF）](https://www.env.go.jp/content/900488955.pdf)
 
-## オオハクチョウとコハクチョウ
+### オオハクチョウとコハクチョウ
 {:#hokkaido-swans}
 
 {% include wildlife-visual.html subject="hokkaido-swans" %}
