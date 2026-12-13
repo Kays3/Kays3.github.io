@@ -63,6 +63,8 @@ bird_regions: [北海道, アスタナ, 沖縄]
 ## アスタナの公園で探したい冬鳥
 {:#astana}
 
+<p><a class="education-start" href="{{ page.url | append: 'astana-feeders/' | relative_url }}">{{ site.data.astana_feeders[page.lang].title }} →</a></p>
+
 {% include wildlife-visual.html subject="astana" %}
 <p class="wildlife-art-caption">左から、アカゲラ、ナナカマドの実をくわえたノハラツグミ、アオガラです。</p>
 

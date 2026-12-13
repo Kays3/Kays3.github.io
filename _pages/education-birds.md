@@ -61,6 +61,8 @@ Swans and ducks can carry avian influenza. Hokkaido asks residents and visitors 
 ## More winter birds in Astana
 {:#astana}
 
+<p><a class="education-start" href="{{ page.url | append: 'astana-feeders/' | relative_url }}">{{ site.data.astana_feeders[page.lang].title }} →</a></p>
+
 {% include wildlife-visual.html subject="astana" %}
 <p class="wildlife-art-caption">From left to right, a great spotted woodpecker, a fieldfare with rowan berries, and a blue tit.</p>
 

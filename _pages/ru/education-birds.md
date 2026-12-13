@@ -63,6 +63,8 @@ bird_regions: [Хоккайдо, Астана, Окинава]
 ## Каких ещё птиц можно увидеть зимой в Астане
 {:#astana}
 
+<p><a class="education-start" href="{{ page.url | append: 'astana-feeders/' | relative_url }}">{{ site.data.astana_feeders[page.lang].title }} →</a></p>
+
 {% include wildlife-visual.html subject="astana" %}
 <p class="wildlife-art-caption">Слева направо — большой пёстрый дятел, рябинник с ягодой рябины и обыкновенная лазоревка.</p>
 

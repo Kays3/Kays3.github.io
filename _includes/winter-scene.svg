@@ -1,0 +1,62 @@
+<svg class="winter-scene" aria-hidden="true" viewBox="0 0 900 416" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="frost" x2="0" y2="1">
+      <stop stop-color="#8fbaba"/><stop offset="1" stop-color="#ffefd1"/>
+    </linearGradient>
+    <pattern id="snow" width="103" height="73" patternUnits="userSpaceOnUse">
+      <path d="M18 12h1M67 40h1M32 65h1" stroke="#fffdf4" stroke-width="4" stroke-linecap="round"/>
+    </pattern>
+    <pattern id="mesh" width="19" height="19" patternUnits="userSpaceOnUse">
+      <rect width="19" height="19" fill="#f4cd76" stroke="#244c56" stroke-width="3"/>
+      <path d="M5 5l4 6" stroke="#c99149" stroke-width="2"/>
+    </pattern>
+    <g id="shelter" stroke="#453b32" stroke-width="4" stroke-linejoin="round">
+      <path fill="#935944" d="M-23 220h46v210h-46z"/>
+      <path fill="#d28a55" d="M-77 110H77v200H-77z"/>
+      <path d="M-68 124v167M66 128v162M-9 314v100" stroke="#b86a44"/>
+      <path fill="#743f32" d="M-102 77h204l12 41h-228z"/>
+      <path fill="#fffcf1" d="M-112 100l8-37q52-15 101-7t105 5l10 36q-18 13-41 3t-66 0-61-2-56 2z"/>
+      <path d="M-59 139h118M-59 285h118" stroke="#384951" stroke-width="10"/>
+      <path d="M-58 139h1M58 139h1M-58 285h1M58 285h1" stroke="#ffefd1" stroke-width="5" stroke-linecap="round"/>
+    </g>
+    <g id="tit" stroke="#193443" stroke-width="3" stroke-linejoin="round">
+      <path d="M-18 7l-63 22 69-7" fill="#395766"/>
+      <path d="M-47 17Q-17-22 24-11L39 2Q33 59-13 32Z" fill="#f1bd42"/>
+      <path d="M-49 20Q-10-16 5 8Q-5 26-49 20" fill="#496666"/>
+      <path d="M-22 10l17 1" stroke="#fff4cf" stroke-width="4"/>
+      <path fill="#193443" d="M6 1Q3-32 27-29Q47-27 46-9L59-4 45 0Q40 17 21 18Z"/>
+      <path fill="#fcf7df" d="M11-9Q23-12 36 0Q10 17 11-9" stroke="none"/>
+      <circle cx="33" cy="-15" r="3" fill="white" stroke="none"/>
+      <path d="M4 37l-4 11h10m7-11-3 11h10" fill="none"/>
+    </g>
+  </defs>
+  <rect width="900" height="416" fill="url(#frost)"/>
+  <circle cx="445" cy="124" r="61" fill="#fff3cf"/>
+  <path d="M0 323V198h43v37h40v-70h65v135h214v-55h32v40h38l-13-83h50l-12 83h39v-55h60v45h166v-93h78v76h49v-39h60v171H0Z" fill="#658f95" opacity=".58"/>
+  <circle cx="444" cy="199" r="23" fill="#d39f52"/>
+  <path fill="#537878" d="M0 253l46-97 56 117H79l44 68h655l55-110h-21l39-94 49 95v184H0Z"/>
+  <path fill="#fffcf1" d="M0 330q145-49 367 3t533-20v103H0Z"/>
+  <path fill="url(#snow)" d="M0 0h900v416H0z"/>
+  {% if page.chapter == 1 %}
+    <use href="#shelter" x="241"/><use href="#shelter" x="659"/>
+    <g stroke="#193443" stroke-width="5">
+      <rect x="188" y="148" width="106" height="129" rx="5" fill="url(#mesh)"/>
+      <rect x="616" y="144" width="86" height="134" rx="10" fill="#d5ebdc"/>
+      <path d="M623 177l72 7v84h-72z" fill="#f3bf63" stroke="none"/>
+      <path d="M606 143h106M606 278h106" stroke-width="17"/>
+      <circle cx="659" cy="235" r="13" fill="#435961"/>
+    </g>
+    <use href="#tit" transform="translate(133 210) rotate(-21) scale(.96)"/>
+    <g font-family="Georgia,serif" font-weight="bold" font-size="32" fill="#193443">
+      <text x="138" y="386">A</text><text x="556" y="386">{% if page.lang == 'kk' %}Ә{% elsif page.lang == 'ru' %}Б{% else %}B{% endif %}</text>
+    </g>
+  {% else %}
+    <path stroke="#263f46" stroke-width="23" d="M115 0v377M785 0v377M0 6h900M0 368h900"/>
+    <path fill="#b6744b" d="M0 378h900v38H0z"/>
+    <path stroke="#543b33" stroke-width="9" d="M155 357l157-94 185-7m-185 7 67-111m-49 78-54-59" fill="none"/>
+    <use href="#tit" transform="translate(413 212)"/>
+    <path fill="#f7ce88" fill-rule="evenodd" stroke="#784533" stroke-width="4" d="M311 45h254v337H311zM348 77v270h180V77z"/>
+    <path fill="#c5834a" stroke="#784533" stroke-width="4" d="M565 45l65 337h-65Z"/>
+    <path d="M277 384h320" stroke="#784533" stroke-width="8"/>
+  {% endif %}
+</svg>

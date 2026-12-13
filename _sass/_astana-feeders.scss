@@ -1,0 +1,41 @@
+.winter-guide {
+  max-width: 63rem; margin: 0 auto; padding: 2.5rem 1rem; color: var(--kd-ink);
+  header, footer { text-align: center; max-width: 49rem; margin: auto; }
+  h1 { font-size: clamp(2rem, 5vw, 3.7rem); letter-spacing: -.035em; line-height: 1.08; margin: 1.1rem 0; }
+  header p { max-width: 37rem; margin: 0 auto 1.5rem; font-size: 1.1rem; }
+  a { color: var(--kd-ocean); text-underline-offset: .17em; }
+  .winter-back { font-size: .9rem; }
+  .winter-action { display: inline-block; border-radius: 2rem; padding: .75rem 1.3rem; color: var(--kd-paper); background: var(--kd-ink); text-decoration: none; font: 600 .91rem/1.4 var(--kd-sans); }
+  a:hover { text-decoration: underline; }
+  nav { margin: 2rem auto 1rem; display: flex; justify-content: center; flex-wrap: wrap; gap: .3rem 1.35rem; font: 600 .85rem/1.4 var(--kd-sans); }
+  nav a { display: grid; align-items: center; min-height: 44px; text-decoration: none; text-align: center; }
+  nav [aria-current] { color: var(--kd-ink); border-bottom: 2px solid; }
+  .winter-scene { border-radius: 1rem; display: block; width: 100%; height: auto; margin: 0; }
+  section { max-width: 37rem; margin: 3.2rem auto; scroll-margin-top: 6rem; line-height: 1.65; }
+  h2 { font-size: clamp(1.4rem, 3vw, 1.9rem); line-height: 1.2; margin: 0 0 1rem; }
+  h2 span { font: 600 .85rem/2 var(--kd-sans); color: var(--kd-ocean); display: block; }
+  details, label, .winter-links a { display: block; padding: .85rem 0; border-bottom: 1px solid var(--kd-line); }
+  details[open] { padding-bottom: 1.25rem; }
+  summary { font-weight: 650; cursor: pointer; }
+  summary::marker { color: var(--kd-ocean); }
+  details p { margin: .7rem 0; }
+  label { display: flex; align-items: flex-start; gap: .75rem; cursor: pointer; font-weight: 400; font-size: 1rem; }
+  input { flex: none; width: 1.2rem; height: 1.2rem; margin: .2rem 0; accent-color: var(--kd-ocean); }
+  .winter-links { font-size: .9rem; }
+  .winter-limit { border-left: 4px solid var(--kd-coral); padding-left: 1rem; }
+  @media (max-width: 36em) {
+    padding-top: 1rem;
+    nav { gap: .3rem .8rem; margin-top: 1rem; }
+    section { margin: 2rem auto; }
+  }
+}
+@media print {
+  .winter-guide {
+    padding: 0;
+    nav, .winter-back, .winter-action, .winter-scene { display: none; }
+    h1 { font-size: 20pt; } h2 { font-size: 14pt; }
+    section { margin: 1rem auto; break-inside: avoid; }
+    label, p, header p { font-size: 11pt; }
+    details > * { display: block; }
+  }
+}

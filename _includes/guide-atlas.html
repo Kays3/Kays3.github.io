@@ -64,6 +64,7 @@
           </div>
           <p class="guide-place__kicker">{{ atlas.guides }}</p>
           <ul class="guide-place__links">
+            {% if key == 'astana' %}<li><a href="{{ birds_route | append: 'astana-feeders/' | relative_url }}">{{ site.data.astana_feeders[language].title }}</a></li>{% endif %}
             <li><a href="{{ birds_route | append: '#' | append: key | relative_url }}">{{ birds_guide.title }}</a></li>
             <li><a href="{{ mammals_route | append: '#' | append: key | relative_url }}">{{ mammals_guide.title }}</a></li>
           </ul>

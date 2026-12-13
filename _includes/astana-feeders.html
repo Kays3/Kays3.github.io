@@ -1,0 +1,83 @@
+{% assign guide = site.data.astana_feeders[page.lang] %}
+{% assign hub = page.url | split: 'astana-feeders/' | first %}
+{% assign root = hub | append: 'astana-feeders/' %}
+{% assign paths = './,ground/,window/' | split: ',' %}
+<article class="winter-guide">
+  <header>
+    <a class="winter-back" href="{{ hub | relative_url }}#astana">← {{ guide.birds }}</a>
+    <h1>{{ page.title }}</h1>
+    <p>{{ page.description }}</p>
+    {% if page.chapter == 0 %}<a class="winter-action" href="#choose">{{ guide.cta }} ↓</a>{% endif %}
+  </header>
+  <nav aria-label="{{ guide.title }}">
+    {% for item in guide.nav %}
+      {% assign i = forloop.index0 %}
+      <a href="{{ root | append: paths[i] | replace: '/./', '/' | relative_url }}"{% if page.chapter == i %} aria-current="page"{% endif %}>{{ item }}</a>
+    {% endfor %}
+  </nav>
+  {% if page.chapter == 0 %}
+    <img class="winter-scene" src="{{ '/images/education/astana-park-birds-print.webp' | relative_url }}" width="1440" height="720" alt="">
+    <section id="choose" tabindex="-1">
+      <h2>{{ guide.question }}</h2>
+      {% for choice in guide.choices %}
+        {% assign n = forloop.index0 %}
+        <details name="location"{% if forloop.first %} open{% endif %}>
+          <summary>{{ choice }}</summary>
+          <p>{{ guide.results[n] }}</p>
+          {% unless forloop.last %}
+            <a href="{{ root | append: paths[forloop.index] | relative_url }}">{{ guide.head[forloop.index] }} →</a>
+          {% endunless %}
+        </details>
+      {% endfor %}
+    </section>
+    <section>
+      <h2>{{ guide.cold }}</h2>
+      <p>{{ guide.limits }}</p>
+    </section>
+  {% else %}
+    {% include winter-scene.svg %}
+    {% if page.chapter == 1 %}
+      <section class="winter-limit">
+        <h2>{{ guide.choices[2] }}</h2>
+        <p>{{ guide.results[2] }} {{ guide.limits }}</p>
+      </section>
+      <section>
+        <h2>{{ guide.kit[0] }}</h2>
+        <dl>
+          <dt>{{ guide.kit[1] }}</dt><dd>{{ guide.kit[2] }}</dd>
+          <dt>{{ guide.kit[3] }}</dt><dd>{{ guide.kit[4] }}</dd>
+        </dl>
+      </section>
+      {% assign headings = guide.steps %}{% assign body = guide.ground %}
+    {% else %}
+      {% assign headings = guide.pane %}{% assign body = guide.window %}
+    {% endif %}
+    {% for heading in headings %}
+      <section class="winter-step">
+        <h2><span aria-hidden="true">0{{ forloop.index }}</span>{{ heading }}</h2>
+        <p>{{ body[forloop.index0] }}</p>
+      </section>
+    {% endfor %}
+    {% if page.chapter == 1 %}
+      <section>
+        <h2>{{ guide.kit[5] }}</h2>
+        <p>{{ guide.kit[6] }}</p>
+      </section>
+    {% endif %}
+  {% endif %}
+  {% unless page.chapter == 2 %}
+    <section class="winter-check">
+      <h2>{{ guide.check }}</h2>
+      {% for step in guide.checks %}<label><input type="checkbox">{{ step }}</label>{% endfor %}
+    </section>
+  {% endunless %}
+  <section class="winter-links">
+    <h2>{{ guide.sources }}</h2>
+    {% assign refs = 'https://www.acbk.kz/article/default/view?id=144,https://www.gov.kz/memleket/entities/astana/press/news/details/901110?lang=ru,https://www.rspb.org.uk/birds-and-wildlife/feeding-birds-near-you,https://www.leevalley.com/en-us/shop/garden/wildlife/bird-feeders/119418-window-mounted-bird-feeder' | split: ',' %}
+    {% for ref in refs %}<a href="{{ ref }}">{{ guide.links[forloop.index0] }} ↗</a>{% endfor %}
+  </section>
+  <footer>
+    {% assign next = page.chapter | plus: 1 | modulo: 3 %}
+    <a class="winter-action" href="{{ root | append: paths[next] | replace: '/./', '/' | relative_url }}">{{ guide.head[next] }} →</a>
+  </footer>
+</article>

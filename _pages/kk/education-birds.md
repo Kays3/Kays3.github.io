@@ -63,6 +63,8 @@ bird_regions: [Хоккайдо, Астана, Окинава]
 ## Астанада қыста кездесетін өзге құстар
 {:#astana}
 
+<p><a class="education-start" href="{{ page.url | append: 'astana-feeders/' | relative_url }}">{{ site.data.astana_feeders[page.lang].title }} →</a></p>
+
 {% include wildlife-visual.html subject="astana" %}
 <p class="wildlife-art-caption">Солдан оңға қарай үлкен шұбар тоқылдақ, тұмсығына шетен жемісін қыстырған сайрақ және көк шымшық бейнеленген.</p>
 
