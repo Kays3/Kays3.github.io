@@ -1,0 +1,6 @@
+{% assign bird_map = site.data.field_maps[page.lang] %}
+{% assign destinations = 'sapporo,sapporo-park,hokkaido-ducks,hokkaido-swans' | split: ',' %}
+<nav class="bird-jumps" aria-labelledby="hokkaido">
+  {% for target in destinations %}<a href="#{{ target }}">{{ bird_map.birds[forloop.index0] }}</a>{% endfor %}
+  <a href="#lake-utonai">{{ bird_map.utonai }} ↑</a>
+</nav>

@@ -14,6 +14,8 @@ bird_regions: [Hokkaido, Astana, Okinawa]
 ## Hokkaido
 {:#hokkaido}
 
+{% include bird-jumps.html %}
+
 ### Sapporo’s crows and ravens
 {:#sapporo}
 
@@ -68,6 +70,8 @@ In Astana’s parks, look along trunks for the black-and-white great spotted woo
 
 ## Birds of Okinawa
 {:#okinawa}
+
+<div class="bird-jumps"><a href="#kerama-islands">{{ site.data.field_maps[page.lang].kerama }} ↑</a> <a href="#okinawa-coast">{{ site.data.okinawa[page.lang].heading }} ↑</a></div>
 
 {% include wildlife-visual.html subject="okinawa" %}
 <p class="wildlife-art-caption">Top row, from left: Okinawa rail, Okinawa woodpecker, ruddy kingfisher. Bottom row: Japanese white-eye, black-winged stilt, black-naped tern.</p>

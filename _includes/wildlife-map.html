@@ -1,4 +1,5 @@
 {% assign atlas = site.data.education[page.lang].atlas %}
+{% assign field = site.data.field_maps[page.lang] %}
 {% assign hk = atlas.hokkaido %}
 {% if page.lang == 'en' %}{% assign map_home = '/education/' %}{% else %}{% assign map_home = '/' | append: page.lang | append: '/education/' %}{% endif %}
 {% assign birds_route = map_home | append: 'birds/' %}
@@ -31,6 +32,12 @@
           <text class="guide-map__label" x="{% if p[3] == 'end' %}{{ p[1] | minus: 20 }}{% else %}{{ p[1] | plus: 20 }}{% endif %}" y="{{ p[2] | plus: 6 }}" text-anchor="{{ p[3] }}">{{ place.name }}</text>
         </a>
       {% endfor %}
+      <path class="guide-map__route" d="M544 317L519 342"/>
+      <a class="guide-map__pin" aria-label="4 · {{ field.kerama }}" href="#kerama-islands">
+        <circle cx="519" cy="343" r="13"/>
+        <text class="guide-map__num" x="519" y="348">4</text>
+        <text class="guide-map__label" x="499" y="350" text-anchor="end">{{ field.kerama }}</text>
+      </a>
       <rect class="guide-map__zoom" x="636" y="112" width="55" height="46" rx="4"/>
       <path class="guide-map__zoom-line" d="M691 112L738 16M691 158L738 354"/>
       <g class="guide-map__inset">
@@ -42,11 +49,12 @@
         <rect class="guide-map__panel-edge" x="738" y="16" width="228" height="338" rx="10"/>
         <text class="guide-map__label" x="754" y="52">{{ hk.title }}</text>
         {% comment %} letter:x:y:section:label offset:label key {% endcomment %}
-        {% assign spots = 'A:811.8:199.7:sapporo-park:-18:sapporo,B:904.7:177.2:hokkaido-swans:40:kussharo,C:822.5:214.3:hokkaido-swans:42:tomakomai' | split: ',' %}
+        {% assign spots = 'A:811.8:199.7:sapporo-park:-18:sapporo,B:904.7:177.2:hokkaido-swans:40:kussharo,C:822.5:214.3:lake-utonai:48:tomakomai' | split: ',' %}
         {% for spot in spots %}
           {% assign q = spot | split: ':' %}
           {% assign lkey = q[5] %}
-          <a class="guide-map__pin guide-map__pin--site" aria-label="{{ q[0] }} · {{ hk[lkey] | escape }} · {{ hk.title | escape }}" href="{{ birds_route | append: '#' | append: q[3] | relative_url }}">
+          <a class="guide-map__pin guide-map__pin--site" aria-label="{{ q[0] }} · {% if lkey == 'tomakomai' %}{{ field.utonai }} · {% endif %}{{ hk[lkey] | escape }} · {{ hk.title | escape }}" href="{% if lkey == 'tomakomai' %}#lake-utonai{% else %}{{ birds_route | append: '#' | append: q[3] | relative_url }}{% endif %}">
+            {% if lkey == 'tomakomai' %}<rect x="808" y="224" width="29" height="32" fill="transparent"/>{% endif %}
             <circle cx="{{ q[1] }}" cy="{{ q[2] }}" r="9"/>
             <text class="guide-map__num" x="{{ q[1] }}" y="{{ q[2] | plus: 4.5 }}">{{ q[0] }}</text>
             <text class="guide-map__label" x="{{ q[1] }}" y="{{ q[2] | plus: q[4] }}" text-anchor="middle">{{ hk[lkey] }}</text>
@@ -60,14 +68,18 @@
           {% assign key = pin | split: ':' | first %}
           <a href="{% if key == 'okinawa' %}#okinawa-coast{% else %}{{ map_home | relative_url }}#place-{{ key }}{% endif %}"><span>{{ forloop.index }}</span>{{ atlas.places[key].name }}</a>
         {% endfor %}
+        <a href="#kerama-islands"><span>4</span>{{ field.kerama }}</a>
         {% for spot in spots %}
           {% assign q = spot | split: ':' %}
           {% assign lkey = q[5] %}
-          <a href="{{ birds_route | append: '#' | append: q[3] | relative_url }}"><span>{{ q[0] }}</span>{% if lkey == 'sapporo' %}{{ hk.sites.first.place }}{% else %}{{ hk[lkey] }}{% endif %}</a>
+          <a href="{% if lkey == 'tomakomai' %}#lake-utonai{% else %}{{ birds_route | append: '#' | append: q[3] | relative_url }}{% endif %}"><span>{{ q[0] }}</span>{% if lkey == 'sapporo' %}{{ hk.sites.first.place }}{% elsif lkey == 'tomakomai' %}{{ field.utonai }}{% else %}{{ hk[lkey] }}{% endif %}</a>
         {% endfor %}
       </div>
       {{ atlas.credit }}
     </figcaption>
   </figure>
+  {% assign islands = site.data.okinawa[page.lang] %}
+  {% include field-maps.html %}
   {% include okinawa-map.html %}
+  <script defer src="{{ '/assets/js/field-maps.js' | relative_url }}"></script>
 </section>

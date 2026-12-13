@@ -16,6 +16,8 @@ bird_regions: [Хоккайдо, Астана, Окинава]
 ## Хоккайдо
 {:#hokkaido}
 
+{% include bird-jumps.html %}
+
 ### Вороны и ворон в Саппоро
 {:#sapporo}
 
@@ -70,6 +72,8 @@ bird_regions: [Хоккайдо, Астана, Окинава]
 
 ## Птицы Окинавы
 {:#okinawa}
+
+<div class="bird-jumps"><a href="#kerama-islands">{{ site.data.field_maps[page.lang].kerama }} ↑</a> <a href="#okinawa-coast">{{ site.data.okinawa[page.lang].heading }} ↑</a></div>
 
 {% include wildlife-visual.html subject="okinawa" %}
 <p class="wildlife-art-caption">Верхний ряд слева направо: окинавский пастушок, окинавский дятел, огненный зимородок. Нижний ряд: японская белоглазка, ходулочник, чернозатылочная крачка.</p>

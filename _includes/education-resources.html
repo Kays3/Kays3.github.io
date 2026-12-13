@@ -14,12 +14,13 @@
     {% unless item.topic == page.topic %}{% continue %}{% endunless %}
     {% assign lesson = copy[item.key] %}
     <section class="education-lesson" id="{{ item.key }}">
-      {% if item.key == 'winter-birds' %}<div class="winter-bird-banner">{% endif %}
+      {% if item.key == 'winter-birds' %}<div class="winter-bird-banner"><div class="winter-bird-art">{% endif %}
       {% include wildlife-visual.html subject=item.key alt=lesson.image_alt %}
       {% if item.key == 'winter-birds' %}
-        <div class="snow-layer" aria-hidden="true" hidden></div>
+        <div class="snow-layer" aria-hidden="true" hidden></div></div>
         <button class="snow-toggle" type="button" hidden data-on="{{ copy.snow_on | escape }}" data-off="{{ copy.snow_off | escape }}"></button>
       </div>
+      <div class="education-lesson__text">
       {% endif %}
       <h2>{{ lesson.title }}</h2>
       <p>{{ lesson.body }}</p>
@@ -38,6 +39,7 @@
       </ul>
       {% endif %}
       <details><summary>{{ copy.check }}</summary><p>{{ lesson.answer }}</p></details>
+      {% if item.key == 'winter-birds' %}</div>{% endif %}
     </section>
   {% endfor %}
 </div>

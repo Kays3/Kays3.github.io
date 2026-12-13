@@ -1,0 +1,126 @@
+# Approximate public viewpoints on north-up maps. Coordinates indicate landmarks, not animal positions.
+areas:
+  - id: utonai
+    anchor: lake-utonai
+    scale: 113
+    distance: 1
+    art: hokkaido-swans-print
+    more: https://www.city.tomakomai.hokkaido.jp/shizen/sonotanoshisetsu/utonai/guide.html
+    stops:
+      - {id: deck, number: 1, point: [107,133], badge: [61,215], latlon: "42.69991,141.69455", source: "https://www.city.tomakomai.hokkaido.jp/kankojoho/kankoannai/michinoeki_utonaiko.html"}
+      - {id: center, number: 2, point: [119,127], badge: [155,62], latlon: "42.7004,141.6959", source: "https://www.city.tomakomai.hokkaido.jp/shizen/shizenhogo/utonaiko/shizenjoho.html"}
+      - {id: trail, number: 3, point: [233,88], badge: [319,53], latlon: "42.70352,141.70821", source: "https://www.wbsj.org/activity/sanctuary/utonai-street-view/"}
+  - id: kerama
+    anchor: kerama-islands
+    scale: 74
+    distance: 3
+    art: reef-fish-print
+    more: https://www.env.go.jp/nature/nationalparks/list/kerama-shoto/spot/
+    stops:
+      - {id: zamami, number: 1, point: [226,70], badge: [145,83], latlon: "26.23834,127.3067", source: "https://www.env.go.jp/nature/nationalparks/list/kerama-shoto/spot/"}
+      - {id: akaport, number: 2, point: [175,195], badge: [83,218], latlon: "26.193,127.286", source: "https://visitokinawajapan.com/destinations/kerama-islands/aka-island/"}
+      - {id: tokashiki, number: 3, point: [330,213], badge: [404,155], latlon: "26.18636,127.349", source: "https://www.env.go.jp/nature/nationalparks/list/kerama-shoto/spot/"}
+en:
+  utonai: "Lake Utonai"
+  kerama: "Kerama Islands"
+  utonai_region: "Tomakomai · Hokkaido"
+  kerama_region: "Zamami · Aka · Tokashiki"
+  utonai_legend: "North shore birdwatching"
+  kerama_legend: "Island wildlife"
+  utonai_notes:
+    - ["Spring and autumn", "Watch for flocks of greater white-fronted geese. In autumn, bean geese and other geese arrive before the swans."]
+    - ["Summer", "Listen for reed warblers in the grass and leaf warblers in the woods. Stay on the marked paths."]
+    - ["Winter", "Scan open water for ducks and whooper swans, then check the ice for white-tailed eagles. Leave food at home."]
+  kerama_notes:
+    - ["January to March", "Humpback whales visit the Keramas to breed and raise calves. Scan the channel for a blow, then follow the arc of the back."]
+    - ["Along the reef", "Compare a turtle’s slow flipper strokes with the quick turns of reef fish. Give turtles space to surface and leave the coral untouched."]
+    - ["On land", "Look along the edge of the vegetation for Kerama deer. Stay on public paths and never offer food."]
+  deck: ["Lake deck", "Incoming flocks", "From the roadside station’s observation deck, sweep the lake from left to right. At dusk in spring, watch for geese returning from their feeding grounds."]
+  center: ["Wildlife center", "Two swans", "From the shore near the Wildlife Conservation Center, compare the yellow on the bills. A whooper has a long yellow wedge. A Bewick’s swan has a smaller, rounded patch."]
+  trail: ["Forest trail", "Woodpeckers and tits", "On the sanctuary trail, listen for tapping. Check the trunks for woodpeckers and the finer branches for small flocks of tits."]
+  zamami: ["Zamami", "Inazaki lookout", "In winter, scan the open sea for humpback whales. Look for a second blow near the first before deciding whether you saw a whale or breaking surf."]
+  akaport: ["Aka", "From the port to the reef", "Look for Kerama deer along the walk toward the statue of Shiro. From Aka Bridge, watch for turtles in the channel. Open the Aka map for Nishibama and the bridge."]
+  tokashiki: ["Tokashiki", "Tokashiku Beach", "Look across the sandy bay for a turtle surfacing. Nearby Teruyama lookout offers a higher view across the channel toward Zamami."]
+  utonai_more: "Trail map and seasonal guides"
+  kerama_more: "National park wildlife guide"
+  lake_credit: "Lake outline adapted from Japan’s national lake data"
+  notice: "Choose a number or place. Pins mark approximate viewpoints. Sightings vary by season."
+  birds: ["Crows", "Park birds", "Ducks", "Swans"]
+ja:
+  utonai: "ウトナイ湖"
+  kerama: "慶良間諸島"
+  utonai_region: "北海道・苫小牧市"
+  kerama_region: "座間味島・阿嘉島・渡嘉敷島"
+  utonai_legend: "北岸の探鳥スポット"
+  kerama_legend: "島の生きもの"
+  utonai_notes:
+    - ["春と秋", "マガンの群れを探しましょう。秋はヒシクイやマガンが渡ってきた後に、ハクチョウ類がやってきます。"]
+    - ["夏", "草原ではコヨシキリ、林ではセンダイムシクイのさえずりに耳を澄ませましょう。観察路から外れないでください。"]
+    - ["冬", "凍っていない水面ではカモ類やオオハクチョウを、氷の上ではオジロワシを探しましょう。餌は与えません。"]
+  kerama_notes:
+    - ["1月から3月", "繁殖と子育てのためにザトウクジラが訪れます。潮吹きを見つけたら、弧を描く背中を目で追ってみましょう。"]
+    - ["サンゴ礁", "ウミガメがゆっくり前びれを動かす様子と、魚がすばやく向きを変える様子を比べましょう。ウミガメの進路をふさがず、サンゴには触れません。"]
+    - ["陸上", "草むらの縁にケラマジカがいないか探してみましょう。道から外れず、餌は与えません。"]
+  deck: ["展望台", "湖に戻る群れ", "道の駅の展望施設から湖を見渡しましょう。春の夕暮れには、採餌場から帰ってくるガンの群れに注目です。"]
+  center: ["保護センター", "ハクチョウの見分け方", "野生鳥獣保護センター近くの湖畔で、くちばしの黄色い部分を比べてみましょう。オオハクチョウは長いくさび形、コハクチョウは小さな丸い形です。"]
+  trail: ["観察路", "キツツキとカラ類", "サンクチュアリの観察路では木をたたく音に耳を澄ませましょう。幹にはキツツキ、細い枝にはカラ類の群れが見つかるかもしれません。"]
+  zamami: ["座間味島", "稲崎展望台", "冬は沖のザトウクジラを探しましょう。潮吹きのように見えたら、同じ辺りでもう一度上がるかを見て、白波と見分けましょう。"]
+  akaport: ["阿嘉島", "港からサンゴ礁へ", "シロの像に向かう道ではケラマジカを、阿嘉大橋からは海中のウミガメを探しましょう。北浜や橋の位置は阿嘉島の詳細図で確認できます。"]
+  tokashiki: ["渡嘉敷島", "渡嘉志久ビーチ", "砂浜から湾を見渡し、息継ぎに浮かぶウミガメを探しましょう。近くの照山展望台からは座間味島方面の海峡が見渡せます。"]
+  utonai_more: "自然観察路マップと季節のガイド"
+  kerama_more: "国立公園の生きものガイド"
+  lake_credit: "国土数値情報（湖沼データ）を加工して作成"
+  notice: "番号か地名を選んでください。観察地点はおおよその位置です。見られる生きものは季節によって変わります。"
+  birds: ["カラス", "公園の野鳥", "カモ", "ハクチョウ"]
+ru:
+  utonai: "Озеро Утонай"
+  kerama: "Острова Кэрама"
+  utonai_region: "Томакомай · Хоккайдо"
+  kerama_region: "Дзамами · Ака · Токасики"
+  utonai_legend: "Птицы северного берега"
+  kerama_legend: "Животные островов"
+  utonai_notes:
+    - ["Весна и осень", "Ищите стаи белолобых гусей. Осенью гуменники и белолобые гуси прилетают раньше лебедей."]
+    - ["Лето", "Прислушайтесь к пению камышовок в траве и пеночек в лесу. Не сходите с обозначенных троп."]
+    - ["Зима", "На открытой воде ищите уток и лебедей-кликунов, а на льду — орланов-белохвостов. Не кормите птиц."]
+  kerama_notes:
+    - ["С января по март", "Горбатые киты приходят сюда для размножения и выращивания детёнышей. Заметив фонтан, проследите за изгибом спины."]
+    - ["У рифа", "Сравните плавные движения ласт черепахи с быстрыми поворотами рыб. Не мешайте черепахе всплывать и не трогайте кораллы."]
+    - ["На суше", "Ищите оленей Кэрама у края зарослей. Оставайтесь на тропе и не кормите животных."]
+  deck: ["Площадка", "Стаи над озером", "Осмотрите озеро со смотровой площадки у придорожной станции. В весенних сумерках гуси возвращаются с мест кормёжки."]
+  center: ["Центр охраны", "Два вида лебедей", "У центра охраны дикой природы сравните жёлтые пятна на клювах. У кликуна пятно вытянуто клином, а у малого лебедя оно меньше и округлее."]
+  trail: ["Лесная тропа", "Дятлы и синицы", "На тропе прислушайтесь к стуку. Ищите дятлов на стволах, а стайки синиц — на тонких ветках."]
+  zamami: ["Дзамами", "Площадка Инадзаки", "Зимой в открытом море можно увидеть горбатых китов. Если заметите фонтан, дождитесь второго поблизости, чтобы отличить его от пены на гребне волны."]
+  akaport: ["Ака", "От порта к рифу", "По дороге к статуе Сиро ищите оленей Кэрама. С моста Ака можно увидеть черепах в проливе. На подробной карте Ака отмечены мост и Нисибама."]
+  tokashiki: ["Токасики", "Пляж Токасику", "Осмотрите бухту с песчаного берега. Черепахи всплывают, чтобы вдохнуть. С площадки Тэруяма открывается вид на пролив в сторону Дзамами."]
+  utonai_more: "Карта троп и сезонные путеводители"
+  kerama_more: "Путеводитель по национальному парку"
+  lake_credit: "Контур озера по данным Японии с упрощением береговой линии"
+  notice: "Выберите номер или место. Точки наблюдения указаны приблизительно. Состав животных меняется по сезонам."
+  birds: ["Вороны", "Птицы парков", "Утки", "Лебеди"]
+kk:
+  utonai: "Утонай көлі"
+  kerama: "Кэрама аралдары"
+  utonai_region: "Томакомай · Хоккайдо"
+  kerama_region: "Дзамами · Ака · Токасики"
+  utonai_legend: "Солтүстік жағалаудағы құстар"
+  kerama_legend: "Арал жануарлары"
+  utonai_notes:
+    - ["Көктем мен күз", "Ақмаңдай қаздардың тобын іздеңіз. Күзде қаздар аққулардан бұрын ұшып келеді."]
+    - ["Жаз", "Шалғында және орманда сайрайтын құстардың үнін тыңдаңыз. Белгіленген соқпақтан шықпаңыз."]
+    - ["Қыс", "Мұз қатпаған судан үйректер мен сұңқылдақ аққуларды, ал мұз үстінен аққұйрық субүркітті іздеңіз. Құстарға жем бермеңіз."]
+  kerama_notes:
+    - ["Қаңтардан наурызға дейін", "Өркешті киттер мұнда көбейіп, төлдерін өсіреді. Су бұрқағын байқаған соң киттің иілген арқасын бақылаңыз."]
+    - ["Риф маңында", "Тасбақа жүзбеаяғын баяу қозғайды, ал риф балықтары бағытын тез өзгертеді. Тасбақаның су бетіне шығуына кедергі жасамаңыз және маржанға тимеңіз."]
+    - ["Құрлықта", "Бұталардың шетінен Кэрама бұғыларын іздеңіз. Соқпақтан шықпаңыз, жануарларға жем бермеңіз."]
+  deck: ["Шолу алаңы", "Көлге оралған құстар", "Жол бойындағы аялдаманың шолу алаңынан көлге көз салыңыз. Көктемде ымырт түскенде қаздар қоректенген жерлерінен көлге оралады."]
+  center: ["Қорғау орталығы", "Аққудың екі түрі", "Жабайы жануарларды қорғау орталығының жанында аққулардың тұмсығындағы сары дақты салыстырыңыз. Сұңқылдақ аққуда ол ұзын әрі сүйір, кіші аққуда шағын әрі дөңгелек."]
+  trail: ["Орман жолы", "Тоқылдақтар мен шымшықтар", "Соқпақта ағашты тоқылдатқан дыбысқа құлақ түріңіз. Діңнен тоқылдақты, жіңішке бұтақтардан шымшықтар тобын іздеңіз."]
+  zamami: ["Дзамами", "Инадзаки алаңы", "Қыста ашық теңізден өркешті киттерді іздеңіз. Су бұрқағын толқын көбігінен ажырату үшін сол маңда екінші рет көрінгенін күтіңіз."]
+  akaport: ["Ака", "Порттан рифке дейін", "Сиро мүсініне барар жолда Кэрама бұғыларын іздеңіз. Ака көпірінен бұғаздағы тасбақаларды көруге болады. Ака картасында көпір мен Нисибама көрсетілген."]
+  tokashiki: ["Токасики", "Токасику жағажайы", "Құмды жағадан шығанаққа қараңыз. Тасбақалар тыныс алу үшін су бетіне шығады. Тэруяма алаңынан Дзамами жақтағы бұғаз көрінеді."]
+  utonai_more: "Соқпақтар картасы мен маусымдық нұсқаулықтар"
+  kerama_more: "Ұлттық парк жануарларының нұсқаулығы"
+  lake_credit: "Көлдің сұлбасы Жапонияның географиялық деректері негізінде ықшамдалған"
+  notice: "Нөмірді немесе орынды таңдаңыз. Бақылау орындары шамамен көрсетілген. Көрінетін жануарлар маусымға қарай өзгереді."
+  birds: ["Қарғалар", "Саябақ құстары", "Үйректер", "Аққулар"]

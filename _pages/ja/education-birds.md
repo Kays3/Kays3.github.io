@@ -16,6 +16,8 @@ bird_regions: [北海道, アスタナ, 沖縄]
 ## 北海道
 {:#hokkaido}
 
+{% include bird-jumps.html %}
+
 ### 札幌のカラスとワタリガラス
 {:#sapporo}
 
@@ -70,6 +72,8 @@ bird_regions: [北海道, アスタナ, 沖縄]
 
 ## 沖縄の鳥
 {:#okinawa}
+
+<div class="bird-jumps"><a href="#kerama-islands">{{ site.data.field_maps[page.lang].kerama }} ↑</a> <a href="#okinawa-coast">{{ site.data.okinawa[page.lang].heading }} ↑</a></div>
 
 {% include wildlife-visual.html subject="okinawa" %}
 <p class="wildlife-art-caption">上段左からヤンバルクイナ、ノグチゲラ、アカショウビン。下段左からメジロ、セイタカシギ、エリグロアジサシ。</p>

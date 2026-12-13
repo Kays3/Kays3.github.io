@@ -1,0 +1,30 @@
+{% for area in site.data.field_maps.areas %}
+  {% assign region = area.id | append: '_region' %}
+  {% assign legend = area.id | append: '_legend' %}
+  {% assign notes = area.id | append: '_notes' %}
+  {% assign more = area.id | append: '_more' %}
+  <details class="coast" id="{{ area.anchor }}">
+    <summary><strong>{{ field[area.id] }}</strong> <span>{{ field[region] }}</span></summary>
+    <p>{{ field.notice }}</p>
+    <div class="coast-grid">
+      {% assign map_title = field[legend] %}{% include area-picker.html words=field legend=map_title %}
+      <div class="field-seasons">
+        <img src="{{ '/images/education/' | append: area.art | append: '.webp' | relative_url }}" alt="" loading="lazy">
+        {% for note in field[notes] %}<p><strong>{{ note[0] }}</strong> {{ note[1] }}</p>{% endfor %}
+        <div class="coast-links">
+          <a href="{{ area.more }}">{{ field[more] }} ↗</a>
+          {% if area.id == 'kerama' %}
+            <a href="#okinawa-coast">{{ islands.aka }} →</a>
+          {% else %}
+            <a href="{{ birds_route | relative_url }}#hokkaido-swans">{{ hk.sites[2].guide }} →</a>
+          {% endif %}
+        </div>
+      </div>
+    </div>
+    {% if area.id == 'utonai' %}
+      <small>{{ field.lake_credit }} · <a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-W09-v2_2.html">MLIT W09 · 2005</a></small>
+    {% else %}
+      <small>{{ islands.credit }} · <a href="https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2024.html">MLIT N03 · 2024</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></small>
+    {% endif %}
+  </details>
+{% endfor %}

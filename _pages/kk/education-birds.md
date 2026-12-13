@@ -16,6 +16,8 @@ bird_regions: [Хоккайдо, Астана, Окинава]
 ## Хоккайдо
 {:#hokkaido}
 
+{% include bird-jumps.html %}
+
 ### Саппородағы қарғалар мен құзғын
 {:#sapporo}
 
@@ -70,6 +72,8 @@ bird_regions: [Хоккайдо, Астана, Окинава]
 
 ## Окинава құстары
 {:#okinawa}
+
+<div class="bird-jumps"><a href="#kerama-islands">{{ site.data.field_maps[page.lang].kerama }} ↑</a> <a href="#okinawa-coast">{{ site.data.okinawa[page.lang].heading }} ↑</a></div>
 
 {% include wildlife-visual.html subject="okinawa" %}
 <p class="wildlife-art-caption">Жоғарғы қатарда солдан оңға қарай Окинава тартары, Окинава тоқылдағы және жирен зымыран бейнеленген. Төменгі қатарда жапон ақкөз құсы, ұзынсирақ балшықшы және қара желкелі қарқылдақ бар.</p>

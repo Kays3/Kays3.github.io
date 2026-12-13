@@ -37,6 +37,7 @@
               <a href="{{ marine_route | relative_url }}">{{ marine_guide.title }}</a>
             </div>
           </div>
+          <a class="education-start" href="#kerama-islands">{{ site.data.field_maps[page.lang].kerama }} ↑</a>
           <a class="education-start" href="#okinawa-coast">{{ site.data.okinawa[page.lang].heading }} ↑</a>
           <p class="guide-place__note">{{ atlas.no_poster }}</p>
         {% else %}
@@ -72,7 +73,7 @@
     <h3>{{ hk.heading }}</h3>
     <ul>
       {% for site in hk.sites %}
-        <li><span class="guide-hokkaido__pin" aria-hidden="true">{{ site.pin }}</span> <a href="{{ birds_route | append: '#' | append: site.anchor | relative_url }}">{{ site.guide }}</a> · {{ site.place }}</li>
+        <li><span class="guide-hokkaido__pin" aria-hidden="true">{{ site.pin }}</span> <a href="{% if site.anchor == 'lake-utonai' %}#lake-utonai{% else %}{{ birds_route | append: '#' | append: site.anchor | relative_url }}{% endif %}">{{ site.guide }}</a> · {{ site.place }}</li>
       {% endfor %}
     </ul>
   </div>

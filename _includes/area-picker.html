@@ -1,0 +1,51 @@
+<fieldset>
+  <legend>{{ include.legend }}</legend>
+  <div class="coast-picker coast-picker--{{ area.id }}">
+    <svg viewBox="0 0 480 300" aria-hidden="true" focusable="false">
+      {% unless area.id == 'utonai' %}<rect width="480" height="300" fill="url(#guide-map-waves)" opacity=".22"/>{% endunless %}
+      {% case area.id %}
+        {% when 'onna' %}{% include coast-onna.svg %}
+        {% when 'aka' %}{% include coast-aka.svg %}
+        {% when 'utonai' %}{% include coast-utonai.svg %}
+        {% when 'kerama' %}{% include coast-kerama.svg %}
+      {% endcase %}
+      <path class="coast-scale" d="M19 55V48h{{ area.scale }}v7"/>
+      <text x="18" y="39">{{ area.distance }} km</text>
+      <path class="coast-north" d="M443 42l8 -24 8 24 -8 -6Z"/>
+      <text x="451" y="63" text-anchor="middle">N</text>
+      {% for stop in area.stops %}
+        <path class="coast-line" d="M{{ stop.point | join: ' ' }}L{{ stop.badge | join: ' ' }}"/>
+        <circle cx="{{ stop.point[0] }}" cy="{{ stop.point[1] }}" r="6"/>
+      {% endfor %}
+    </svg>
+    {% for stop in area.stops %}
+      {% assign info = include.words[stop.id] %}
+      <label class="coast-option">
+        <input type="radio" name="coast-{{ area.id }}" value="{{ stop.id }}" aria-describedby="note-{{ stop.id }}" {% if stop.record or forloop.first and area.photo == nil %}checked{% endif %}>
+        <span class="coast-pin" aria-hidden="true" style="left:{{ stop.badge[0] | divided_by: 4.8 }}%;margin-top:{{ stop.badge[1] | divided_by: 4.8 }}%">{{ stop.number }}</span>
+        <span class="coast-name">{{ stop.number }} · {{ info[0] }}</span>
+      </label>
+    {% endfor %}
+    <div class="coast-notes" aria-live="polite" aria-atomic="true">
+      {% for stop in area.stops %}
+        {% assign info = include.words[stop.id] %}
+        {% assign coords = stop.latlon | split: ',' %}
+        <div class="coast-note">
+          {% if stop.record %}
+            {% assign record = site.data.dive_log.photos | where: 'file', area.photo | first %}
+            <a class="coast-photo" href="{{ '/images/' | append: area.photo | relative_url }}">
+              <img src="{{ '/images/' | append: area.photo | relative_url }}" width="{{ record.width }}" height="{{ record.height }}" loading="lazy" alt="{{ record.caption[page.lang] | escape }}">
+            </a>
+          {% endif %}
+          <p id="note-{{ stop.id }}"><strong>{{ info[1] }}</strong> {{ info[2] }}</p>
+          {% if stop.record %}<small>{{ site.data.dive_log.labels[page.lang].credit }}</small>{% endif %}
+          <div class="coast-links">
+            <a href="https://www.google.com/maps/search/?api=1&amp;query={{ stop.latlon }}" aria-label="{{ islands.open }} · {{ info[0] }}">{{ islands.open }} ↗</a>
+            <a href="https://www.inaturalist.org/observations?lat={{ coords[0] }}&amp;lng={{ coords[1] }}&amp;radius=2&amp;iconic_taxa={% if area.id == 'utonai' %}Aves{% else %}Animalia,Actinopterygii,Aves,Mammalia,Reptilia{% endif %}&amp;photos=true" aria-label="iNaturalist · {{ info[0] }}">iNaturalist ↗</a>
+            {% if stop.source %}<a href="{{ stop.source }}">{{ islands.source }} ↗</a>{% endif %}
+          </div>
+        </div>
+      {% endfor %}
+    </div>
+  </div>
+</fieldset>

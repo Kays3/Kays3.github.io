@@ -845,8 +845,7 @@ body { background-image: none; }
 }
 
 .winter-bird-banner {
-  position: relative;
-  overflow: hidden;
+  .winter-bird-art { position: relative; overflow: hidden; }
 
   .snow-layer {
     position: absolute;
@@ -864,9 +863,8 @@ body { background-image: none; }
   }
 
   .snow-toggle {
-    position: absolute;
-    top: .6rem;
-    right: .6rem;
+    min-height: 44px;
+    margin: .45rem .25rem .25rem;
     padding: .4rem .7rem;
     border: 1px solid var(--kd-ink);
     border-radius: .35rem;
