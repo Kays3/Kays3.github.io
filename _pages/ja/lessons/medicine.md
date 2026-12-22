@@ -1,6 +1,6 @@
 ---
 lang: ja
-title: "診断の閾値を試す"
+title: "Step 3 試験対策"
 permalink: /ja/education/lessons/medicine/
 english_url: /education/lessons/medicine/
 author_profile: false

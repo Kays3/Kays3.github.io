@@ -1,6 +1,6 @@
 ---
 lang: ru
-title: "Проверить диагностический порог"
+title: "Подготовка к Step 3"
 permalink: /ru/education/lessons/medicine/
 english_url: /education/lessons/medicine/
 author_profile: false

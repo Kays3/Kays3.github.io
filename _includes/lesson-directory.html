@@ -6,7 +6,7 @@
       <strong>{{ site.data.field_lesson[page.lang].title }}</strong><span aria-hidden="true">→</span>
     </a>
     {% for lesson in site.data.education.resources %}{% unless lesson.topic %}
-      <a id="{{ lesson.key }}" href="{{ hub | append: 'lessons/' | append: lesson.key | append: '/' | relative_url }}{% if lesson.key == 'medicine' %}#roc{% endif %}">
+      <a id="{{ lesson.key }}" href="{{ hub | append: 'lessons/' | append: lesson.key | append: '/' | relative_url }}">
         <img src="{{ '/images/' | append: lesson.image | relative_url }}" width="96" height="76" alt="">
         <strong>{{ copy.lesson_nav[lesson.key] }}</strong><span aria-hidden="true">→</span>
       </a>

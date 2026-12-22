@@ -1,6 +1,6 @@
 ---
 lang: en
-title: "Test a diagnostic cutoff"
+title: "Step 3 exam prep"
 permalink: /education/lessons/medicine/
 english_url: /education/lessons/medicine/
 author_profile: false

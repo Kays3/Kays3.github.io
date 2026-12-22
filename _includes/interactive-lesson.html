@@ -6,6 +6,19 @@
 <div class="interactive-lesson">
   <a class="lesson-back" href="{{ hub | relative_url }}#lessons">← {{ nav.all }}</a>
   {% if item.key == 'medicine' %}
+    {% assign prep = site.data.education_tool[page.lang] %}
+    {% assign trainer = item.links[0] %}
+    <nav class="step-prep" aria-label="{{ page.title }}">
+      <a class="trainer-launch" href="{{ trainer }}">{{ prep.open }} →</a>
+      <a href="{{ trainer }}#day1">{{ prep.day1 }}</a>
+      <a href="{{ trainer }}#day2">{{ prep.day2 }}</a>
+      <a href="{{ trainer }}ccs/">{{ prep.ccs }}</a>
+      <a href="{{ trainer }}review/">{{ prep.review }}</a>
+      <a href="{{ trainer }}visual-lab/">{{ prep.lab }}</a>
+      <a href="#roc">{{ prep.roc }}</a>
+    </nav>
+    <p class="prep-info"><a href="{{ item.links[1] }}">{{ prep.download }}</a> · {{ prep.install }}</p>
+    <aside class="prep-info prep-notice">{{ prep.notice }}</aside>
     <h2 id="roc" class="roc-title">{{ nav.roc }}</h2>
     <p>{{ nav.practice }}</p>
     {% assign cutoffs = site.data.diagnostic_cutoffs %}

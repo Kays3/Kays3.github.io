@@ -1,6 +1,6 @@
 ---
 lang: kk
-title: "Диагностикалық шекті тексеру"
+title: "Step 3 емтиханына дайындық"
 permalink: /kk/education/lessons/medicine/
 english_url: /education/lessons/medicine/
 author_profile: false
