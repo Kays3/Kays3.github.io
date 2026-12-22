@@ -84,3 +84,4 @@ html .reading-paths > a:hover .reading-paths__art { transform: rotate(-1.5deg) s
   html .reading-paths__art { width: 4.5rem; height: 6rem; }
 }
 @media (prefers-reduced-motion: reduce) { html .reading-paths > a:hover .reading-paths__art { transform: none; } }
+.featured-study { display: flow-root; }

@@ -24,7 +24,7 @@ redirect_from:
       <h2 id="home-title">Questions from medicine.<br>Answers from biology.</h2>
       <p class="reading-lead">My work starts with a question about a person, a population, or an organism. I use clinical observation, genetics, and computation to understand what the evidence can tell us.</p>
       <p>My papers follow infections, cancer, immune disease, the brain, and the people who provide care. My doctoral thesis brings together ancient human genomes and the response of reef fish to a changing ocean.</p>
-      <div class="reading-actions"><a class="about-button about-button--primary" href="/research/">Explore the research →</a><a class="text-link" href="/publications/">Read the papers →</a> <a id="education" class="text-link" href="{{ '/education/' | relative_url }}">{{ site.data.languages.en.education }} →</a></div>
+      <div class="reading-actions"><a class="about-button about-button--primary" href="/research/">Explore the research →</a><a class="text-link" href="/publications/">Read the papers →</a> <a class="text-link" href="#simulations">{{ site.data.home_study.en.simulations }} →</a> <a id="education" class="text-link" href="{{ '/education/' | relative_url }}">{{ site.data.languages.en.education }} →</a></div>
       <p class="reading-caption">MD, Nazarbayev University · PhD in Genetics, SOKENDAI<br>Postdoctoral research, Hokkaido University</p>
     </div>
   </section>

@@ -1,23 +1,37 @@
 {% assign lang = page.lang | default: 'en' %}
 {% assign study = site.data.home_study[lang] %}
 {% assign gallery = site.data.education[lang].gallery %}
-<section class="reading-section island-features" aria-labelledby="featured-title">
-  <h2 id="featured-title">{{ gallery.featured }}</h2>
+{% assign trainer = site.data.education_tool[lang] %}
+{% assign slide = site.data.education_photos.photos | where: 'key', 'thyroid' | first %}
+<section id="simulations" class="reading-section" aria-labelledby="simulations-title">
+  <h2 id="simulations-title">{{ study.simulations }}</h2>
   <div class="island-pair">
-    <article id="h-pylori">
-      {% include open-art.html key="h-pylori-print" class="open-art--card" %}
-      <h3><i>H. pylori</i> · {{ study.place }}</h3>
-      <p>{{ study.summary }}</p>
-      <p class="recruit-note"><strong>{{ study.recruit }}</strong> <a href="{{ site.baseurl }}{% if lang != 'en' %}/{{ lang }}{% endif %}/contact/">{{ site.data.languages[lang].contact }} →</a></p>
-      <div class="island-links"><a href="https://doi.org/10.3389/fmicb.2026.1747006">{{ gallery.paper }} ↗</a><a href="https://github.com/Kays3/H.pylori/tree/main/results/meta-analysis">{{ gallery.figures }} ↗</a></div>
-    </article>
     <article id="neurodune">
       {% include open-art.html key="cajal-retina" class="open-art--card" %}
       <h3>neurodune</h3>
       <p>{{ gallery.summary }}</p>
       <div class="island-links"><a href="https://kays3.github.io/neurodune/">{{ gallery.open }} →</a></div>
     </article>
+    <article id="step-3-trainer">
+      <figure class="open-art open-art--card">
+        <img src="{{ '/images/education/gallery/thyroid.jpg' | relative_url }}" width="1600" height="1067" loading="lazy" decoding="async" alt="">
+        <figcaption><span class="open-art__title">{{ slide.caption[lang] }}</span> <span class="open-art__credit">{% include education-photo-credit.html photo=slide %}</span></figcaption>
+      </figure>
+      <h3>Step 3 Trainer</h3>
+      <p>{{ study.trainer_summary }}</p>
+      <div class="island-links"><a href="https://kays3.github.io/step3-trainer-public/">{{ trainer.open }} →</a></div>
+    </article>
   </div>
+</section>
+<section class="reading-section island-features" aria-labelledby="featured-title">
+  <h2 id="featured-title">{{ gallery.featured }}</h2>
+  <article id="h-pylori" class="featured-study">
+      {% include open-art.html key="h-pylori-print" class="open-art--side" %}
+      <h3><i>H. pylori</i> · {{ study.place }}</h3>
+      <p>{{ study.summary }}</p>
+      <p class="recruit-note"><strong>{{ study.recruit }}</strong> <a href="{{ site.baseurl }}{% if lang != 'en' %}/{{ lang }}{% endif %}/contact/">{{ site.data.languages[lang].contact }} →</a></p>
+      <div class="island-links"><a href="https://doi.org/10.3389/fmicb.2026.1747006">{{ gallery.paper }} ↗</a><a href="https://github.com/Kays3/H.pylori/tree/main/results/meta-analysis">{{ gallery.figures }} ↗</a></div>
+  </article>
   {% include home-neuroscience.html %}
   <div class="home-science-media">
     {% include open-art.html key="haeckel-actiniae" %}
