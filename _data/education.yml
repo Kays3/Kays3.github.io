@@ -34,6 +34,7 @@ resources:
     image: education/consultation.webp
     links:
       - https://kays3.github.io/step3-trainer-public/
+      - https://github.com/Kays3/step3-trainer-public/releases/latest/download/Step3-Offline.zip
       - https://github.com/Kays3/step3-trainer-public/blob/main/CONTRIBUTING.md
   - key: anemone
     topic: marine-life
@@ -176,7 +177,7 @@ en:
     title: Move the diagnostic threshold
     body: Open ROC & 2×2 in the Step 3 Trainer. Hold prevalence fixed. Before you lower the cutoff, predict what will happen to false negatives and false positives. Move the slider and check the patient counts.
     answer: A lower cutoff calls more results positive. It can catch cases that were missed and can also flag more people without disease. Sensitivity can rise while specificity falls.
-    links: [Open the trainer, Contribute a lesson]
+    links: [Open the trainer, Download for Windows or Mac (ZIP), Contribute a lesson]
   anemone:
     title: Compare an anemone and its partners
     body: The bubble-tip anemone notebook shows three distributions of GC content. Compare the assembly before filtering, the host-enriched transcripts and the putative symbiont fraction. Which features overlap?
@@ -310,7 +311,7 @@ ja:
     title: 診断の閾値を動かす
     body: Step 3 Trainerの「ROC & 2×2」を開き、有病率を固定します。閾値を下げる前に、偽陰性と偽陽性の人数がどう変わるか予想し、スライダーを動かして確認してください。
     answer: 閾値を下げると陽性と判定される人が増え、見逃していた症例を拾える一方で、疾患のない人も陽性になり得ます。感度は上がり、特異度は下がり得ます。
-    links: [トレーナーを開く, 教材の改善に参加する]
+    links: [トレーナーを開く, Windows・Mac用をダウンロード（ZIP）, 教材の改善に参加する]
   anemone:
     title: イソギンチャクと共生生物を比べる
     body: タマイタダキイソギンチャクの研究ノートで、フィルタリング前、宿主由来の配列を多く含む群、共生生物由来と推定される群のGC含量の分布を比べてください。どの部分が重なりますか。
@@ -444,7 +445,7 @@ ru:
     title: Измените диагностический порог
     body: Откройте ROC & 2×2 в тренажёре Step 3 и зафиксируйте распространённость болезни. Предскажите, как при снижении порога изменится число ложноотрицательных и ложноположительных результатов. Затем сдвиньте ползунок и проверьте числа.
     answer: При более низком пороге положительных результатов становится больше. Тест может выявить пропущенные случаи и одновременно дать больше ложноположительных результатов. Чувствительность может вырасти, а специфичность снизиться.
-    links: [Открыть тренажёр, Предложить урок]
+    links: [Открыть тренажёр, Скачать для Windows или Mac (ZIP), Предложить урок]
   anemone:
     title: Сравните актинию и её симбионтов
     body: В открытом исследовательском дневнике сравните распределения GC-состава до фильтрации, во фракции, обогащённой транскриптами хозяина, и среди предполагаемых транскриптов симбионтов. Где распределения перекрываются?
@@ -578,7 +579,7 @@ kk:
     title: Диагностикалық шекті өзгертіңіз
     body: Step 3 тренажерында ROC & 2×2 бөлімін ашыңыз. Аурудың таралуын тұрақты қалдырыңыз. Шекті төмендеткенде жалған теріс және жалған оң нәтижелер саны қалай өзгеретінін болжаңыз. Содан кейін жүгірткіні жылжытып, сандарды тексеріңіз.
     answer: Шек төмендегенде оң нәтиже саны артады. Тест бұрын анықталмаған жағдайларды табуы мүмкін, сонымен қатар ауруы жоқ адамдарда да оң нәтиже жиілеуі ықтимал. Сезімталдық артып, ерекшелік төмендеуі мүмкін.
-    links: [Тренажерды ашу, Сабақ ұсыну]
+    links: [Тренажерды ашу, Windows немесе Mac үшін жүктеп алу (ZIP), Сабақ ұсыну]
   anemone:
     title: Актиния мен оның серіктестерін салыстырыңыз
     body: Актиния туралы зерттеу дәптеріндегі GC құрамының үш үлестірімін қараңыз. Сүзуге дейінгі деректерді, иесінің транскрипттері басым топты және симбионтқа тиесілі деп болжанған топты салыстырыңыз. Қай бөліктері қабаттасады?
