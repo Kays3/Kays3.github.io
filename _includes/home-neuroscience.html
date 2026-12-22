@@ -2,6 +2,20 @@
 {% assign study = site.data.home_study[language] %}
 <section id="neuroscience" class="reading-section">
   <h2>{{ study.neuro }}</h2>
+  <article id="ancient-intelligence" aria-labelledby="ancient-title">
+    <div>
+      <p class="eyebrow">{{ study.ancient_feature }}</p>
+      <h3 id="ancient-title" lang="en">Inferring intelligence of ancient people based on modern genomic studies</h3>
+      <small lang="en">Kaisar Dauyey &amp; Naruya Saitou<br><cite>Journal of Human Genetics</cite> 67, 527–532 (2022)</small>
+    </div>
+    <div>
+      <p>{{ study.ancient_summary }}</p>
+      <div class="reading-actions">
+        <a href="https://doi.org/10.1038/s10038-022-01039-8">{{ study.ancient_paper }}</a>
+        <a href="https://github.com/Kays3/Ancient_intelligence">{{ study.ancient_code }}</a>
+      </div>
+    </div>
+  </article>
   <p>{{ study.neuro_text }}</p>
   <div class="reading-actions">
     <a href="https://pubmed.ncbi.nlm.nih.gov/32066362/">{{ study.stroke }}</a>
