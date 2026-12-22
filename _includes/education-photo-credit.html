@@ -1,0 +1,2 @@
+<a href="{{ include.photo.source | escape }}" title="{{ include.photo.file | escape }}">{{ include.photo.artist }}</a> ·
+{% if include.photo.terms %}<a href="{{ include.photo.terms }}">{{ include.photo.license }}</a>{% else %}{{ site.data.open_art.labels[page.lang].pd }}{% if include.photo.us %} (US){% endif %}{% endif %}{% if include.photo.resized %} · {{ site.data.education_photos.labels[page.lang].resized }}{% endif %}

@@ -1,0 +1,98 @@
+labels:
+  en:
+    title: Pathology and island life
+    link: Photo gallery
+    close: Close
+    prev: Previous photo
+    next: Next photo
+    note: Open any image to see the full frame. These teaching slides show selected features and cannot establish a diagnosis on their own.
+    resized: Resized
+  ja:
+    title: 病理と島の自然
+    link: 写真ギャラリー
+    close: 閉じる
+    prev: 前の写真
+    next: 次の写真
+    note: 写真を選ぶと全体を表示できます。顕微鏡写真は学習用に一部の所見を示したもので、この画像だけで診断はできません。
+    resized: サイズ変更
+  ru:
+    title: Патология и природа островов
+    link: Фотогалерея
+    close: Закрыть
+    prev: Предыдущее фото
+    next: Следующее фото
+    note: Откройте снимок, чтобы увидеть его целиком. Микрофотографии показывают отдельные признаки. Для постановки диагноза их недостаточно.
+    resized: Размер изменён
+  kk:
+    title: Патология және арал табиғаты
+    link: Фотогалерея
+    close: Жабу
+    prev: Алдыңғы сурет
+    next: Келесі сурет
+    note: Суретті толық көру үшін оны таңдаңыз. Микрофотосуреттер жекелеген белгілерді көрсетеді. Диагноз қою үшін бұл суреттер жеткіліксіз.
+    resized: Өлшемі өзгертілген
+photos:
+  - key: malaria
+    file: "Rings of P. falciparum in a thin blood smear.jpg"
+    source: "https://commons.wikimedia.org/wiki/File:Rings_of_P._falciparum_in_a_thin_blood_smear.jpg"
+    artist: "CDC"
+    us: true
+    caption:
+      en: "Falciparum malaria · Purple rings inside red blood cells on a thin smear."
+      ja: "熱帯熱マラリア。薄層血液塗抹標本で赤血球の中に紫色の輪が見えます。"
+      ru: "Тропическая малярия. В тонком мазке крови внутри эритроцитов видны фиолетовые кольца."
+      kk: "Тропикалық безгек. Жұқа қан жағындысында эритроциттердің ішінен күлгін сақиналар көрінеді."
+  - key: thyroid
+    file: "Papillary thyroid carcinoma oncocytic variant -- low mag.jpg"
+    source: "https://commons.wikimedia.org/wiki/File:Papillary_thyroid_carcinoma_oncocytic_variant_--_low_mag.jpg"
+    artist: "Nephron"
+    license: CC BY-SA 3.0
+    terms: https://creativecommons.org/licenses/by-sa/3.0/
+    resized: true
+    caption:
+      en: "Papillary thyroid carcinoma · Rounded follicles on the left meet more densely packed cells on the right."
+      ja: "甲状腺乳頭癌。左には丸い濾胞が並び、右には細胞が密集しています。"
+      ru: "Папиллярный рак щитовидной железы. Слева видны округлые фолликулы, справа клетки расположены плотнее."
+      kk: "Қалқанша бездің папиллярлы обыры. Сол жақта дөңгелек фолликулдар көрінеді, оң жақта жасушалар тығыз орналасқан."
+  - key: lung
+    file: "Pulmonary tuberculosis, intermed mag.jpg"
+    source: "https://commons.wikimedia.org/wiki/File:Pulmonary_tuberculosis%2C_intermed_mag.jpg"
+    artist: "CoRus13"
+    license: CC BY-SA 4.0
+    terms: https://creativecommons.org/licenses/by-sa/4.0/
+    resized: true
+    caption:
+      en: "Pulmonary tuberculosis · A dense purple rim surrounds the pale center of a granuloma."
+      ja: "肺結核。肉芽腫の淡い中心部を濃い紫色の層が囲んでいます。"
+      ru: "Туберкулёз лёгких. Плотный фиолетовый ободок окружает светлый центр гранулёмы."
+      kk: "Өкпе туберкулезі. Гранулеманың бозғылт ортасын қою күлгін жиек қоршап тұр."
+  - key: turtle
+    file: "Green Sea Turtle (37640310591).jpg"
+    source: "https://commons.wikimedia.org/wiki/File:Green_Sea_Turtle_%2837640310591%29.jpg"
+    artist: "Claire Fackler / NOAA"
+    us: true
+    resized: true
+    caption:
+      en: "Green sea turtle · One flipper rises above a Hawaiian coral reef."
+      ja: "ハワイのサンゴ礁の上で片方の前足を上げて泳ぐアオウミガメ。"
+      ru: "Зелёная морская черепаха поднимает ласт над коралловым рифом у Гавайских островов."
+      kk: "Гавай аралдарының маржан рифі үстінде бір жүзбеаяғын көтеріп жүзіп бара жатқан жасыл теңіз тасбақасы."
+  - key: coast
+    file: "NaPaliCoast.jpg"
+    source: "https://commons.wikimedia.org/wiki/File:NaPaliCoast.jpg"
+    artist: "Michael Oswald"
+    caption:
+      en: "Nā Pali Coast · The cliffs of Kauaʻi fade into sea mist."
+      ja: "カウアイ島のナ・パリ海岸。切り立った崖が海霧の中にかすんでいます。"
+      ru: "Побережье На-Пали. Скалы острова Кауаи исчезают в морской дымке."
+      kk: "На-Пали жағалауы. Кауаи аралының жартастары теңіз тұманына сіңіп барады."
+  - key: wrasse
+    file: "Anampses cuvieri.jpg"
+    source: "https://commons.wikimedia.org/wiki/File:Anampses_cuvieri.jpg"
+    artist: "Dr. Dwayne Meadows / NOAA, NMFS, OPR"
+    us: true
+    caption:
+      en: "Pearl wrasse · Blue spots form rows along this reef fish in the Northwestern Hawaiian Islands."
+      ja: "北西ハワイ諸島のサンゴ礁にすむベラの仲間。青い斑点が体の側面に並んでいます。"
+      ru: "Жемчужный губан у Северо-Западных Гавайских островов. Голубые точки на боках рыбы образуют ряды."
+      kk: "Солтүстік-Батыс Гавай аралдарындағы риф балығы. Денесінің бүйірінде көгілдір дақтар қатарласа орналасқан."

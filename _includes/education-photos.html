@@ -1,0 +1,27 @@
+{% assign photo_labels = site.data.education_photos.labels[page.lang] %}
+<section class="edu-photos" id="photographs" aria-labelledby="photo-heading">
+  <h2 id="photo-heading">{{ photo_labels.title }}</h2>
+  <p>{{ photo_labels.note }}</p>
+  <div class="edu-plates">
+    {% for shot in site.data.education_photos.photos %}
+      {% assign photo_url = '/images/education/gallery/' | append: shot.key | append: '.jpg' | relative_url %}
+      <figure>
+        <a href="{{ photo_url }}" class="edu-enlarge" aria-label="{{ shot.caption[page.lang] | escape }}">
+          <img loading="lazy" decoding="async" src="{{ photo_url }}" alt="{{ shot.caption[page.lang] | escape }}">
+          <span aria-hidden="true">⤢</span>
+        </a>
+        <figcaption>{{ shot.caption[page.lang] }}<small>{% include education-photo-credit.html photo=shot %}</small></figcaption>
+      </figure>
+    {% endfor %}
+  </div>
+  <dialog aria-label="{{ photo_labels.title }}">
+    <form method="dialog">
+      <button type="button" data-step="-1" aria-label="{{ photo_labels.prev }}">←</button>
+      <span></span>
+      <button type="button" data-step="1" aria-label="{{ photo_labels.next }}">→</button>
+      <button autofocus>{{ photo_labels.close }}</button>
+    </form>
+    <figure aria-live="polite"></figure>
+  </dialog>
+</section>
+<script defer src="{{ '/assets/js/education-photos.js' | relative_url }}"></script>

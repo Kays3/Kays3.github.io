@@ -15,6 +15,7 @@
       <a href="{{ trainer }}ccs/">{{ prep.ccs }}</a>
       <a href="{{ trainer }}review/">{{ prep.review }}</a>
       <a href="{{ trainer }}visual-lab/">{{ prep.lab }}</a>
+      <a href="#photographs">{{ site.data.education_photos.labels[page.lang].link }}</a>
       <a href="#roc">{{ prep.roc }}</a>
     </nav>
     <p class="prep-info"><a href="{{ item.links[1] }}">{{ prep.download }}</a> · {{ prep.install }}</p>
@@ -93,6 +94,7 @@
     <iframe class="lesson-simulator" src="{{ item.links[0] }}" title="{{ lesson.links[0] }}"></iframe>
   {% endif %}
   {% unless item.key == 'medicine' %}<details class="lesson-answer"><summary>{{ copy.check }}</summary><p>{{ lesson.answer }}</p></details>{% endunless %}
+  {% if item.key == "medicine" %}{% include education-photos.html %}{% endif %}
   <h2>{{ nav.more }}</h2>
   <ul>{% for url in item.links %}<li><a href="{{ url }}">{{ lesson.links[forloop.index0] }}</a></li>{% endfor %}</ul>
   <nav class="lesson-siblings" aria-label="{{ copy.gallery.lessons }}">

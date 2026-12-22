@@ -20,5 +20,5 @@
       {% endfor %}
     </div>
   {% endif %}
-  <p><a href="{{ education_prefix | append: '/education/' | relative_url }}">{{ education.browse }}</a> · <a href="https://kays3.github.io/step3-trainer-public/">{{ education.open }}</a> · <a href="https://github.com/Kays3/step3-trainer-public/releases/latest/download/Step3-Offline.zip">{{ education.download }}</a> · <a href="https://github.com/Kays3/step3-trainer-public/blob/main/CONTRIBUTING.md">{{ education.contribute }}</a></p>
+  <p><a href="{{ education_prefix | append: '/education/' | relative_url }}">{{ education.browse }}</a> · <a href="{{ education_prefix | append: '/education/#photographs' | relative_url }}">{{ site.data.education_photos.labels[education_lang].link }}</a> · <a href="https://kays3.github.io/step3-trainer-public/">{{ education.open }}</a> · <a href="https://github.com/Kays3/step3-trainer-public/releases/latest/download/Step3-Offline.zip">{{ education.download }}</a> · <a href="https://github.com/Kays3/step3-trainer-public/blob/main/CONTRIBUTING.md">{{ education.contribute }}</a></p>
 </section>

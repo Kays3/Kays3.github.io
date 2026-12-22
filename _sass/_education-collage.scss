@@ -252,3 +252,23 @@ html .guide-atlas {
     align-items: start;
   }
 }
+
+.edu-photos {
+  scroll-margin-top: 6rem;
+  margin: 2rem 0;
+  .edu-plates { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+  figure { display: block; margin: 0; width: 100%; min-width: 0; }
+  .edu-enlarge { display: block; position: relative; cursor: zoom-in; }
+  .edu-enlarge img { display: block; margin: 0; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: .7rem; }
+  .edu-enlarge span { position: absolute; right: .5rem; bottom: .5rem; background: #102737; color: white; border-radius: 50%; text-align: center; width: 2rem; line-height: 2rem; }
+  figcaption { margin: .55rem 0 0; font: inherit; font-size: .92rem; color: var(--kd-ink); line-height: 1.45; overflow-wrap: anywhere; }
+  small { display: block; margin-top: .35rem; color: var(--kd-muted); font-size: .8rem; }
+  small a { text-decoration: underline; }
+  dialog { background: var(--kd-surface); color: var(--kd-ink); width: min(94vw, 58rem); max-height: 92vh; margin: auto; padding: 0 1rem 1rem; border-radius: 1rem; border: 1px solid var(--kd-line); }
+  dialog::backdrop { background: rgba(6, 20, 32, .86); }
+  dialog form { position: sticky; top: 0; background: var(--kd-surface); display: flex; align-items: center; gap: .65rem; padding: .6rem 0; margin: 0; }
+  dialog button { color: inherit; background: transparent; border: 1px solid currentColor; border-radius: .5rem; min-width: 44px; min-height: 44px; padding: .35rem; cursor: pointer; }
+  dialog button:last-child { margin-left: auto; }
+  dialog img { display: block; width: auto; max-width: 100%; max-height: 62vh; margin: auto; object-fit: contain; }
+  @media (max-width: 700px) { .edu-plates { grid-template-columns: 1fr; } }
+}

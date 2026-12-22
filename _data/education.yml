@@ -31,7 +31,7 @@ resources:
       - https://github.com/Kays3/TE_Ocean_Acidification_Evidence#visual-tour
       - https://github.com/Kays3/TE_Ocean_Acidification_Evidence/blob/main/evidence/index.md
   - key: medicine
-    image: education/consultation.webp
+    image: education/gallery/thyroid.jpg
     links:
       - https://kays3.github.io/step3-trainer-public/
       - https://github.com/Kays3/step3-trainer-public/releases/latest/download/Step3-Offline.zip
@@ -43,7 +43,7 @@ resources:
       - https://github.com/Kays3/entacmea-research#reference-transcriptome-snapshot
       - https://github.com/Kays3/entacmea-research/tree/main/results/figures
   - key: kwaidan
-    image: education/kwaidan-heike-ghosts.webp
+    image: education/gallery/coast.jpg
     links:
       - https://kays3.github.io/kwaidan-benkyo/#d20261209
       - https://github.com/Kays3/kwaidan-benkyo

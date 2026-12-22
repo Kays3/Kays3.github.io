@@ -7,7 +7,7 @@
     {% when 'birds' %}{% assign art = 'education/okinawa-birds-watercolor.webp' %}
     {% when 'mammals' %}{% assign art = 'education/fox-and-cat.webp' %}
     {% when 'marine-life' %}{% assign art = 'education/reef-fish-print.webp' %}
-    {% else %}{% assign art = 'education/mountain-study.webp' %}
+    {% else %}{% assign art = 'education/gallery/turtle.jpg' %}
   {% endcase %}
 {% endif %}
 <header class="site-banner">
@@ -28,6 +28,11 @@
       </blockquote>
     {% elsif page.education_collage %}
       <p class="site-banner__description">{{ page.description }}</p>
+    {% endif %}
+    {% if page.lesson_key == 'kwaidan' or page.lesson_key == 'medicine' %}
+      {% assign photo_key = 'coast' %}{% if page.lesson_key == 'medicine' %}{% assign photo_key = 'thyroid' %}{% endif %}
+      {% assign banner_photo = site.data.education_photos.photos | where: 'key', photo_key | first %}
+      <p class="site-banner__credit">{% include education-photo-credit.html photo=banner_photo %}</p>
     {% endif %}
     {% if page.hero_credit %}{% include open-art.html key=page.hero_credit credit_only=true %}{% endif %}
   </div>
