@@ -28,6 +28,15 @@ redirect_from:
       <p class="reading-caption">MD, Nazarbayev University · PhD in Genetics, SOKENDAI<br>Postdoctoral research, Hokkaido University</p>
     </div>
   </section>
+<section id="news" class="reading-section home-news" aria-labelledby="news-title">
+  <h2 id="news-title">News</h2>
+  <article>
+    <p class="eyebrow"><time datetime="2026-12-28">28 December 2026</time> · Marine life</p>
+    <h3>New reading guide: jumping genes in fish</h3>
+    <p>Did pieces of DNA cross between lampreys and the fish they feed on? Follow the evidence through published papers, a step-by-step drawing and a linked video.</p>
+    <div class="reading-actions"><a href="{{ '/education/reading/jumping-genes/' | relative_url }}">Open the reading guide</a> <a href="{{ '/education/marine-life/' | relative_url }}">More on marine life</a></div>
+  </article>
+</section>
 {% include home-study.html %}
 
 <section class="reading-next reading-next--cats" aria-labelledby="conversation-title"><figure class="reading-portrait reading-cats"><div class="cat-animation"><img src="{{ site.baseurl }}/images/about-cats-golden-kamui.webp" alt="Golden Kamui-inspired collage of black cats, tabbies, a black-and-white cat, and a calico by the Okinawa sea" width="896" height="1120" loading="lazy">{% for cat in (1..5) %}<img class="cat-blink cat-blink--{{ cat }}" src="{{ site.baseurl }}/images/about-cats-blink.webp" alt="" aria-hidden="true" width="896" height="1120" decoding="async">{% endfor %}</div><figcaption><span>Critical inspiration for research work.</span><button class="cat-animation-toggle" type="button" aria-pressed="false" hidden>Pause animation</button></figcaption></figure><div><p class="eyebrow">Collaboration</p><h2 id="conversation-title">What question are you working on?</h2><p>Tell me what you want to understand and what evidence you have.</p></div><a class="about-button about-button--primary" href="/contact/">Get in touch →</a></section>

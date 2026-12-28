@@ -20,10 +20,39 @@ author_profile: false
 .reading-filter button { font: inherit; min-height: 2.65rem; padding: .35rem .8rem; margin: 0 .4rem .5rem 0; border: 1px solid var(--kd-ink); border-radius: .4rem; background: transparent; color: var(--kd-ink); cursor: pointer; }
 .reading-filter button[aria-pressed="true"] { background: var(--kd-ink); color: var(--kd-paper); }
 .reading-match { border-left: 4px solid var(--kd-ocean); padding-left: .6rem; background: var(--kd-surface); color: var(--kd-ink); scroll-margin-top: 6rem; }
+.gene-movement { display: block; max-width: 46rem; margin: 1rem 0 1.5rem; padding: 1rem; border: 1px solid var(--kd-line); border-radius: .5rem; background: var(--kd-surface); color: var(--kd-ink); }
+.gene-movement__panels { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem 1.5rem; }
+.gene-movement__title { margin: 0 0 .4rem; }
+.gene-movement svg { display: block; width: 100%; height: auto; }
+.gm-line { stroke: var(--kd-ink); stroke-width: 3; }
+.gm-gene { fill: var(--kd-ocean); }
+.gm-element { fill: var(--kd-coral); }
+.gm-stripes { stroke: var(--kd-surface); stroke-width: 3; }
+.gm-old, .gm-path { fill: none; stroke: var(--kd-coral); stroke-width: 2.5; stroke-dasharray: 6 5; }
+.gm-match { fill: none; stroke: var(--kd-ink); stroke-width: 2.5; opacity: 0; }
+.gm-label { fill: var(--kd-ink); font-size: 16px; }
+.gm-question { fill: var(--kd-ink); font-size: 24px; font-weight: 700; }
+.gm-mover { transform: translateX(110px); }
+.gene-movement[data-step="1"] .gm-mover { transform: none; }
+.gene-movement[data-step="1"] :is(.gm-old, .gm-path), .gene-movement:is([data-step="1"], [data-step="2"], [data-step="3"]) .gm-route { opacity: 0; }
+.gene-movement[data-step="3"] .gm-match { opacity: 1; }
+.gene-movement__controls { margin: .8rem 0; }
+.gene-movement button { font: inherit; min-height: 2.75rem; padding: .35rem .9rem; margin: 0 .4rem .4rem 0; border: 1px solid var(--kd-ink); border-radius: .4rem; background: transparent; color: var(--kd-ink); cursor: pointer; }
+.gene-movement__steps li { padding-left: .5rem; border-left: 4px solid transparent; }
+.gene-movement__steps li[aria-current] { border-left-color: var(--kd-ocean); background: var(--kd-paper); }
+.page__content .gene-movement figcaption { font-size: 1rem; line-height: 1.5; }
+@media (prefers-reduced-motion: no-preference) {
+.gene-movement[data-step="2"] .gm-mover { animation: gm-jump 2.4s ease-in-out; }
+.gene-movement[data-step="3"] .gm-match, .gene-movement[data-step="4"] .gm-route { animation: gm-appear 1.2s ease-out; }
+.gene-movement.is-paused * { animation-play-state: paused !important; }
+}
+@keyframes gm-jump { 0% { transform: translate(0, 0); } 50% { transform: translate(55px, -45px); } 100% { transform: translate(110px, 0); } }
+@keyframes gm-appear { from { opacity: 0; } to { opacity: 1; } }
+.reading-video { max-width: 34rem; margin: 1rem 0 1.5rem; }
 </style>
 
 <nav class="education-jumps" aria-label="Sections of this guide">
-<a href="#about">About</a> <a href="#conclusions">Conclusions</a> <a href="#reading-order">Reading order</a> <a href="#kuraku">Kuraku’s work</a> <a href="#related">Related work</a> <a href="#evidence">Weighing the evidence</a> <a href="#credits">Image credits</a>
+<a href="#about">About</a> <a href="#movement">Two kinds of movement</a> <a href="#conclusions">Conclusions</a> <a href="#reading-order">Reading order</a> <a href="#kuraku">Kuraku’s work</a> <a href="#related">Related work</a> <a href="#evidence">Weighing the evidence</a> <a href="#credits">Image and video credits</a>
 </nav>
 
 <div class="reading-filter" id="reading-filter" role="group" aria-labelledby="reading-filter-title" aria-describedby="reading-filter-note" hidden>
@@ -54,6 +83,14 @@ The labels in brackets show how much of each paper the AI assistant read for thi
 
 Read the original paper before relying on a specific claim, especially where the label is [PART] or [ABS].
 
+## Two kinds of movement {#movement}
+
+A transposable element can move within the genome that carries it. That is different from crossing into another species, which none of the studies in this guide watched happen in nature.
+
+{% include jumping-genes-movement.html %}
+
+To see real movement within a genome, visit NASA's page [Watching "Jumping Genes" in Action](https://astrobiology.nasa.gov/news/watching-jumping-genes-in-action/). Its 10-second silent clip shows living bacteria in a laboratory glowing as an element leaves its place. The page explains the clip in text. It does not show transfer between species.
+
 ## Main conclusions {#conclusions}
 
 1. **Kuraku's central paper on horizontal transfer is the 2012 lamprey and teleost study.** The searches found no other paper of his mainly about this topic. His later work on repeats is mostly about how genomes are organised.
@@ -78,6 +115,11 @@ Read the original paper before relying on a specific claim, especially where the
 ### Horizontal transfer
 
 <figure class="reading-figure"><img src="{{ '/images/education/jumping-genes/lamprey-attached.webp' | relative_url }}" width="784" height="349" alt="Drawing of a dark, eel-shaped lamprey attached by its mouth to the side of a much larger fish." loading="lazy" decoding="async"><figcaption>A lamprey attached to a ray-finned fish. The drawing illustrates close contact. It is not evidence that DNA was transferred. Drawing: LadyofHats, <a href="https://commons.wikimedia.org/wiki/File:Lamprey_attached.png">Wikimedia Commons</a>, cropped from <a href="https://commons.wikimedia.org/wiki/File:Lamprey_illustration_side.png">the original</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption></figure>
+
+<div class="reading-video">
+<p><strong>Watch a lamprey’s mouth and feeding habits explained.</strong> In this 2019 Voice of America report, U.S. Geological Survey biologist Scott Miehls describes how a sea lamprey attaches to a fish. The report is about controlling an invasive species, including killing and sterilising lampreys. It does not discuss DNA transfer.</p>
+<p><a href="https://www.voanews.com/a/episode_most-dangerous-fish-4100411/6106105.html">Watch at Voice of America</a> (6 min 29 s, starts by itself) · <a href="https://www.voanews.com/a/6168171.html">Read the transcript</a> · <a href="https://www.youtube.com/watch?v=XqTKZnR9448">Watch on YouTube</a> (automatic English captions)</p>
+</div>
 
 [Kuraku, Qiu & Meyer 2012](https://doi.org/10.1093/gbe/evs069) **[FULL]** · [free copy, CC BY 3.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC3516227/)
 
@@ -159,10 +201,13 @@ Read the original paper before relying on a specific claim, especially where the
 
 Stronger cases combine several checks. They compare the element's divergence with that of host genes, examine the surrounding sequence, find multiple copies in each genome and sample many species.
 
-## Image credits {#credits}
+## Image and video credits {#credits}
 
-All three images were converted to WebP for this page, at their original pixel size. The licences below apply to the images, not to the papers listed in this guide.
+All three photographs and artworks were converted to WebP for this page, at their original pixel size. The licences below apply to the images, not to the papers listed in this guide.
 
 - **Spotted corn kernels:** [photo by Damon Lisch](https://commons.wikimedia.org/wiki/File:PLoS_Mu_transposon_in_maize.jpg), from [Gross 2006](https://doi.org/10.1371/journal.pbio.0040353), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/). Changes: file format only.
 - **Attached lamprey:** [drawing by LadyofHats](https://commons.wikimedia.org/wiki/File:Lamprey_attached.png), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Changes: already cropped on Wikimedia Commons from [a larger labelled drawing](https://commons.wikimedia.org/wiki/File:Lamprey_illustration_side.png), then file format.
 - **Medaka:** [photo by NOZO](https://commons.wikimedia.org/wiki/File:Nihonmedaka.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Changes: colour adjusted on Wikimedia Commons by Togabi in 2019, then file format.
+- **Two kinds of movement:** drawn in code for this guide with Claude, an AI assistant. It uses no outside artwork.
+- **Lamprey video:** [A Most Dangerous Fish!](https://www.voanews.com/a/episode_most-dangerous-fish-4100411/6106105.html), Voice of America, reporter and camera Ailin Li, 22 November 2019. Linked only. This site does not host or embed a copy.
+- **Bacteria clip:** linked only. Video by T.E. Kuhlman, University of Illinois at Urbana-Champaign, shown by NASA with the journal's permission.
