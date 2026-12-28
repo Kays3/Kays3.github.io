@@ -8,7 +8,30 @@ author_profile: false
 
 <p class="page-intro">Transposable elements are stretches of DNA that can move or copy themselves within a genome. Sometimes they also appear to have crossed from one species to another. This guide follows that question through the work of Shigehiro Kuraku and related studies of fish and other vertebrates.</p>
 
-[Reading order](#reading-order) · [Kuraku's work](#kuraku) · [Related work](#related) · [Weighing the evidence](#evidence)
+<style>
+.reading-figure { display: block; max-width: 34rem; margin: 1rem 0 1.5rem; }
+.reading-figure img { width: 100%; height: auto; border-radius: .5rem; }
+.reading-figure--tall { max-width: 20rem; }
+.reading-filter { border: 1px solid var(--kd-line); border-radius: .5rem; padding: .8rem 1rem; margin: 1rem 0; }
+.reading-filter button { font: inherit; padding: .4rem .8rem; margin: .2rem .3rem .2rem 0; border: 1px solid currentColor; border-radius: .4rem; background: transparent; color: inherit; cursor: pointer; }
+.reading-filter button[aria-pressed="true"] { font-weight: 800; text-decoration: underline; box-shadow: inset 0 0 0 1px currentColor; }
+.reading-dim { opacity: .45; }
+</style>
+
+<nav class="education-jumps" aria-label="Sections of this guide">
+<a href="#about">About</a> <a href="#conclusions">Conclusions</a> <a href="#reading-order">Reading order</a> <a href="#kuraku">Kuraku’s work</a> <a href="#related">Related work</a> <a href="#evidence">Weighing the evidence</a> <a href="#credits">Image credits</a>
+</nav>
+
+<div class="reading-filter" id="reading-filter" role="group" aria-label="Highlight papers by how much was read" hidden>
+<button type="button" data-label="" aria-pressed="true">All papers</button>
+<button type="button" data-label="FULL" aria-pressed="false">Full text</button>
+<button type="button" data-label="PART" aria-pressed="false">Part</button>
+<button type="button" data-label="ABS" aria-pressed="false">Abstract only</button>
+<p id="reading-filter-status" role="status"></p>
+</div>
+<script defer src="{{ '/assets/js/reading-guide.js' | relative_url }}"></script>
+
+<figure class="reading-figure reading-figure--tall"><img src="{{ '/images/education/jumping-genes/maize-mutator.webp' | relative_url }}" width="650" height="793" alt="Corn kernels covered in many small coloured spots." loading="lazy" decoding="async"><figcaption>Heavy spotting on these corn kernels reveals activity of the Mutator transposon system. This is one example, not a general explanation of kernel patterns. Photo: Damon Lisch, from <a href="https://doi.org/10.1371/journal.pbio.0040353">Gross 2006, PLoS Biology</a>, <a href="https://commons.wikimedia.org/wiki/File:PLoS_Mu_transposon_in_maize.jpg">via Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>.</figcaption></figure>
 
 ## About this guide {#about}
 
@@ -45,6 +68,8 @@ Read the original paper before relying on a specific claim, especially where the
 
 ### Horizontal transfer
 
+<figure class="reading-figure"><img src="{{ '/images/education/jumping-genes/lamprey-attached.webp' | relative_url }}" width="784" height="349" alt="Drawing of a lamprey attached by its mouth to the side of a larger fish." loading="lazy" decoding="async"><figcaption>A lamprey attached to a ray-finned fish. The drawing illustrates close contact. It is not evidence that DNA was transferred. Drawing: LadyofHats, <a href="https://commons.wikimedia.org/wiki/File:Lamprey_attached.png">Wikimedia Commons</a>, cropped from <a href="https://commons.wikimedia.org/wiki/File:Lamprey_illustration_side.png">the original</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption></figure>
+
 [Kuraku, Qiu & Meyer 2012](https://doi.org/10.1093/gbe/evs069) **[FULL]**
 
 - **Observed:** The sea lamprey genome assembly contained thousands of similar copies of one Tc1 element, about 0.7% of the assembly. The element was also detected in two northern lampreys and some teleosts. It was not detected in hagfishes, southern lampreys, cartilaginous fishes, sturgeon or gar.
@@ -66,6 +91,8 @@ Read the original paper before relying on a specific claim, especially where the
 - [Kuraku 2026, Hox review](https://doi.org/10.2108/zs250058) **[ABS]**: Hox clusters are described as poor in repeats and constant in size, with rare exceptions. Fewer insertions and stronger selection against insertions could produce the same pattern.
 
 ### Two co-authored teleost papers
+
+<figure class="reading-figure"><img src="{{ '/images/education/jumping-genes/medaka.webp' | relative_url }}" width="800" height="532" alt="A small, slender, pale medaka fish." loading="lazy" decoding="async"><figcaption>Medaka, <em>Oryzias latipes</em>, the species in the Teratorn studies. The photo shows the species, not evidence of transfer. Photo: NOZO, <a href="https://commons.wikimedia.org/wiki/File:Nihonmedaka.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Colour adjusted by Togabi in 2019.</figcaption></figure>
 
 - [Suzuki et al. 2026](https://doi.org/10.1101/gr.281813.125) **[PART]**: New medaka assemblies resolved 121 copies of the giant element Teratorn. Most copies follow the history of the strains, which supports ordinary inheritance. Occasional horizontal transfer is only suggested, for one subtype.
 - [Kabir et al. 2022](https://doi.org/10.1073/pnas.2121469119) **[PART]**: A sex-linked group of genes moved repeatedly in *Takifugu* pufferfish and is flanked by transposable elements. The authors favour recombination between repeats as the explanation. This is movement within genomes, **not horizontal transfer**.
@@ -122,3 +149,7 @@ Read the original paper before relying on a specific claim, especially where the
 **Other explanations to rule out:** contamination, repeated loss, unusually slow evolution, mixed-up element subfamilies, unsampled intermediate hosts, and uneven genome assembly or annotation.
 
 Stronger cases combine several checks. They compare the element's divergence with that of host genes, examine the surrounding sequence, find multiple copies in each genome and sample many species.
+
+## Image credits {#credits}
+
+The images were converted to WebP for this page and are otherwise unchanged from the linked files. Each caption gives the creator, source and licence. The licences apply to the images, not to the papers listed here.
