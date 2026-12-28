@@ -12,6 +12,7 @@ author_profile: false
 .reading-figure { display: block; max-width: 34rem; margin: 1rem 0 1.5rem; }
 .reading-figure img { width: 100%; height: auto; border-radius: .5rem; }
 .reading-figure--tall { max-width: 20rem; }
+.page__content .reading-figure figcaption { font-size: 1rem; line-height: 1.5; }
 .reading-filter { border: 1px solid var(--kd-line); border-radius: .5rem; padding: .8rem 1rem; margin: 1rem 0; }
 .reading-filter p { margin: 0 0 .6rem; }
 .reading-filter button { font: inherit; min-height: 2.65rem; padding: .35rem .8rem; margin: 0 .4rem .5rem 0; border: 1px solid var(--kd-ink); border-radius: .4rem; background: transparent; color: var(--kd-ink); cursor: pointer; }
