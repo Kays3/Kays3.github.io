@@ -41,7 +41,7 @@ layout: compress
     {% if page.url contains '/education/' %}
       {% if language_code == 'en' %}{% assign edu_home = '/education/' %}{% else %}{% assign edu_home = '/' | append: language_code | append: '/education/' %}{% endif %}
       {% unless page.url == edu_home %}
-        <p class="education-return"><a class="education-start" href="{{ edu_home | relative_url }}">← {{ site.data.education[language_code].browse.home }}</a></p>
+        <p class="education-return"><a class="education-start" href="{{ page.return_url | default: edu_home | relative_url }}">← {{ page.return_label | default: site.data.education[language_code].browse.home }}</a></p>
       {% endunless %}
     </main>
     {% endif %}

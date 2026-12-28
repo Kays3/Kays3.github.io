@@ -8,8 +8,10 @@ topic: marine-life
 education_collage: true
 ---
 
+<h2 id="jumping-genes">Jumping genes in fish</h2>
+
+<p>Did pieces of DNA cross between lampreys and the fish they feed on? Follow the evidence, and see what it leaves open.</p>
+
+<p><a class="education-start" href="{{ '/education/reading/jumping-genes/' | relative_url }}">Open the reading guide →</a></p>
+
 {% include education-resources.html %}
-
-<h2 id="reading">Further reading</h2>
-
-<p><a href="{{ '/education/reading/jumping-genes/' | relative_url }}">Jumping genes in fish: a reading guide</a>. Papers on transposable elements in fish and other vertebrates, with notes on evidence and limitations.</p>

@@ -3,6 +3,8 @@ lang: en
 title: "Jumping genes in fish: a reading guide"
 description: "A guided reading list on transposable elements in fish and other vertebrates, from Shigehiro Kuraku's lamprey study to genome-wide surveys of horizontal transfer."
 permalink: /education/reading/jumping-genes/
+return_url: /education/marine-life/
+return_label: "Back to Marine life"
 author_profile: false
 ---
 
