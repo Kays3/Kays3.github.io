@@ -13,35 +13,41 @@ author_profile: false
 .reading-figure img { width: 100%; height: auto; border-radius: .5rem; }
 .reading-figure--tall { max-width: 20rem; }
 .reading-filter { border: 1px solid var(--kd-line); border-radius: .5rem; padding: .8rem 1rem; margin: 1rem 0; }
-.reading-filter button { font: inherit; padding: .4rem .8rem; margin: .2rem .3rem .2rem 0; border: 1px solid currentColor; border-radius: .4rem; background: transparent; color: inherit; cursor: pointer; }
-.reading-filter button[aria-pressed="true"] { font-weight: 800; text-decoration: underline; box-shadow: inset 0 0 0 1px currentColor; }
-.reading-dim { opacity: .45; }
+.reading-filter p { margin: 0 0 .6rem; }
+.reading-filter button { font: inherit; min-height: 2.65rem; padding: .35rem .8rem; margin: 0 .4rem .5rem 0; border: 1px solid var(--kd-ink); border-radius: .4rem; background: transparent; color: var(--kd-ink); cursor: pointer; }
+.reading-filter button[aria-pressed="true"] { background: var(--kd-ink); color: var(--kd-paper); }
+.reading-match { border-left: 4px solid var(--kd-ocean); padding-left: .6rem; background: var(--kd-surface); color: var(--kd-ink); scroll-margin-top: 6rem; }
 </style>
 
 <nav class="education-jumps" aria-label="Sections of this guide">
 <a href="#about">About</a> <a href="#conclusions">Conclusions</a> <a href="#reading-order">Reading order</a> <a href="#kuraku">Kuraku’s work</a> <a href="#related">Related work</a> <a href="#evidence">Weighing the evidence</a> <a href="#credits">Image credits</a>
 </nav>
 
-<div class="reading-filter" id="reading-filter" role="group" aria-label="Highlight papers by how much was read" hidden>
-<button type="button" data-label="" aria-pressed="true">All papers</button>
-<button type="button" data-label="FULL" aria-pressed="false">Full text</button>
-<button type="button" data-label="PART" aria-pressed="false">Part</button>
-<button type="button" data-label="ABS" aria-pressed="false">Abstract only</button>
+<div class="reading-filter" id="reading-filter" role="group" aria-labelledby="reading-filter-title" aria-describedby="reading-filter-note" hidden>
+<p id="reading-filter-title"><strong>How much did the AI assistant read?</strong></p>
+<p id="reading-filter-note">Mark papers by how much was read for this guide. This is not about access: look for “free copy” links to find papers anyone can open.</p>
+<button type="button" data-label="" aria-pressed="true">No marking</button>
+<button type="button" data-label="FULL" aria-pressed="false">Assistant read main text</button>
+<button type="button" data-label="PART" aria-pressed="false">Assistant read part</button>
+<button type="button" data-label="ABS" aria-pressed="false">Assistant read abstract only</button>
 <p id="reading-filter-status" role="status"></p>
+<button type="button" id="reading-filter-next" hidden>Go to next marked paper</button>
 </div>
 <script defer src="{{ '/assets/js/reading-guide.js' | relative_url }}"></script>
 
-<figure class="reading-figure reading-figure--tall"><img src="{{ '/images/education/jumping-genes/maize-mutator.webp' | relative_url }}" width="650" height="793" alt="Corn kernels covered in many small coloured spots." loading="lazy" decoding="async"><figcaption>Heavy spotting on these corn kernels reveals activity of the Mutator transposon system. This is one example, not a general explanation of kernel patterns. Photo: Damon Lisch, from <a href="https://doi.org/10.1371/journal.pbio.0040353">Gross 2006, PLoS Biology</a>, <a href="https://commons.wikimedia.org/wiki/File:PLoS_Mu_transposon_in_maize.jpg">via Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>.</figcaption></figure>
+<figure class="reading-figure reading-figure--tall"><img src="{{ '/images/education/jumping-genes/maize-mutator.webp' | relative_url }}" width="650" height="793" alt="Close-up of an ear of corn. Some kernels are plain yellow and others are densely speckled with reddish brown." loading="lazy" decoding="async"><figcaption>Heavy spotting on some of these corn kernels reveals activity of the Mutator transposon system. This is one example, not a general explanation of kernel patterns. Photo: Damon Lisch, from <a href="https://doi.org/10.1371/journal.pbio.0040353">Gross 2006, PLoS Biology</a>, <a href="https://commons.wikimedia.org/wiki/File:PLoS_Mu_transposon_in_maize.jpg">via Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/2.5/">CC BY 2.5</a>.</figcaption></figure>
 
 ## About this guide {#about}
 
 This is a selective review, not a systematic one. It was prepared on 28 December 2026 with Claude, an AI assistant, from PubMed, web and Crossref searches. Papers are grouped by shared ideas, which does not imply that their authors worked together. Every DOI was matched to a Crossref record.
 
-The labels show how much of each paper was read by the assistant for this guide:
+The labels in brackets show how much of each paper the AI assistant read for this guide. They do not say whether a paper is free to read:
 
 - **[FULL]**: the main text, but not the supplements.
 - **[PART]**: selected sections of the full text.
 - **[ABS]**: the abstract only.
+
+**Free copy** links lead to a full version at PubMed Central that anyone can read, checked on 28 December 2026. A Creative Commons (CC) licence is named where one was confirmed. Without a named licence, assume that you can read the paper but not reuse it. A missing link means only that no free copy was confirmed.
 
 Read the original paper before relying on a specific claim, especially where the label is [PART] or [ABS].
 
@@ -68,9 +74,9 @@ Read the original paper before relying on a specific claim, especially where the
 
 ### Horizontal transfer
 
-<figure class="reading-figure"><img src="{{ '/images/education/jumping-genes/lamprey-attached.webp' | relative_url }}" width="784" height="349" alt="Drawing of a lamprey attached by its mouth to the side of a larger fish." loading="lazy" decoding="async"><figcaption>A lamprey attached to a ray-finned fish. The drawing illustrates close contact. It is not evidence that DNA was transferred. Drawing: LadyofHats, <a href="https://commons.wikimedia.org/wiki/File:Lamprey_attached.png">Wikimedia Commons</a>, cropped from <a href="https://commons.wikimedia.org/wiki/File:Lamprey_illustration_side.png">the original</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption></figure>
+<figure class="reading-figure"><img src="{{ '/images/education/jumping-genes/lamprey-attached.webp' | relative_url }}" width="784" height="349" alt="Drawing of a dark, eel-shaped lamprey attached by its mouth to the side of a much larger fish." loading="lazy" decoding="async"><figcaption>A lamprey attached to a ray-finned fish. The drawing illustrates close contact. It is not evidence that DNA was transferred. Drawing: LadyofHats, <a href="https://commons.wikimedia.org/wiki/File:Lamprey_attached.png">Wikimedia Commons</a>, cropped from <a href="https://commons.wikimedia.org/wiki/File:Lamprey_illustration_side.png">the original</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>.</figcaption></figure>
 
-[Kuraku, Qiu & Meyer 2012](https://doi.org/10.1093/gbe/evs069) **[FULL]**
+[Kuraku, Qiu & Meyer 2012](https://doi.org/10.1093/gbe/evs069) **[FULL]** · [free copy, CC BY 3.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC3516227/)
 
 - **Observed:** The sea lamprey genome assembly contained thousands of similar copies of one Tc1 element, about 0.7% of the assembly. The element was also detected in two northern lampreys and some teleosts. It was not detected in hagfishes, southern lampreys, cartilaginous fishes, sturgeon or gar.
 - **Inferred:** High similarity, a patchy distribution and conflict with the expected family tree point to repeated transfer. Nearly all surveyed fishes that lampreys feed on carried the element. Walleye was the exception.
@@ -83,58 +89,58 @@ Read the original paper before relying on a specific claim, especially where the
 
 ### Repeats and genome organisation
 
-- [Ishijima et al. 2017](https://doi.org/10.1093/dnares/dsw053) **[FULL]**: Laboratory mapping placed a repeat on nearly all Arctic lamprey chromosomes. Its location was observed directly. Its origin and spread are inferred.
-- [Smith et al. 2013](https://doi.org/10.1038/ng.2568) **[PART]**: The sea lamprey genome paper, with Kuraku as a co-author, put repeats at 34.7% of the assembly. The authors consider this a likely underestimate.
+- [Ishijima et al. 2017](https://doi.org/10.1093/dnares/dsw053) **[FULL]** · [free copy, CC BY-NC 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC5381345/): Laboratory mapping placed a repeat on nearly all Arctic lamprey chromosomes. Its location was observed directly. Its origin and spread are inferred.
+- [Smith et al. 2013](https://doi.org/10.1038/ng.2568) **[PART]** · [free copy](https://pmc.ncbi.nlm.nih.gov/articles/PMC3709584/): The sea lamprey genome paper, with Kuraku as a co-author, put repeats at 34.7% of the assembly. The authors consider this a likely underestimate.
 - [Hara et al. 2018](https://doi.org/10.1038/s41559-018-0673-5) **[ABS]**: Shark genomes are large, at 3.8–6.7 billion bases, and the study recovered Hox C genes.
-- [Yamaguchi et al. 2023](https://doi.org/10.1101/gr.276840.122) **[PART]**: In the zebra shark, longer chromosomes carry more interspersed repeats and fewer simple tandem repeats. Repeats have heavily invaded the Hox C cluster, yet most of its genes are still transcribed.
-- [Kuraku et al. 2026](https://doi.org/10.1101/gr.281149.125) **[ABS]**; [preprint](https://doi.org/10.1101/2025.06.08.657570) **[PART]**, read partly through automated summaries: Repeats accumulate in the elongated regions of larger shark, skate and ray genomes. The preprint reports repeat coverage of 61.2% in red stingray and 63.9% in whitebelly skate. This association does not show that the elements caused the genomes to grow.
+- [Yamaguchi et al. 2023](https://doi.org/10.1101/gr.276840.122) **[PART]** · [free copy, CC BY-NC 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC10620051/): In the zebra shark, longer chromosomes carry more interspersed repeats and fewer simple tandem repeats. Repeats have heavily invaded the Hox C cluster, yet most of its genes are still transcribed.
+- [Kuraku et al. 2026](https://doi.org/10.1101/gr.281149.125) **[ABS]**; [preprint](https://doi.org/10.1101/2025.06.08.657570) **[PART]**, free to read on bioRxiv. The assistant read the preprint partly through automated summaries. Repeats accumulate in the elongated regions of larger shark, skate and ray genomes. The preprint reports repeat coverage of 61.2% in red stingray and 63.9% in whitebelly skate. This association does not show that the elements caused the genomes to grow.
 - [Kuraku 2026, Hox review](https://doi.org/10.2108/zs250058) **[ABS]**: Hox clusters are described as poor in repeats and constant in size, with rare exceptions. Fewer insertions and stronger selection against insertions could produce the same pattern.
 
 ### Two co-authored teleost papers
 
-<figure class="reading-figure"><img src="{{ '/images/education/jumping-genes/medaka.webp' | relative_url }}" width="800" height="532" alt="A small, slender, pale medaka fish." loading="lazy" decoding="async"><figcaption>Medaka, <em>Oryzias latipes</em>, the species in the Teratorn studies. The photo shows the species, not evidence of transfer. Photo: NOZO, <a href="https://commons.wikimedia.org/wiki/File:Nihonmedaka.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Colour adjusted by Togabi in 2019.</figcaption></figure>
+<figure class="reading-figure"><img src="{{ '/images/education/jumping-genes/medaka.webp' | relative_url }}" width="800" height="532" alt="A small, slender golden fish with a large eye, swimming in front of blurred green plants." loading="lazy" decoding="async"><figcaption>Medaka, <em>Oryzias latipes</em>, the species in the Teratorn studies. The photo shows the species, not evidence of transfer. Photo: NOZO, <a href="https://commons.wikimedia.org/wiki/File:Nihonmedaka.jpg">Wikimedia Commons</a>, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>. Colour adjusted by Togabi in 2019.</figcaption></figure>
 
-- [Suzuki et al. 2026](https://doi.org/10.1101/gr.281813.125) **[PART]**: New medaka assemblies resolved 121 copies of the giant element Teratorn. Most copies follow the history of the strains, which supports ordinary inheritance. Occasional horizontal transfer is only suggested, for one subtype.
-- [Kabir et al. 2022](https://doi.org/10.1073/pnas.2121469119) **[PART]**: A sex-linked group of genes moved repeatedly in *Takifugu* pufferfish and is flanked by transposable elements. The authors favour recombination between repeats as the explanation. This is movement within genomes, **not horizontal transfer**.
+- [Suzuki et al. 2026](https://doi.org/10.1101/gr.281813.125) **[PART]** · [free copy, CC BY-NC 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC13431155/): New medaka assemblies resolved 121 copies of the giant element Teratorn. Most copies follow the history of the strains, which supports ordinary inheritance. Occasional horizontal transfer is only suggested, for one subtype.
+- [Kabir et al. 2022](https://doi.org/10.1073/pnas.2121469119) **[PART]** · [free copy, CC BY-NC-ND 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC9191631/): A sex-linked group of genes moved repeatedly in *Takifugu* pufferfish and is flanked by transposable elements. The authors favour recombination between repeats as the explanation. This is movement within genomes, **not horizontal transfer**.
 
 ## Related work {#related}
 
 ### Fish Tc1 elements before 2012
 
 - [Ivics et al. 1997](https://doi.org/10.1016/s0092-8674(00)80436-5) **[ABS]**: An element reconstructed from inactive salmon-family copies, *Sleeping Beauty*, could move in cultured fish and mammalian cells. This shows capability in cells, not transfer in nature.
-- [de Boer et al. 2007](https://doi.org/10.1186/1471-2164-8-422) **[PART]**: Salmonid genomes show bursts of transposon activity. Similar sequences occur in lamprey, frogs and the parasite *Schistosoma*. This is a direct precursor to Kuraku 2012.
+- [de Boer et al. 2007](https://doi.org/10.1186/1471-2164-8-422) **[PART]** · [free copy, CC BY 2.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC2198921/): Salmonid genomes show bursts of transposon activity. Similar sequences occur in lamprey, frogs and the parasite *Schistosoma*. This is a direct precursor to Kuraku 2012.
 - [Pocwierz-Kotus et al. 2007](https://doi.org/10.1016/j.gene.2006.10.020) **[ABS]**: Wider sampling weakened an earlier claim of transfer between fish and frogs. It also found one stronger candidate among perciform fishes.
 
 ### Scale and ecology
 
-- [Gilbert et al. 2010](https://doi.org/10.1038/nature08939) **[FULL]**: A blood-feeding bug and several tetrapods share four transposon families. The study includes contamination controls, but the evidence for a parasite route is circumstantial.
-- [Zhang et al. 2020](https://doi.org/10.1038/s41467-020-15149-4) **[FULL]**: At least 975 transfers were inferred across 307 vertebrate genomes, about 94% involving ray-finned fishes. The method excludes species that diverged within the last 120 million years, so it cannot address recent transfer between close relatives.
-- [Muller et al. 2025](https://doi.org/10.1101/gr.280432.125) **[FULL]**: At least 6,043 transfers were inferred across 247 animals. The study also found an excess in ray-finned fishes, but no general aquatic effect. Relatedness was a strong predictor and habitat similarity a weaker one.
-- [Hassan et al. 2024](https://doi.org/10.1186/s13100-024-00318-9) **[FULL]**: Turtles, fishes and a frog share one hAT transposon. The donor and direction are unknown, and the proposed role of aquatic parasites is speculative.
-- [Kambayashi et al. 2022](https://doi.org/10.1093/molbev/msac052) **[PART]**: At least 54 transfers of the element BovB from snakes to frogs were inferred, concentrated in Madagascar. Parasites carried BovB, but direct transfer remains possible.
-- [Ivancevic et al. 2018](https://doi.org/10.1186/s13059-018-1456-7) **[PART]**: This study extends the question to retrotransposons. Its candidate L1 transfers between phyla all involve marine organisms.
+- [Gilbert et al. 2010](https://doi.org/10.1038/nature08939) **[FULL]** · [free copy](https://pmc.ncbi.nlm.nih.gov/articles/PMC3004126/): A blood-feeding bug and several tetrapods share four transposon families. The study includes contamination controls, but the evidence for a parasite route is circumstantial.
+- [Zhang et al. 2020](https://doi.org/10.1038/s41467-020-15149-4) **[FULL]** · [free copy, CC BY 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC7070016/): At least 975 transfers were inferred across 307 vertebrate genomes, about 94% involving ray-finned fishes. The method excludes species that diverged within the last 120 million years, so it cannot address recent transfer between close relatives.
+- [Muller et al. 2025](https://doi.org/10.1101/gr.280432.125) **[FULL]** · [free copy, CC BY-NC 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC12400950/): At least 6,043 transfers were inferred across 247 animals. The study also found an excess in ray-finned fishes, but no general aquatic effect. Relatedness was a strong predictor and habitat similarity a weaker one.
+- [Hassan et al. 2024](https://doi.org/10.1186/s13100-024-00318-9) **[FULL]** · [free copy, CC BY 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC11008031/): Turtles, fishes and a frog share one hAT transposon. The donor and direction are unknown, and the proposed role of aquatic parasites is speculative.
+- [Kambayashi et al. 2022](https://doi.org/10.1093/molbev/msac052) **[PART]** · [free copy, CC BY 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC9007160/): At least 54 transfers of the element BovB from snakes to frogs were inferred, concentrated in Madagascar. Parasites carried BovB, but direct transfer remains possible.
+- [Ivancevic et al. 2018](https://doi.org/10.1186/s13059-018-1456-7) **[PART]** · [free copy, CC BY 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC6036668/): This study extends the question to retrotransposons. Its candidate L1 transfers between phyla all involve marine organisms.
 
 ### Active elements and a possible viral vehicle
 
 - [Koga et al. 2000](https://doi.org/10.1093/genetics/155.1.273) **[ABS]**: The element *Tol2* occurs in 2 of 10 *Oryzias* species, with very little variation. This suggests that it arrived recently.
-- [Kawakami et al. 2000](https://doi.org/10.1073/pnas.97.21.11403) **[ABS]**: Experiments directly showed *Tol2* moving in the zebrafish germ line.
-- [Inoue et al. 2017](https://doi.org/10.1038/s41467-017-00527-2) **[PART]**: Teratorn combines a transposon with a herpesvirus genome. Cell experiments supported its ability to move, and differences between medaka stocks suggest movement in living fish. The authors did **not** detect viral proteins, so spread by virus particles remains a hypothesis.
-- [Inoue et al. 2018](https://doi.org/10.1186/s40851-018-0089-8) **[PART]**: Elements resembling Teratorn occur across teleosts.
+- [Kawakami et al. 2000](https://doi.org/10.1073/pnas.97.21.11403) **[ABS]** · [free copy](https://pmc.ncbi.nlm.nih.gov/articles/PMC17212/): Experiments directly showed *Tol2* moving in the zebrafish germ line.
+- [Inoue et al. 2017](https://doi.org/10.1038/s41467-017-00527-2) **[PART]** · [free copy, CC BY 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC5601938/): Teratorn combines a transposon with a herpesvirus genome. Cell experiments supported its ability to move, and differences between medaka stocks suggest movement in living fish. The authors did **not** detect viral proteins, so spread by virus particles remains a hypothesis.
+- [Inoue et al. 2018](https://doi.org/10.1186/s40851-018-0089-8) **[PART]** · [free copy, CC BY 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC5822658/): Elements resembling Teratorn occur across teleosts.
 
 ### Transfer of a host gene
 
-- [Graham et al. 2008](https://doi.org/10.1371/journal.pone.0002616) **[ABS]**: Lateral transfer is proposed to explain nearly identical antifreeze genes in herring, smelt and sea raven.
+- [Graham et al. 2008](https://doi.org/10.1371/journal.pone.0002616) **[ABS]** · [free copy, CC BY 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC2440524/): Lateral transfer is proposed to explain nearly identical antifreeze genes in herring, smelt and sea raven.
 - [Graham & Davies 2021](https://doi.org/10.1016/j.tig.2021.02.006) **[ABS]**: The authors argue that the gene passed from herring to smelt. Accompanying transposable elements and disrupted gene order support that direction.
 
 ### Reviews and background
 
-- [Schaack et al. 2010](https://doi.org/10.1016/j.tree.2010.06.001) **[ABS]**: how horizontal transfer is detected.
+- [Schaack et al. 2010](https://doi.org/10.1016/j.tree.2010.06.001) **[ABS]** · [free copy](https://pmc.ncbi.nlm.nih.gov/articles/PMC2940939/): how horizontal transfer is detected.
 - [Peccoud et al. 2018](https://doi.org/10.1002/bies.201700177) **[ABS]**: biases in large-scale surveys.
-- [Gilbert & Feschotte 2018](https://doi.org/10.1016/j.gde.2018.02.007) **[ABS]**: consequences of transfer, and viruses as possible vectors.
-- [Wells & Feschotte 2020](https://doi.org/10.1146/annurev-genet-040620-022145) **[ABS]**: the general biology of transposable elements.
-- [Sotero-Caio et al. 2017](https://doi.org/10.1093/gbe/evw264) **[ABS]**: diversity in vertebrates, and pitfalls in annotation.
-- [Chalopin et al. 2015](https://doi.org/10.1093/gbe/evv005) **[PART]**: a comparison of 23 vertebrate genomes. Transposable elements made up 6% of the genome in the pufferfish *Tetraodon* and 55% in zebrafish.
-- [Gao et al. 2016](https://doi.org/10.1186/s13100-016-0059-7) **[ABS]**: transposable elements and genome size in four teleosts.
+- [Gilbert & Feschotte 2018](https://doi.org/10.1016/j.gde.2018.02.007) **[ABS]** · [free copy](https://pmc.ncbi.nlm.nih.gov/articles/PMC6069605/): consequences of transfer, and viruses as possible vectors.
+- [Wells & Feschotte 2020](https://doi.org/10.1146/annurev-genet-040620-022145) **[ABS]** · [free copy](https://pmc.ncbi.nlm.nih.gov/articles/PMC8293684/): the general biology of transposable elements.
+- [Sotero-Caio et al. 2017](https://doi.org/10.1093/gbe/evw264) **[ABS]** · [free copy, CC BY-NC 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC5381603/): diversity in vertebrates, and pitfalls in annotation.
+- [Chalopin et al. 2015](https://doi.org/10.1093/gbe/evv005) **[PART]** · [free copy, CC BY-NC 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC4350176/): a comparison of 23 vertebrate genomes. Transposable elements made up 6% of the genome in the pufferfish *Tetraodon* and 55% in zebrafish.
+- [Gao et al. 2016](https://doi.org/10.1186/s13100-016-0059-7) **[ABS]** · [free copy, CC BY 4.0](https://pmc.ncbi.nlm.nih.gov/articles/PMC4746887/): transposable elements and genome size in four teleosts.
 
 ## Weighing the evidence {#evidence}
 
@@ -152,4 +158,8 @@ Stronger cases combine several checks. They compare the element's divergence wit
 
 ## Image credits {#credits}
 
-The images were converted to WebP for this page and are otherwise unchanged from the linked files. Each caption gives the creator, source and licence. The licences apply to the images, not to the papers listed here.
+All three images were converted to WebP for this page, at their original pixel size. The licences below apply to the images, not to the papers listed in this guide.
+
+- **Spotted corn kernels:** [photo by Damon Lisch](https://commons.wikimedia.org/wiki/File:PLoS_Mu_transposon_in_maize.jpg), from [Gross 2006](https://doi.org/10.1371/journal.pbio.0040353), [CC BY 2.5](https://creativecommons.org/licenses/by/2.5/). Changes: file format only.
+- **Attached lamprey:** [drawing by LadyofHats](https://commons.wikimedia.org/wiki/File:Lamprey_attached.png), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Changes: already cropped on Wikimedia Commons from [a larger labelled drawing](https://commons.wikimedia.org/wiki/File:Lamprey_illustration_side.png), then file format.
+- **Medaka:** [photo by NOZO](https://commons.wikimedia.org/wiki/File:Nihonmedaka.jpg), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Changes: colour adjusted on Wikimedia Commons by Togabi in 2019, then file format.

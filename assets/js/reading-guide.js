@@ -1,23 +1,31 @@
-// Filters the reading list by how much of each paper was read. Without JavaScript the full list stays visible.
+// Marks papers by how much the AI assistant read. Nothing is hidden, and without JavaScript the plain list remains.
 (function () {
   var box = document.getElementById('reading-filter');
   if (!box) { return; }
-  var items = Array.prototype.filter.call(document.querySelectorAll('.page__content li, .page__content p'), function (el) {
-    return el.querySelector(':scope > a[href^="https://doi.org/"]') && el.querySelector(':scope > strong');
-  });
-  var buttons = box.querySelectorAll('button');
   var status = document.getElementById('reading-filter-status');
+  var next = document.getElementById('reading-filter-next');
+  var buttons = Array.prototype.slice.call(box.querySelectorAll('button[data-label]'));
+  var items = Array.prototype.filter.call(document.querySelectorAll('.page__content li, .page__content p'), function (el) {
+    return el.querySelector(':scope > a[href^="https://doi.org/"]') && /\[(FULL|PART|ABS)\]/.test(el.textContent);
+  });
+  var marked = [], position = -1;
+
   function apply(button) {
-    var tag = button.getAttribute('data-label'), shown = 0;
-    items.forEach(function (el) {
-      var match = !tag || el.textContent.indexOf('[' + tag + ']') !== -1;
-      el.classList.toggle('reading-dim', !match);
-      if (match) { shown += 1; }
-    });
-    Array.prototype.forEach.call(buttons, function (b) { b.setAttribute('aria-pressed', b === button ? 'true' : 'false'); });
-    status.textContent = tag ? shown + ' of ' + items.length + ' entries highlighted. The others are faded, not removed.' : 'All ' + items.length + ' entries shown.';
+    var tag = button.getAttribute('data-label');
+    marked = tag ? items.filter(function (el) { return el.textContent.indexOf('[' + tag + ']') !== -1; }) : [];
+    position = -1;
+    items.forEach(function (el) { el.classList.toggle('reading-match', marked.indexOf(el) !== -1); });
+    buttons.forEach(function (b) { b.setAttribute('aria-pressed', b === button ? 'true' : 'false'); });
+    next.hidden = !marked.length;
+    status.textContent = tag ? marked.length + ' of ' + items.length + ' entries marked with a coloured bar.' : items.length + ' entries, none marked.';
   }
-  Array.prototype.forEach.call(buttons, function (b) { b.addEventListener('click', function () { apply(b); }); });
+
+  buttons.forEach(function (b) { b.addEventListener('click', function () { apply(b); }); });
+  next.addEventListener('click', function () {
+    position = (position + 1) % marked.length;
+    marked[position].scrollIntoView({ block: 'center' });
+    marked[position].querySelector('a').focus({ preventScroll: true });
+  });
   box.hidden = false;
   apply(buttons[0]);
 })();
