@@ -1,0 +1,124 @@
+---
+lang: en
+title: "Jumping genes in fish: a reading guide"
+description: "A guided reading list on transposable elements in fish and other vertebrates, from Shigehiro Kuraku's lamprey study to genome-wide surveys of horizontal transfer."
+permalink: /education/reading/jumping-genes/
+author_profile: false
+---
+
+<p class="page-intro">Transposable elements are stretches of DNA that can move or copy themselves within a genome. Sometimes they also appear to have crossed from one species to another. This guide follows that question through the work of Shigehiro Kuraku and related studies of fish and other vertebrates.</p>
+
+[Reading order](#reading-order) · [Kuraku's work](#kuraku) · [Related work](#related) · [Weighing the evidence](#evidence)
+
+## About this guide {#about}
+
+This is a selective review, not a systematic one. It was prepared on 28 December 2026 with Claude, an AI assistant, from PubMed, web and Crossref searches. Papers are grouped by shared ideas, which does not imply that their authors worked together. Every DOI was matched to a Crossref record.
+
+The labels show how much of each paper was read by the assistant for this guide:
+
+- **[FULL]**: the main text, but not the supplements.
+- **[PART]**: selected sections of the full text.
+- **[ABS]**: the abstract only.
+
+Read the original paper before relying on a specific claim, especially where the label is [PART] or [ABS].
+
+## Main conclusions {#conclusions}
+
+1. **Kuraku's central paper on horizontal transfer is the 2012 lamprey and teleost study.** The searches found no other paper of his mainly about this topic. His later work on repeats is mostly about how genomes are organised.
+2. **Horizontal transfer among fishes is well supported, but only by inference.** No study listed here watched an element move between species in nature.
+3. **The route is unresolved.** Parasites, viruses, predation and shared habitat are all plausible.
+4. **Living in water is not a sufficient explanation.** The broadest survey listed here found no general aquatic effect.
+
+## Suggested reading order {#reading-order}
+
+1. **Foundations:** Wells & Feschotte 2020, then Sotero-Caio 2017.
+2. **How transfer is inferred:** Schaack 2010, then Peccoud 2018.
+3. **The lamprey case:** de Boer 2007, Pocwierz-Kotus 2007, then Kuraku 2012.
+4. **The parasite hypothesis:** Gilbert 2010, then Kambayashi 2022.
+5. **Scale and the aquatic question:** Zhang 2020, then Muller 2025. Read these as a pair.
+6. **Active elements:** Kawakami 2000, Inoue 2017, then Suzuki 2026.
+7. **Genome organisation:** Yamaguchi 2023, Kuraku et al. 2026, then the Hox review.
+
+**Short on time?** Read Kuraku 2012, Zhang 2020, Muller 2025 and Inoue 2017.
+
+## Kuraku's work {#kuraku}
+
+### Horizontal transfer
+
+[Kuraku, Qiu & Meyer 2012](https://doi.org/10.1093/gbe/evs069) **[FULL]**
+
+- **Observed:** The sea lamprey genome assembly contained thousands of similar copies of one Tc1 element, about 0.7% of the assembly. The element was also detected in two northern lampreys and some teleosts. It was not detected in hagfishes, southern lampreys, cartilaginous fishes, sturgeon or gar.
+- **Inferred:** High similarity, a patchy distribution and conflict with the expected family tree point to repeated transfer. Nearly all surveyed fishes that lampreys feed on carried the element. Walleye was the exception.
+- **Limitations:**
+  - Support within the key group of the tree was mostly weak, so the direction and number of transfers are poorly resolved.
+  - The authors call the vector unknown.
+  - Similar sequences occur in a blood fluke, a protozoan fish parasite and the sea louse, so a third species could be the source.
+  - Failing to detect an element does not prove that it is absent.
+  - Records of which fishes lampreys feed on are incomplete.
+
+### Repeats and genome organisation
+
+- [Ishijima et al. 2017](https://doi.org/10.1093/dnares/dsw053) **[FULL]**: Laboratory mapping placed a repeat on nearly all Arctic lamprey chromosomes. Its location was observed directly. Its origin and spread are inferred.
+- [Smith et al. 2013](https://doi.org/10.1038/ng.2568) **[PART]**: The sea lamprey genome paper, with Kuraku as a co-author, put repeats at 34.7% of the assembly. The authors consider this a likely underestimate.
+- [Hara et al. 2018](https://doi.org/10.1038/s41559-018-0673-5) **[ABS]**: Shark genomes are large, at 3.8–6.7 billion bases, and the study recovered Hox C genes.
+- [Yamaguchi et al. 2023](https://doi.org/10.1101/gr.276840.122) **[PART]**: In the zebra shark, longer chromosomes carry more interspersed repeats and fewer simple tandem repeats. Repeats have heavily invaded the Hox C cluster, yet most of its genes are still transcribed.
+- [Kuraku et al. 2026](https://doi.org/10.1101/gr.281149.125) **[ABS]**; [preprint](https://doi.org/10.1101/2025.06.08.657570) **[PART]**, read partly through automated summaries: Repeats accumulate in the elongated regions of larger shark, skate and ray genomes. The preprint reports repeat coverage of 61.2% in red stingray and 63.9% in whitebelly skate. This association does not show that the elements caused the genomes to grow.
+- [Kuraku 2026, Hox review](https://doi.org/10.2108/zs250058) **[ABS]**: Hox clusters are described as poor in repeats and constant in size, with rare exceptions. Fewer insertions and stronger selection against insertions could produce the same pattern.
+
+### Two co-authored teleost papers
+
+- [Suzuki et al. 2026](https://doi.org/10.1101/gr.281813.125) **[PART]**: New medaka assemblies resolved 121 copies of the giant element Teratorn. Most copies follow the history of the strains, which supports ordinary inheritance. Occasional horizontal transfer is only suggested, for one subtype.
+- [Kabir et al. 2022](https://doi.org/10.1073/pnas.2121469119) **[PART]**: A sex-linked group of genes moved repeatedly in *Takifugu* pufferfish and is flanked by transposable elements. The authors favour recombination between repeats as the explanation. This is movement within genomes, **not horizontal transfer**.
+
+## Related work {#related}
+
+### Fish Tc1 elements before 2012
+
+- [Ivics et al. 1997](https://doi.org/10.1016/s0092-8674(00)80436-5) **[ABS]**: An element reconstructed from inactive salmon-family copies, *Sleeping Beauty*, could move in cultured fish and mammalian cells. This shows capability in cells, not transfer in nature.
+- [de Boer et al. 2007](https://doi.org/10.1186/1471-2164-8-422) **[PART]**: Salmonid genomes show bursts of transposon activity. Similar sequences occur in lamprey, frogs and the parasite *Schistosoma*. This is a direct precursor to Kuraku 2012.
+- [Pocwierz-Kotus et al. 2007](https://doi.org/10.1016/j.gene.2006.10.020) **[ABS]**: Wider sampling weakened an earlier claim of transfer between fish and frogs. It also found one stronger candidate among perciform fishes.
+
+### Scale and ecology
+
+- [Gilbert et al. 2010](https://doi.org/10.1038/nature08939) **[FULL]**: A blood-feeding bug and several tetrapods share four transposon families. The study includes contamination controls, but the evidence for a parasite route is circumstantial.
+- [Zhang et al. 2020](https://doi.org/10.1038/s41467-020-15149-4) **[FULL]**: At least 975 transfers were inferred across 307 vertebrate genomes, about 94% involving ray-finned fishes. The method excludes species that diverged within the last 120 million years, so it cannot address recent transfer between close relatives.
+- [Muller et al. 2025](https://doi.org/10.1101/gr.280432.125) **[FULL]**: At least 6,043 transfers were inferred across 247 animals. The study also found an excess in ray-finned fishes, but no general aquatic effect. Relatedness was a strong predictor and habitat similarity a weaker one.
+- [Hassan et al. 2024](https://doi.org/10.1186/s13100-024-00318-9) **[FULL]**: Turtles, fishes and a frog share one hAT transposon. The donor and direction are unknown, and the proposed role of aquatic parasites is speculative.
+- [Kambayashi et al. 2022](https://doi.org/10.1093/molbev/msac052) **[PART]**: At least 54 transfers of the element BovB from snakes to frogs were inferred, concentrated in Madagascar. Parasites carried BovB, but direct transfer remains possible.
+- [Ivancevic et al. 2018](https://doi.org/10.1186/s13059-018-1456-7) **[PART]**: This study extends the question to retrotransposons. Its candidate L1 transfers between phyla all involve marine organisms.
+
+### Active elements and a possible viral vehicle
+
+- [Koga et al. 2000](https://doi.org/10.1093/genetics/155.1.273) **[ABS]**: The element *Tol2* occurs in 2 of 10 *Oryzias* species, with very little variation. This suggests that it arrived recently.
+- [Kawakami et al. 2000](https://doi.org/10.1073/pnas.97.21.11403) **[ABS]**: Experiments directly showed *Tol2* moving in the zebrafish germ line.
+- [Inoue et al. 2017](https://doi.org/10.1038/s41467-017-00527-2) **[PART]**: Teratorn combines a transposon with a herpesvirus genome. Cell experiments supported its ability to move, and differences between medaka stocks suggest movement in living fish. The authors did **not** detect viral proteins, so spread by virus particles remains a hypothesis.
+- [Inoue et al. 2018](https://doi.org/10.1186/s40851-018-0089-8) **[PART]**: Elements resembling Teratorn occur across teleosts.
+
+### Transfer of a host gene
+
+- [Graham et al. 2008](https://doi.org/10.1371/journal.pone.0002616) **[ABS]**: Lateral transfer is proposed to explain nearly identical antifreeze genes in herring, smelt and sea raven.
+- [Graham & Davies 2021](https://doi.org/10.1016/j.tig.2021.02.006) **[ABS]**: The authors argue that the gene passed from herring to smelt. Accompanying transposable elements and disrupted gene order support that direction.
+
+### Reviews and background
+
+- [Schaack et al. 2010](https://doi.org/10.1016/j.tree.2010.06.001) **[ABS]**: how horizontal transfer is detected.
+- [Peccoud et al. 2018](https://doi.org/10.1002/bies.201700177) **[ABS]**: biases in large-scale surveys.
+- [Gilbert & Feschotte 2018](https://doi.org/10.1016/j.gde.2018.02.007) **[ABS]**: consequences of transfer, and viruses as possible vectors.
+- [Wells & Feschotte 2020](https://doi.org/10.1146/annurev-genet-040620-022145) **[ABS]**: the general biology of transposable elements.
+- [Sotero-Caio et al. 2017](https://doi.org/10.1093/gbe/evw264) **[ABS]**: diversity in vertebrates, and pitfalls in annotation.
+- [Chalopin et al. 2015](https://doi.org/10.1093/gbe/evv005) **[PART]**: a comparison of 23 vertebrate genomes. Transposable elements made up 6% of the genome in the pufferfish *Tetraodon* and 55% in zebrafish.
+- [Gao et al. 2016](https://doi.org/10.1186/s13100-016-0059-7) **[ABS]**: transposable elements and genome size in four teleosts.
+
+## Weighing the evidence {#evidence}
+
+| Evidence | What it can show | What it cannot show alone |
+|---|---|---|
+| Movement in a laboratory test | The element can move in that system | Movement between species in nature |
+| Laboratory detection or mapping | Presence or location | True absence, or how the element arrived |
+| Unexpectedly high similarity | Conflict with simple inheritance | Donor, direction or vector |
+| Patchy distribution | Gain or repeated loss | Which of the two happened |
+| Host and parasite overlap | A plausible contact route | That the parasite carried the element |
+
+**Other explanations to rule out:** contamination, repeated loss, unusually slow evolution, mixed-up element subfamilies, unsampled intermediate hosts, and uneven genome assembly or annotation.
+
+Stronger cases combine several checks. They compare the element's divergence with that of host genes, examine the surrounding sequence, find multiple copies in each genome and sample many species.
