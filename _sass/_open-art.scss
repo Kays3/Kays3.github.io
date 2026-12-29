@@ -86,6 +86,14 @@ html .reading-paths > a:hover .reading-paths__art { transform: rotate(-1.5deg) s
 @media (prefers-reduced-motion: reduce) { html .reading-paths > a:hover .reading-paths__art { transform: none; } }
 .featured-study { display: flow-root; }
 
+.home-news article {
+  border-inline-start: .25rem solid var(--kd-ocean);
+  padding-inline-start: 1rem;
+  p { margin: 0; max-width: 44rem; }
+  h3 { margin: .5rem 0; font: 700 1.3rem/1.25 var(--kd-serif); }
+  .reading-actions { margin: 1rem 0 0; gap: .6rem 1.25rem; }
+}
+
 #ancient-intelligence {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
